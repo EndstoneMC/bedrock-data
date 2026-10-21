@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_polished_diorite",
-    "net_ids": {"stonecutter": 631},
+    "net_ids": {"stonecutter": 782},
     "type": "ShapelessRecipe",
     "priority": 3,
     "width": 1,

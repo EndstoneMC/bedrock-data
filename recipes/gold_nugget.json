@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:gold_nugget",
-    "net_ids": {"crafting_table": 1207},
+    "net_ids": {"crafting_table": 1346},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

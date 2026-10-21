@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_waxed_weathered_copper_to_cut_copper_stairs",
-    "net_ids": {"stonecutter": 1528},
+    "net_ids": {"stonecutter": 1666},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,
@@ -11,7 +11,7 @@
       {"item": "minecraft:waxed_weathered_copper"}
     ],
     "results": [
-      {"item": "minecraft:waxed_weathered_cut_copper_stairs", "count": 4, "block": {"name": "minecraft:waxed_weathered_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:waxed_weathered_cut_copper_stairs", "count": 4, "block": {"name": "minecraft:waxed_weathered_cut_copper_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

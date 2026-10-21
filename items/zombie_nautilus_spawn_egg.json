@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:zombie_nautilus_spawn_egg",
-    "id": 759,
+    "id": 761,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

@@ -1,0 +1,104 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:red_shrub",
+    "states": {},
+    "default_state": {},
+    "name_hash": "8603209978d8ee34",
+    "data": 0,
+    "destroy_speed": 0,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 60,
+    "burn_odds": 100,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "popped", "liquid_type": "water", "clip_against_collider": false},
+    "is_solid": false,
+    "map_color": "#bd3031ff",
+    "connection_rule": {"connections_from": 0, "enabled_directions": 60},
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [],
+    "outline": [0, 0, 0, 1, 1, 1],
+    "visual_shape": [0, 0, 0, 1, 0.8, 1],
+    "ui_shape": [0, 0, 0, 1, 0.8, 1],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.red_shrub.name",
+    "block_id": 1403,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 8,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "definition": {
+      "vanilla_block_data": {
+        "block_id": 1403,
+        "material": "plant",
+        "block_archetype": {"type": "bush_block"}
+      },
+      "molangVersion": 13,
+      "menu_category": {"group": "", "category": "nature", "is_hidden_in_commands": false},
+      "components": {
+        "minecraft:collision_box": {"boxes": [], "enabled": false},
+        "minecraft:connection_rule": {"accepts_connections_from": "none", "enabled_directions": ["south", "north", "east", "west"]},
+        "minecraft:destructible_by_mining": {
+          "value": {"$float": 0}
+        },
+        "minecraft:destruction_particles": {"particle_count": 48, "texture": "", "tint_method": "none"},
+        "minecraft:geometry": {
+          "bone_visibility": {},
+          "culling": "",
+          "culling_layer": "minecraft:culling_layer.undefined",
+          "culling_shape": "",
+          "identifier": "minecraft:geometry.cross",
+          "ignoreGeometryForIsSolid": false,
+          "isV1Fullblock": false,
+          "needsLegacyTopRotation": false,
+          "useBlockTypeLightAbsorption": false,
+          "uv_lock": false
+        },
+        "minecraft:liquid_detection": {
+          "detectionRules": [
+            {"canContainLiquid": false, "liquidType": "water", "onLiquidTouches": "popped", "stopsLiquidFromDirection": false, "use_liquid_clipping": false}
+          ]
+        },
+        "minecraft:material_instances": {
+          "mappings": {},
+          "materials": {
+            "*": {
+              "ambient_occlusion": {"$float": 0},
+              "packed_bools": {"$byte": 5},
+              "render_method": "alpha_test_single_sided",
+              "texture": "red_shrub",
+              "tint_method": "none"
+            }
+          }
+        },
+        "minecraft:precipitation_interactions": {"precipitation_behavior": "snowlogging"},
+        "minecraft:replaceable": {},
+        "minecraft:selection_box": {
+          "enabled": true,
+          "origin": [
+            {"$float": -8},
+            {"$float": 0},
+            {"$float": -8}
+          ],
+          "size": [
+            {"$float": 16},
+            {"$float": 16},
+            {"$float": 16}
+          ]
+        }
+      }
+    },
+    "permutations": [
+      {"states": {}, "network_id": 1319997426}
+    ]
+  }
+}

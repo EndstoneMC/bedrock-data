@@ -15,7 +15,7 @@
     "lava_flammable": true,
     "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
     "is_solid": false,
-    "map_color": "#d87f33ff",
+    "map_color": "#999999ff",
     "should_connect_to_redstone": [false, false, false, false, false],
     "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
     "translation_key": "tile.poplar_trapdoor.name",

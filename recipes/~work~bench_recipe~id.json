@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:WorkBench_recipeId",
-    "net_ids": {"crafting_table": 1079},
+    "net_ids": {"crafting_table": 1218},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

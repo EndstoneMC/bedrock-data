@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:purple_concrete_slab",
+    "net_ids": {"crafting_table": 84},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:purple_concrete"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:purple_concrete_slab", "count": 6, "block": {"name": "minecraft:purple_concrete_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:purple_concrete"}
+      ]
+    }
+  }
+}

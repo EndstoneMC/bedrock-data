@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smoker_from_warped_stem",
-    "net_ids": {"crafting_table": 1701},
+    "net_ids": {"crafting_table": 1837},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

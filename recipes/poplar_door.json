@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:poplar_door",
+    "net_ids": {"crafting_table": 68},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:poplar_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:poplar_door", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:poplar_planks"}
+      ]
+    }
+  }
+}

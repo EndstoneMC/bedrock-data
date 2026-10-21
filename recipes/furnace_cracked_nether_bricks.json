@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_cracked_nether_bricks",
-    "net_ids": {"furnace": 59},
+    "net_ids": {"furnace": 213},
     "type": "ShapelessRecipe",
     "priority": 330,
     "width": 1,

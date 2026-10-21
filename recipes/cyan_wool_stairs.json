@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cyan_wool_stairs",
+    "net_ids": {"crafting_table": 20},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cyan_wool"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cyan_wool_stairs", "count": 4, "block": {"name": "minecraft:cyan_wool_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cyan_wool"}
+      ]
+    }
+  }
+}

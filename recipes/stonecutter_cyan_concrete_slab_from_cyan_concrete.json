@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_cyan_concrete_slab_from_cyan_concrete",
+    "net_ids": {"stonecutter": 101},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:cyan_concrete"}
+    ],
+    "results": [
+      {"item": "minecraft:cyan_concrete_slab", "count": 2, "block": {"name": "minecraft:cyan_concrete_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cyan_concrete"}
+      ]
+    }
+  }
+}

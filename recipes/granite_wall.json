@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:granite_wall",
-    "net_ids": {"crafting_table": 687},
+    "net_ids": {"crafting_table": 838},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "cushion_dye_4_8",
+    "net_ids": {"crafting_table": 3593},
+    "type": "UserDataShapelessRecipe",
+    "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:gray_cushion"},
+      {"item": "minecraft:lapis_lazuli"}
+    ],
+    "results": [
+      {"item": "minecraft:blue_cushion"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:lapis_lazuli"}
+      ]
+    }
+  }
+}

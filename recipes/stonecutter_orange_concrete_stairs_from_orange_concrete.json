@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_orange_concrete_stairs_from_orange_concrete",
+    "net_ids": {"stonecutter": 116},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:orange_concrete"}
+    ],
+    "results": [
+      {"item": "minecraft:orange_concrete_stairs", "block": {"name": "minecraft:orange_concrete_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:orange_concrete"}
+      ]
+    }
+  }
+}

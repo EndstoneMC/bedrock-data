@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "dye_wool_slab_14_10",
+    "net_ids": {"crafting_table": 4169},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:orange_dye"},
+      {"item": "minecraft:lime_wool_slab", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:orange_wool_slab", "block": {"name": "minecraft:orange_wool_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:orange_dye"}
+      ]
+    }
+  }
+}

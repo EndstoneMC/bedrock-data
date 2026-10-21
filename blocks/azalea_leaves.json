@@ -34,7 +34,7 @@
     "material_type": 7,
     "signal_source": false,
     "consumer_component": false,
-    "tags": ["minecraft:is_hoe_item_destructible"],
+    "tags": ["minecraft:leaves", "minecraft:is_hoe_item_destructible"],
     "permutations": [
       {"states": {"persistent_bit": false, "update_bit": false}, "network_id": 1157564365, "data": 0},
       {"states": {"persistent_bit": false, "update_bit": true}, "network_id": 102257794, "data": 1},

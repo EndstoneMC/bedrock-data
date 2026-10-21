@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_flowering_azalea_leaves",
-    "net_ids": {"furnace": 86},
+    "net_ids": {"furnace": 240},
     "type": "ShapelessRecipe",
     "priority": 240,
     "width": 1,

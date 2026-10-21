@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "birch_stairs_birch_recipeId",
-    "net_ids": {"crafting_table": 3554},
+    "net_ids": {"crafting_table": 4662},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [
@@ -15,7 +15,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:birch_stairs", "count": 4, "block": {"name": "minecraft:birch_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:birch_stairs", "count": 4, "block": {"name": "minecraft:birch_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

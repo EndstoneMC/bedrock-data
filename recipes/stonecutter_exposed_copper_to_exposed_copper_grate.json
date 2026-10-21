@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_exposed_copper_to_exposed_copper_grate",
-    "net_ids": {"stonecutter": 816},
+    "net_ids": {"stonecutter": 966},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

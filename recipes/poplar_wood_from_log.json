@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:poplar_wood_from_log",
+    "net_ids": {"crafting_table": 83},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:poplar_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:poplar_wood", "count": 3, "block": {"name": "minecraft:poplar_wood", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:poplar_log"}
+      ]
+    }
+  }
+}

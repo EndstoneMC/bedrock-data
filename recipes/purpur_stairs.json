@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:purpur_stairs",
-    "net_ids": {"crafting_table": 1382},
+    "net_ids": {"crafting_table": 1520},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
@@ -15,7 +15,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:purpur_stairs", "count": 4, "block": {"name": "minecraft:purpur_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:purpur_stairs", "count": 4, "block": {"name": "minecraft:purpur_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

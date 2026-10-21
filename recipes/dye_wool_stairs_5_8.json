@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "dye_wool_stairs_5_8",
+    "net_ids": {"crafting_table": 4446},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:purple_dye"},
+      {"item": "minecraft:gray_wool_stairs", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:purple_wool_stairs", "block": {"name": "minecraft:purple_wool_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:purple_dye"}
+      ]
+    }
+  }
+}

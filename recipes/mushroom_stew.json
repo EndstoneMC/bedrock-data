@@ -2,14 +2,14 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mushroom_stew",
-    "net_ids": {"crafting_table": 1330},
+    "net_ids": {"crafting_table": 54},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,
     "height": 2,
     "ingredients": [
-      {"item": "minecraft:brown_mushroom"},
-      {"item": "minecraft:red_mushroom"},
+      {"tag": "minecraft:mushrooms_for_stew"},
+      {"tag": "minecraft:mushrooms_for_stew"},
       {"item": "minecraft:bowl"}
     ],
     "results": [
@@ -17,8 +17,7 @@
     ],
     "unlock": {"context": "none",
       "ingredients": [
-        {"item": "minecraft:brown_mushroom"},
-        {"item": "minecraft:red_mushroom"},
+        {"tag": "minecraft:mushrooms_for_stew"},
         {"item": "minecraft:bowl"}
       ]
     }

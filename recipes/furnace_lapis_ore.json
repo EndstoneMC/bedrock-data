@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_lapis_ore",
-    "net_ids": {"furnace": 150, "blast_furnace": 151},
+    "net_ids": {"furnace": 304, "blast_furnace": 305},
     "type": "ShapelessRecipe",
     "priority": 280,
     "width": 1,

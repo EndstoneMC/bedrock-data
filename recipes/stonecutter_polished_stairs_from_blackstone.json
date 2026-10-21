@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_polished_stairs_from_blackstone",
-    "net_ids": {"stonecutter": 1496},
+    "net_ids": {"stonecutter": 1634},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,
@@ -11,7 +11,7 @@
       {"item": "minecraft:blackstone"}
     ],
     "results": [
-      {"item": "minecraft:polished_blackstone_stairs", "block": {"name": "minecraft:polished_blackstone_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:polished_blackstone_stairs", "block": {"name": "minecraft:polished_blackstone_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

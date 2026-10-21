@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_log_mangrove",
-    "net_ids": {"furnace": 153},
+    "net_ids": {"furnace": 307},
     "type": "ShapelessRecipe",
     "priority": 90,
     "width": 1,

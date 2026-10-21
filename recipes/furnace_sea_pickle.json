@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_sea_pickle",
-    "net_ids": {"furnace": 191},
+    "net_ids": {"furnace": 345},
     "type": "ShapelessRecipe",
     "priority": 210,
     "width": 1,

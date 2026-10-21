@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#2d6d77a5",
     "rain": true,
-    "tags": ["animal", "forest", "mega", "monster", "mutated", "overworld", "taiga", "has_structure_trail_ruins", "spawns_cold_variant_farm_animals"],
+    "tags": ["animal", "forest", "mega", "monster", "mutated", "overworld", "taiga", "has_structure_trail_ruins", "spawns_cold_variant_farm_animals", "has_structure_abandoned_camp"],
     "chunk_gen_data": {
       "climate": {"temperature": 0.25, "downfall": 0.8, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {
@@ -65,6 +65,10 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -74,10 +78,6 @@
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature",
           "minecraft:redwood_taiga_mutated_surface_trees_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
         ],
         "first_pass": [
           "minecraft:mega_taiga_first_forest_rock_feature",

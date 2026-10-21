@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crafting_table_cut_copper_slab",
-    "net_ids": {"crafting_table": 1081},
+    "net_ids": {"crafting_table": 1220},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

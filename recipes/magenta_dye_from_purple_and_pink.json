@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:magenta_dye_from_purple_and_pink",
-    "net_ids": {"crafting_table": 1296},
+    "net_ids": {"crafting_table": 1435},
     "type": "ShapelessRecipe",
     "priority": 3,
     "width": 2,

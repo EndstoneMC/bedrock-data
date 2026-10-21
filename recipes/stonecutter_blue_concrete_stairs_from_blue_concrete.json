@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_blue_concrete_stairs_from_blue_concrete",
+    "net_ids": {"stonecutter": 98},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:blue_concrete"}
+    ],
+    "results": [
+      {"item": "minecraft:blue_concrete_stairs", "block": {"name": "minecraft:blue_concrete_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blue_concrete"}
+      ]
+    }
+  }
+}

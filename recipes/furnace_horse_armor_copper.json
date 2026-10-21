@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_horse_armor_copper",
-    "net_ids": {"furnace": 113, "blast_furnace": 114},
+    "net_ids": {"furnace": 267, "blast_furnace": 268},
     "type": "ShapelessRecipe",
     "priority": 150,
     "width": 1,

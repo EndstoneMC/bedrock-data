@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:black_concrete_stairs",
+    "net_ids": {"crafting_table": 2},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:black_concrete"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:black_concrete_stairs", "count": 4, "block": {"name": "minecraft:black_concrete_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:black_concrete"}
+      ]
+    }
+  }
+}

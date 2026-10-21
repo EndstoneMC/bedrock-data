@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "book_cloning_recipeId",
-    "net_ids": {"crafting_table": 3659},
+    "net_ids": {"crafting_table": 4767},
     "type": "BookCloningRecipe",
     "uuid": "d1ca6b84-338e-4f2f-9c6b-76cc8b4bd98d",
     "priority": 0,

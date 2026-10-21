@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "oak_stairs_oak_recipeId",
-    "net_ids": {"crafting_table": 3552},
+    "net_ids": {"crafting_table": 4660},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [
@@ -15,7 +15,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:oak_stairs", "count": 4, "block": {"name": "minecraft:oak_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:oak_stairs", "count": 4, "block": {"name": "minecraft:oak_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

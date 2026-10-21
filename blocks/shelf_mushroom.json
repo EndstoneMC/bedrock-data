@@ -1,0 +1,464 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:shelf_mushroom",
+    "states": {"growth": [0, 1], "minecraft:cardinal_direction": ["south", "west", "north", "east"]},
+    "default_state": {"growth": 0, "minecraft:cardinal_direction": "south"},
+    "name_hash": "9251a593c9f2a4d5",
+    "destroy_speed": 0,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "popped", "liquid_type": "water", "clip_against_collider": false},
+    "is_solid": false,
+    "map_color": "#ba8524ff",
+    "connection_rule": {"connections_from": 0, "enabled_directions": 60},
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "visual_shape": [0.15, 0, 0.15, 0.7, 0.6, 0.7],
+    "ui_shape": [0.15, 0, 0.15, 0.7, 0.6, 0.7],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.shelf_mushroom.name",
+    "block_id": 1452,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 9,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "definition": {
+      "vanilla_block_data": {
+        "block_id": 1452,
+        "material": "solid_plant",
+        "block_archetype": {"type": "wall_foliage_block", "size_count": 2, "is_bonemealable": true, "bounciness": 0.75, "fall_damage_multiplier": 0.5}
+      },
+      "molangVersion": 13,
+      "menu_category": {"group": "", "category": "nature", "is_hidden_in_commands": false},
+      "components": {
+        "minecraft:collision_box": {
+          "boxes": [
+            {
+              "maxX": {"$float": 13},
+              "maxY": {"$float": 11},
+              "maxZ": {"$float": 16},
+              "minX": {"$float": 3},
+              "minY": {"$float": 4},
+              "minZ": {"$float": 9}
+            }
+          ],
+          "enabled": true
+        },
+        "minecraft:connection_rule": {"accepts_connections_from": "none", "enabled_directions": ["south", "north", "east", "west"]},
+        "minecraft:destructible_by_mining": {
+          "value": {"$float": 0}
+        },
+        "minecraft:destruction_particles": {"particle_count": 48, "texture": "shelf_mushroom_particle", "tint_method": "none"},
+        "minecraft:geometry": {
+          "bone_visibility": {},
+          "culling": "minecraft:culling.shelf_mushroom_small",
+          "culling_layer": "minecraft:culling_layer.undefined",
+          "culling_shape": "",
+          "identifier": "minecraft:geometry.shelf_mushroom_small",
+          "ignoreGeometryForIsSolid": false,
+          "isV1Fullblock": false,
+          "needsLegacyTopRotation": false,
+          "useBlockTypeLightAbsorption": false,
+          "uv_lock": false
+        },
+        "minecraft:liquid_detection": {
+          "detectionRules": [
+            {"canContainLiquid": false, "liquidType": "water", "onLiquidTouches": "popped", "stopsLiquidFromDirection": false, "use_liquid_clipping": false}
+          ]
+        },
+        "minecraft:material_instances": {
+          "mappings": {},
+          "materials": {
+            "small": {
+              "ambient_occlusion": {"$float": 0},
+              "packed_bools": {"$byte": 5},
+              "render_method": "alpha_test_single_sided",
+              "texture": "shelf_mushroom_small",
+              "tint_method": "none"
+            }
+          }
+        },
+        "minecraft:precipitation_interactions": {"precipitation_behavior": "none"},
+        "minecraft:selection_box": {
+          "enabled": true,
+          "origin": [
+            {"$float": -5},
+            {"$float": 8},
+            {"$float": 1}
+          ],
+          "size": [
+            {"$float": 10},
+            {"$float": 3},
+            {"$float": 7}
+          ]
+        }
+      },
+      "permutations": [
+        {
+          "condition": "query.block_state('growth') == 0 && query.block_state('minecraft:cardinal_direction') == 'south'",
+          "components": {
+            "minecraft:transformation": {
+              "RX": 0,
+              "RXP": {"$float": 0},
+              "RY": 2,
+              "RYP": {"$float": 0},
+              "RZ": 0,
+              "RZP": {"$float": 0},
+              "SX": {"$float": 1},
+              "SXP": {"$float": 0},
+              "SY": {"$float": 1},
+              "SYP": {"$float": 0},
+              "SZ": {"$float": 1},
+              "SZP": {"$float": 0},
+              "TX": {"$float": 0},
+              "TY": {"$float": 0},
+              "TZ": {"$float": 0},
+              "hasJsonVersionBeforeValidation": false
+            }
+          }
+        },
+        {
+          "condition": "query.block_state('growth') == 0 && query.block_state('minecraft:cardinal_direction') == 'west'",
+          "components": {
+            "minecraft:transformation": {
+              "RX": 0,
+              "RXP": {"$float": 0},
+              "RY": 1,
+              "RYP": {"$float": 0},
+              "RZ": 0,
+              "RZP": {"$float": 0},
+              "SX": {"$float": 1},
+              "SXP": {"$float": 0},
+              "SY": {"$float": 1},
+              "SYP": {"$float": 0},
+              "SZ": {"$float": 1},
+              "SZP": {"$float": 0},
+              "TX": {"$float": 0},
+              "TY": {"$float": 0},
+              "TZ": {"$float": 0},
+              "hasJsonVersionBeforeValidation": false
+            }
+          }
+        },
+        {
+          "condition": "query.block_state('growth') == 0 && query.block_state('minecraft:cardinal_direction') == 'east'",
+          "components": {
+            "minecraft:transformation": {
+              "RX": 0,
+              "RXP": {"$float": 0},
+              "RY": 3,
+              "RYP": {"$float": 0},
+              "RZ": 0,
+              "RZP": {"$float": 0},
+              "SX": {"$float": 1},
+              "SXP": {"$float": 0},
+              "SY": {"$float": 1},
+              "SYP": {"$float": 0},
+              "SZ": {"$float": 1},
+              "SZP": {"$float": 0},
+              "TX": {"$float": 0},
+              "TY": {"$float": 0},
+              "TZ": {"$float": 0},
+              "hasJsonVersionBeforeValidation": false
+            }
+          }
+        },
+        {
+          "condition": "query.block_state('growth') == 1 && query.block_state('minecraft:cardinal_direction') == 'north'",
+          "components": {
+            "minecraft:collision_box": {
+              "boxes": [
+                {
+                  "maxX": {"$float": 15},
+                  "maxY": {"$float": 11},
+                  "maxZ": {"$float": 16},
+                  "minX": {"$float": 1},
+                  "minY": {"$float": 4},
+                  "minZ": {"$float": 6}
+                }
+              ],
+              "enabled": true
+            },
+            "minecraft:geometry": {
+              "bone_visibility": {},
+              "culling": "minecraft:culling.shelf_mushroom_large",
+              "culling_layer": "minecraft:culling_layer.undefined",
+              "culling_shape": "",
+              "identifier": "minecraft:geometry.shelf_mushroom_large",
+              "ignoreGeometryForIsSolid": false,
+              "isV1Fullblock": false,
+              "needsLegacyTopRotation": false,
+              "useBlockTypeLightAbsorption": false,
+              "uv_lock": false
+            },
+            "minecraft:material_instances": {
+              "mappings": {},
+              "materials": {
+                "large": {
+                  "ambient_occlusion": {"$float": 0},
+                  "packed_bools": {"$byte": 5},
+                  "render_method": "alpha_test_single_sided",
+                  "texture": "shelf_mushroom_large",
+                  "tint_method": "none"
+                }
+              }
+            },
+            "minecraft:selection_box": {
+              "enabled": true,
+              "origin": [
+                {"$float": -7},
+                {"$float": 6},
+                {"$float": -2}
+              ],
+              "size": [
+                {"$float": 14},
+                {"$float": 5},
+                {"$float": 10}
+              ]
+            }
+          }
+        },
+        {
+          "condition": "query.block_state('growth') == 1 && query.block_state('minecraft:cardinal_direction') == 'south'",
+          "components": {
+            "minecraft:collision_box": {
+              "boxes": [
+                {
+                  "maxX": {"$float": 15},
+                  "maxY": {"$float": 11},
+                  "maxZ": {"$float": 16},
+                  "minX": {"$float": 1},
+                  "minY": {"$float": 4},
+                  "minZ": {"$float": 6}
+                }
+              ],
+              "enabled": true
+            },
+            "minecraft:geometry": {
+              "bone_visibility": {},
+              "culling": "minecraft:culling.shelf_mushroom_large",
+              "culling_layer": "minecraft:culling_layer.undefined",
+              "culling_shape": "",
+              "identifier": "minecraft:geometry.shelf_mushroom_large",
+              "ignoreGeometryForIsSolid": false,
+              "isV1Fullblock": false,
+              "needsLegacyTopRotation": false,
+              "useBlockTypeLightAbsorption": false,
+              "uv_lock": false
+            },
+            "minecraft:material_instances": {
+              "mappings": {},
+              "materials": {
+                "large": {
+                  "ambient_occlusion": {"$float": 0},
+                  "packed_bools": {"$byte": 5},
+                  "render_method": "alpha_test_single_sided",
+                  "texture": "shelf_mushroom_large",
+                  "tint_method": "none"
+                }
+              }
+            },
+            "minecraft:selection_box": {
+              "enabled": true,
+              "origin": [
+                {"$float": -7},
+                {"$float": 6},
+                {"$float": -2}
+              ],
+              "size": [
+                {"$float": 14},
+                {"$float": 5},
+                {"$float": 10}
+              ]
+            },
+            "minecraft:transformation": {
+              "RX": 0,
+              "RXP": {"$float": 0},
+              "RY": 2,
+              "RYP": {"$float": 0},
+              "RZ": 0,
+              "RZP": {"$float": 0},
+              "SX": {"$float": 1},
+              "SXP": {"$float": 0},
+              "SY": {"$float": 1},
+              "SYP": {"$float": 0},
+              "SZ": {"$float": 1},
+              "SZP": {"$float": 0},
+              "TX": {"$float": 0},
+              "TY": {"$float": 0},
+              "TZ": {"$float": 0},
+              "hasJsonVersionBeforeValidation": false
+            }
+          }
+        },
+        {
+          "condition": "query.block_state('growth') == 1 && query.block_state('minecraft:cardinal_direction') == 'west'",
+          "components": {
+            "minecraft:collision_box": {
+              "boxes": [
+                {
+                  "maxX": {"$float": 15},
+                  "maxY": {"$float": 11},
+                  "maxZ": {"$float": 16},
+                  "minX": {"$float": 1},
+                  "minY": {"$float": 4},
+                  "minZ": {"$float": 6}
+                }
+              ],
+              "enabled": true
+            },
+            "minecraft:geometry": {
+              "bone_visibility": {},
+              "culling": "minecraft:culling.shelf_mushroom_large",
+              "culling_layer": "minecraft:culling_layer.undefined",
+              "culling_shape": "",
+              "identifier": "minecraft:geometry.shelf_mushroom_large",
+              "ignoreGeometryForIsSolid": false,
+              "isV1Fullblock": false,
+              "needsLegacyTopRotation": false,
+              "useBlockTypeLightAbsorption": false,
+              "uv_lock": false
+            },
+            "minecraft:material_instances": {
+              "mappings": {},
+              "materials": {
+                "large": {
+                  "ambient_occlusion": {"$float": 0},
+                  "packed_bools": {"$byte": 5},
+                  "render_method": "alpha_test_single_sided",
+                  "texture": "shelf_mushroom_large",
+                  "tint_method": "none"
+                }
+              }
+            },
+            "minecraft:selection_box": {
+              "enabled": true,
+              "origin": [
+                {"$float": -7},
+                {"$float": 6},
+                {"$float": -2}
+              ],
+              "size": [
+                {"$float": 14},
+                {"$float": 5},
+                {"$float": 10}
+              ]
+            },
+            "minecraft:transformation": {
+              "RX": 0,
+              "RXP": {"$float": 0},
+              "RY": 1,
+              "RYP": {"$float": 0},
+              "RZ": 0,
+              "RZP": {"$float": 0},
+              "SX": {"$float": 1},
+              "SXP": {"$float": 0},
+              "SY": {"$float": 1},
+              "SYP": {"$float": 0},
+              "SZ": {"$float": 1},
+              "SZP": {"$float": 0},
+              "TX": {"$float": 0},
+              "TY": {"$float": 0},
+              "TZ": {"$float": 0},
+              "hasJsonVersionBeforeValidation": false
+            }
+          }
+        },
+        {
+          "condition": "query.block_state('growth') == 1 && query.block_state('minecraft:cardinal_direction') == 'east'",
+          "components": {
+            "minecraft:collision_box": {
+              "boxes": [
+                {
+                  "maxX": {"$float": 15},
+                  "maxY": {"$float": 11},
+                  "maxZ": {"$float": 16},
+                  "minX": {"$float": 1},
+                  "minY": {"$float": 4},
+                  "minZ": {"$float": 6}
+                }
+              ],
+              "enabled": true
+            },
+            "minecraft:geometry": {
+              "bone_visibility": {},
+              "culling": "minecraft:culling.shelf_mushroom_large",
+              "culling_layer": "minecraft:culling_layer.undefined",
+              "culling_shape": "",
+              "identifier": "minecraft:geometry.shelf_mushroom_large",
+              "ignoreGeometryForIsSolid": false,
+              "isV1Fullblock": false,
+              "needsLegacyTopRotation": false,
+              "useBlockTypeLightAbsorption": false,
+              "uv_lock": false
+            },
+            "minecraft:material_instances": {
+              "mappings": {},
+              "materials": {
+                "large": {
+                  "ambient_occlusion": {"$float": 0},
+                  "packed_bools": {"$byte": 5},
+                  "render_method": "alpha_test_single_sided",
+                  "texture": "shelf_mushroom_large",
+                  "tint_method": "none"
+                }
+              }
+            },
+            "minecraft:selection_box": {
+              "enabled": true,
+              "origin": [
+                {"$float": -7},
+                {"$float": 6},
+                {"$float": -2}
+              ],
+              "size": [
+                {"$float": 14},
+                {"$float": 5},
+                {"$float": 10}
+              ]
+            },
+            "minecraft:transformation": {
+              "RX": 0,
+              "RXP": {"$float": 0},
+              "RY": 3,
+              "RYP": {"$float": 0},
+              "RZ": 0,
+              "RZP": {"$float": 0},
+              "SX": {"$float": 1},
+              "SXP": {"$float": 0},
+              "SY": {"$float": 1},
+              "SYP": {"$float": 0},
+              "SZ": {"$float": 1},
+              "SZP": {"$float": 0},
+              "TX": {"$float": 0},
+              "TY": {"$float": 0},
+              "TZ": {"$float": 0},
+              "hasJsonVersionBeforeValidation": false
+            }
+          }
+        }
+      ]
+    },
+    "permutations": [
+      {"states": {"growth": 0, "minecraft:cardinal_direction": "south"}, "network_id": 274999335, "data": 0, "collision_shapes": [[0.1875, 0.25, 0, 0.8125, 0.6875, 0.4375]], "outline": [0.1875, 0.5, 0, 0.8125, 0.6875, 0.4375]},
+      {"states": {"growth": 0, "minecraft:cardinal_direction": "west"}, "network_id": 997300324, "data": 1, "collision_shapes": [[0.5625, 0.25, 0.18750003, 1, 0.6875, 0.8125]], "outline": [0.5625, 0.5, 0.18750003, 1, 0.6875, 0.8125]},
+      {"states": {"growth": 0, "minecraft:cardinal_direction": "north"}, "network_id": 1593583661, "data": 2, "collision_shapes": [[0.1875, 0.25, 0.5625, 0.8125, 0.6875, 1]], "outline": [0.1875, 0.5, 0.5625, 0.8125, 0.6875, 1]},
+      {"states": {"growth": 0, "minecraft:cardinal_direction": "east"}, "network_id": -1440411394, "data": 3, "collision_shapes": [[2.9802322E-8, 0.25, 0.18750003, 0.43750003, 0.6875, 0.8125]], "outline": [2.9802322E-8, 0.5, 0.18750003, 0.43750003, 0.6875, 0.8125]},
+      {"states": {"growth": 1, "minecraft:cardinal_direction": "south"}, "network_id": 1620645878, "data": 4, "collision_shapes": [[0.0625, 0.25, 0, 0.9375, 0.6875, 0.625]], "outline": [0.0625, 0.375, 0, 0.9375, 0.6875, 0.625]},
+      {"states": {"growth": 1, "minecraft:cardinal_direction": "west"}, "network_id": 379914871, "data": 5, "collision_shapes": [[0.375, 0.25, 0.0625, 1, 0.6875, 0.9375]], "outline": [0.375, 0.375, 0.0625, 1, 0.6875, 0.9375]},
+      {"states": {"growth": 1, "minecraft:cardinal_direction": "north"}, "network_id": 1268718704, "data": 6, "collision_shapes": [[0.0625, 0.25, 0.375, 0.9375, 0.6875, 1]], "outline": [0.0625, 0.375, 0.375, 0.9375, 0.6875, 1]},
+      {"states": {"growth": 1, "minecraft:cardinal_direction": "east"}, "network_id": 1871968381, "data": 7, "collision_shapes": [[2.9802322E-8, 0.25, 0.0625, 0.625, 0.6875, 0.9375]], "outline": [2.9802322E-8, 0.375, 0.0625, 0.625, 0.6875, 0.9375]}
+    ]
+  }
+}

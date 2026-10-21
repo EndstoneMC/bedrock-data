@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_golden_shovel",
-    "net_ids": {"furnace": 107, "blast_furnace": 108},
+    "net_ids": {"furnace": 261, "blast_furnace": 262},
     "type": "ShapelessRecipe",
     "priority": 130,
     "width": 1,

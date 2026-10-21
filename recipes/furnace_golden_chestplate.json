@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_golden_chestplate",
-    "net_ids": {"furnace": 95, "blast_furnace": 96},
+    "net_ids": {"furnace": 249, "blast_furnace": 250},
     "type": "ShapelessRecipe",
     "priority": 130,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crafting_table_waxed_cut_copper_stairs",
-    "net_ids": {"crafting_table": 1091},
+    "net_ids": {"crafting_table": 1230},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [
@@ -15,7 +15,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:waxed_cut_copper_stairs", "count": 4, "block": {"name": "minecraft:waxed_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:waxed_cut_copper_stairs", "count": 4, "block": {"name": "minecraft:waxed_cut_copper_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

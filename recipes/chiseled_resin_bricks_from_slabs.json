@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chiseled_resin_bricks_from_slabs",
-    "net_ids": {"crafting_table": 395},
+    "net_ids": {"crafting_table": 548},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

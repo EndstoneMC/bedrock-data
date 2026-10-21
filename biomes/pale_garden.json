@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#60b7ffa6",
     "rain": true,
-    "tags": ["monster", "overworld", "pale_garden"],
+    "tags": ["monster", "overworld", "pale_garden", "has_structure_abandoned_camp"],
     "chunk_gen_data": {
       "climate": {"temperature": 0.7, "downfall": 0.8, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {
@@ -58,6 +58,10 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -70,10 +74,6 @@
           "minecraft:pale_garden_pale_oak_tree_feature_rules",
           "minecraft:pale_garden_surface_pale_moss_patch_feature_rules",
           "minecraft:pale_garden_surface_tall_grass_feature_rules"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
         ]
       },
       "surface_builder_data": {

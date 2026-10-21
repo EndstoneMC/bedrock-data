@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_oak_wood",
-    "net_ids": {"deprecated": 685},
+    "net_ids": {"deprecated": 836},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

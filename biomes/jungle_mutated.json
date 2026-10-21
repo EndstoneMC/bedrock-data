@@ -64,6 +64,10 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -73,10 +77,6 @@
           "minecraft:overworld_surface_clay_feature",
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
         ]
       },
       "overworld_gen_rules": {
@@ -90,7 +90,7 @@
             "transforms_into": [
               {"biome_identifier": "minecraft:jungle_edge", "weight": 1}
             ],
-            "condition_json": "{\"all_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"jungle\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"ocean\"},{\"any_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"forest\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"cold\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"hills\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mega\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"birch\"}]}]}\n",
+            "condition_json": "{\"all_of\":[{\"domain\":\"\",\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"jungle\"},{\"domain\":\"\",\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"ocean\"},{\"any_of\":[{\"domain\":\"\",\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"forest\"},{\"domain\":\"\",\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"cold\"},{\"domain\":\"\",\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"hills\"},{\"domain\":\"\",\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mega\"},{\"domain\":\"\",\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"},{\"domain\":\"\",\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"birch\"}]}]}\n",
             "min_passing_neighbors": 1
           }
         ],

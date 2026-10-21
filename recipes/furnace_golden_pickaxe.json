@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_golden_pickaxe",
-    "net_ids": {"furnace": 105, "blast_furnace": 106},
+    "net_ids": {"furnace": 259, "blast_furnace": 260},
     "type": "ShapelessRecipe",
     "priority": 130,
     "width": 1,

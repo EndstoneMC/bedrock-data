@@ -10,7 +10,7 @@
     "scale": 0.05,
     "map_water_color": "#2c8b9ca5",
     "rain": false,
-    "tags": ["animal", "monster", "overworld", "savanna", "spawns_savanna_mobs", "spawns_warm_variant_farm_animals"],
+    "tags": ["animal", "monster", "overworld", "savanna", "spawns_savanna_mobs", "spawns_warm_variant_farm_animals", "has_structure_abandoned_camp"],
     "chunk_gen_data": {
       "climate": {"temperature": 1.2, "downfall": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {
@@ -61,6 +61,10 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -70,10 +74,6 @@
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature",
           "minecraft:savanna_surface_trees_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
         ],
         "first_pass": [
           "minecraft:savanna_first_double_plant_grass_feature"

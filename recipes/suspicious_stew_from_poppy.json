@@ -2,14 +2,14 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:suspicious_stew_from_poppy",
-    "net_ids": {"crafting_table": 910},
+    "net_ids": {"crafting_table": 138},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,
     "height": 2,
     "ingredients": [
-      {"item": "minecraft:brown_mushroom"},
-      {"item": "minecraft:red_mushroom"},
+      {"tag": "minecraft:mushrooms_for_stew"},
+      {"tag": "minecraft:mushrooms_for_stew"},
       {"item": "minecraft:bowl"},
       {"item": "minecraft:poppy"}
     ],

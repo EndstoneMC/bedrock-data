@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_sandstone_stairs",
-    "net_ids": {"stonecutter": 1504},
+    "net_ids": {"stonecutter": 1642},
     "type": "ShapelessRecipe",
     "priority": 3,
     "width": 1,
@@ -11,7 +11,7 @@
       {"item": "minecraft:sandstone", "data": 0}
     ],
     "results": [
-      {"item": "minecraft:sandstone_stairs", "block": {"name": "minecraft:sandstone_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:sandstone_stairs", "block": {"name": "minecraft:sandstone_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

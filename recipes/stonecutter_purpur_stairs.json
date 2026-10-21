@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_purpur_stairs",
-    "net_ids": {"stonecutter": 1499},
+    "net_ids": {"stonecutter": 1637},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,
@@ -11,7 +11,7 @@
       {"item": "minecraft:purpur_block", "data": 0}
     ],
     "results": [
-      {"item": "minecraft:purpur_stairs", "block": {"name": "minecraft:purpur_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:purpur_stairs", "block": {"name": "minecraft:purpur_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

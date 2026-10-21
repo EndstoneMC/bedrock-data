@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "TrapdoorDarkOak_recipeId",
-    "net_ids": {"crafting_table": 3519},
+    "net_ids": {"crafting_table": 4627},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_hoe",
-    "net_ids": {"furnace": 129, "blast_furnace": 130},
+    "net_ids": {"furnace": 283, "blast_furnace": 284},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_axe",
-    "net_ids": {"furnace": 35, "blast_furnace": 36},
+    "net_ids": {"furnace": 189, "blast_furnace": 190},
     "type": "ShapelessRecipe",
     "priority": 150,
     "width": 1,

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:poplar_fence",
+    "net_ids": {"crafting_table": 69},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:poplar_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:poplar_fence", "count": 3, "block": {"name": "minecraft:poplar_fence", "states": {"minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_west": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:poplar_planks"}
+      ]
+    }
+  }
+}

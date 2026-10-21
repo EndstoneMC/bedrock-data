@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brown_stained_hardened_clay_from_cocoa_beans",
-    "net_ids": {"crafting_table": 487},
+    "net_ids": {"crafting_table": 638},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

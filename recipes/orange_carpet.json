@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:orange_carpet",
-    "net_ids": {"crafting_table": 569},
+    "net_ids": {"crafting_table": 720},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

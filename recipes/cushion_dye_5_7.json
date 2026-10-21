@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "cushion_dye_5_7",
+    "net_ids": {"crafting_table": 3576},
+    "type": "UserDataShapelessRecipe",
+    "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:light_gray_cushion"},
+      {"item": "minecraft:purple_dye"}
+    ],
+    "results": [
+      {"item": "minecraft:purple_cushion"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:purple_dye"}
+      ]
+    }
+  }
+}

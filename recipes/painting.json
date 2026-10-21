@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:painting",
-    "net_ids": {"crafting_table": 575},
+    "net_ids": {"crafting_table": 726},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mangrove_hanging_sign",
-    "net_ids": {"crafting_table": 1305},
+    "net_ids": {"crafting_table": 1444},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stone_sword_from_blackstone",
-    "net_ids": {"crafting_table": 1653},
+    "net_ids": {"crafting_table": 1789},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

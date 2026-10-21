@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:light_gray_concrete_slab",
+    "net_ids": {"crafting_table": 39},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:light_gray_concrete"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:light_gray_concrete_slab", "count": 6, "block": {"name": "minecraft:light_gray_concrete_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:light_gray_concrete"}
+      ]
+    }
+  }
+}

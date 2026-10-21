@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "acacia_stairs_acacia_recipeId",
-    "net_ids": {"crafting_table": 3556},
+    "net_ids": {"crafting_table": 4664},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [
@@ -15,7 +15,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:acacia_stairs", "count": 4, "block": {"name": "minecraft:acacia_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:acacia_stairs", "count": 4, "block": {"name": "minecraft:acacia_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

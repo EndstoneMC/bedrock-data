@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:saddle",
-    "net_ids": {"crafting_table": 387},
+    "net_ids": {"crafting_table": 540},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

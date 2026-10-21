@@ -15,7 +15,7 @@
     "lava_flammable": true,
     "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
     "is_solid": false,
-    "map_color": "#d87f33ff",
+    "map_color": "#993333ff",
     "connection_rule": {"connections_from": 0, "enabled_directions": 60},
     "full_support_faces": 0,
     "should_connect_to_redstone": [false, false, false, false, false],
@@ -34,7 +34,7 @@
     "material_type": 7,
     "signal_source": false,
     "consumer_component": false,
-    "tags": ["minecraft:is_hoe_item_destructible"],
+    "tags": ["minecraft:leaves", "minecraft:is_hoe_item_destructible"],
     "permutations": [
       {"states": {"persistent_bit": false, "update_bit": false}, "network_id": 435385347, "data": 0},
       {"states": {"persistent_bit": false, "update_bit": true}, "network_id": -619921224, "data": 1},

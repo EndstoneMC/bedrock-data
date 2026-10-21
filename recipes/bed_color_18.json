@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "bed_color_18",
-    "net_ids": {"crafting_table": 3168},
+    "net_ids": {"crafting_table": 3676},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

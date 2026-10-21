@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_kelp",
-    "net_ids": {"smoker": 147, "furnace": 146, "soul_campfire": 149, "campfire": 148},
+    "net_ids": {"smoker": 301, "furnace": 300, "soul_campfire": 303, "campfire": 302},
     "type": "ShapelessRecipe",
     "priority": 80,
     "width": 1,

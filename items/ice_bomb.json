@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:ice_bomb",
-    "id": 609,
+    "id": 611,
     "version": "none",
     "component_based": false,
     "max_stack_size": 16,

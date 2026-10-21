@@ -63,6 +63,13 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
+        "before_surface_pass": [
+          "minecraft:mesa_before_surface_gold_ore_feature"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -71,13 +78,6 @@
           "minecraft:overworld_surface_clay_feature",
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
-        ],
-        "before_surface_pass": [
-          "minecraft:mesa_before_surface_gold_ore_feature"
         ]
       },
       "overworld_gen_rules": {
@@ -95,7 +95,7 @@
             "transforms_into": [
               {"biome_identifier": "minecraft:desert", "weight": 1}
             ],
-            "condition_json": "{\"all_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mesa\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"ocean\"}]}\n",
+            "condition_json": "{\"all_of\":[{\"domain\":\"\",\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mesa\"},{\"domain\":\"\",\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"ocean\"}]}\n",
             "min_passing_neighbors": 1
           }
         ],

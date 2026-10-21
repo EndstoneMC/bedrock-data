@@ -17,7 +17,7 @@
     "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
     "is_solid": true,
     "map_color": "#d87f33ff",
-    "full_support_faces": 63,
+    "full_support_faces": 2,
     "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
     "should_connect_to_redstone": [false, false, false, false, false],
     "collision_shapes": [[0.0625, 0, 0.0625, 0.9375, 1, 0.9375]],

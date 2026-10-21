@@ -34,7 +34,7 @@
     "material_type": 1,
     "signal_source": false,
     "consumer_component": false,
-    "tags": [],
+    "tags": ["minecraft:is_hoe_item_destructible"],
     "permutations": [
       {"states": {"head_piece_bit": false, "minecraft:cardinal_direction": "south", "occupied_bit": false}, "network_id": 1601900097, "data": 0},
       {"states": {"head_piece_bit": false, "minecraft:cardinal_direction": "south", "occupied_bit": true}, "network_id": 546593526, "data": 1},

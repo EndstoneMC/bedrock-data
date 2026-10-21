@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:magenta_candle",
-    "net_ids": {"crafting_table": 1289},
+    "net_ids": {"crafting_table": 1428},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

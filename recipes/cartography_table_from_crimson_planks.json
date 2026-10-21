@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cartography_table_from_crimson_planks",
-    "net_ids": {"crafting_table": 1672},
+    "net_ids": {"crafting_table": 1808},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

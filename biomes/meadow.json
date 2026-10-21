@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#60b7ffa6",
     "rain": true,
-    "tags": ["mountains", "monster", "overworld", "meadow", "bee_habitat"],
+    "tags": ["mountains", "monster", "overworld", "meadow", "bee_habitat", "has_structure_abandoned_camp"],
     "chunk_gen_data": {
       "climate": {"temperature": 0.3, "downfall": 0.8, "snow_accumulation_min": 0, "snow_accumulation_max": 0},
       "consolidated_features": {
@@ -67,6 +67,13 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
+        "before_surface_pass": [
+          "minecraft:meadow_before_surface_wildflowers_feature_rules"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -76,13 +83,6 @@
           "minecraft:overworld_surface_clay_feature",
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
-        ],
-        "before_surface_pass": [
-          "minecraft:meadow_before_surface_wildflowers_feature_rules"
         ]
       },
       "mountain_params": {

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:straw_bed",
+    "net_ids": {"crafting_table": 127},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:hay_block"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:straw_bed", "count": 4}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:hay_block"},
+        {"item": "minecraft:straw_bed"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:pink_cushion",
+    "net_ids": {"crafting_table": 62},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:pink_wool_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:pink_cushion"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:pink_wool_slab"}
+      ]
+    }
+  }
+}

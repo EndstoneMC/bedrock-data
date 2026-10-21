@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_chiseled_from_polished_blackstone",
-    "net_ids": {"stonecutter": 1462},
+    "net_ids": {"stonecutter": 1600},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,

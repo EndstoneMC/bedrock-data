@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "dye_wool_slab_12_8",
+    "net_ids": {"crafting_table": 4233},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:light_blue_dye"},
+      {"item": "minecraft:gray_wool_slab", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:light_blue_wool_slab", "block": {"name": "minecraft:light_blue_wool_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:light_blue_dye"}
+      ]
+    }
+  }
+}

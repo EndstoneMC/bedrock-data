@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_rabbit",
-    "net_ids": {"smoker": 177, "furnace": 176, "soul_campfire": 179, "campfire": 178},
+    "net_ids": {"smoker": 331, "furnace": 330, "soul_campfire": 333, "campfire": 332},
     "type": "ShapelessRecipe",
     "priority": 70,
     "width": 1,

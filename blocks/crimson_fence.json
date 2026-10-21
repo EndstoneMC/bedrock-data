@@ -2,10 +2,9 @@
   "format_version": "1.0.0",
   "block": {
     "identifier": "minecraft:crimson_fence",
-    "states": {},
-    "default_state": {},
+    "states": {"minecraft:connection_east": [false, true], "minecraft:connection_north": [false, true], "minecraft:connection_south": [false, true], "minecraft:connection_west": [false, true]},
+    "default_state": {"minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_west": false},
     "name_hash": "f4a371d4af1252e1",
-    "data": 0,
     "destroy_speed": 2,
     "explosion_resistance": 3,
     "friction": 0.6,
@@ -21,8 +20,6 @@
     "connection_id": 0,
     "full_support_faces": 0,
     "should_connect_to_redstone": [false, false, false, false, false],
-    "collision_shapes": [[0.375, 0, 0.375, 0.625, 1.5, 0.625]],
-    "outline": [0.375, 0, 0.375, 0.625, 1, 0.625],
     "visual_shape": [0, 0, 0, 1, 1, 1],
     "ui_shape": [0, 0, 0, 1, 1, 1],
     "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
@@ -38,7 +35,22 @@
     "consumer_component": false,
     "tags": ["minecraft:is_axe_item_destructible"],
     "permutations": [
-      {"states": {}, "network_id": -830654345}
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_west": false}, "network_id": -1644913631, "data": 0, "collision_shapes": [[0.375, 0, 0.375, 0.625, 1.5, 0.625]], "outline": [0.375, 0, 0.375, 0.625, 1, 0.625]},
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": true, "minecraft:connection_south": false, "minecraft:connection_west": false}, "network_id": 2108854420, "data": 1, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 0.625]], "outline": [0.375, 0, 0, 0.625, 1, 0.625]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_west": false}, "network_id": -2087859496, "data": 2, "collision_shapes": [[0.375, 0, 0.375, 1, 1.5, 0.625]], "outline": [0.375, 0, 0.375, 1, 1, 0.625]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": true, "minecraft:connection_south": false, "minecraft:connection_west": false}, "network_id": 1831875077, "data": 3, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 0.625], [0.375, 0, 0.375, 1, 1.5, 0.625]], "outline": [0.375, 0, 0, 1, 1, 0.625]},
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": true, "minecraft:connection_west": false}, "network_id": 826565140, "data": 4, "collision_shapes": [[0.375, 0, 0.375, 0.625, 1.5, 1]], "outline": [0.375, 0, 0.375, 0.625, 1, 1]},
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": true, "minecraft:connection_south": true, "minecraft:connection_west": false}, "network_id": -362624351, "data": 5, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 1]], "outline": [0.375, 0, 0, 0.625, 1, 1]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": false, "minecraft:connection_south": true, "minecraft:connection_west": false}, "network_id": 2106768597, "data": 6, "collision_shapes": [[0.375, 0, 0.375, 0.625, 1.5, 1], [0.375, 0, 0.375, 1, 1.5, 0.625]], "outline": [0.375, 0, 0.375, 1, 1, 1]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": true, "minecraft:connection_south": true, "minecraft:connection_west": false}, "network_id": -426571192, "data": 7, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 1], [0.375, 0, 0.375, 1, 1.5, 0.625]], "outline": [0.375, 0, 0, 1, 1, 1]},
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_west": true}, "network_id": 1594747094, "data": 8, "collision_shapes": [[0, 0, 0.375, 0.625, 1.5, 0.625]], "outline": [0, 0, 0.375, 0.625, 1, 0.625]},
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": true, "minecraft:connection_south": false, "minecraft:connection_west": true}, "network_id": -1130806305, "data": 9, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 0.625], [0, 0, 0.375, 0.625, 1.5, 0.625]], "outline": [0, 0, 0, 0.625, 1, 0.625]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_west": true}, "network_id": -1032552925, "data": 10, "collision_shapes": [[0, 0, 0.375, 1, 1.5, 0.625]], "outline": [0, 0, 0.375, 1, 1, 0.625]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": true, "minecraft:connection_south": false, "minecraft:connection_west": true}, "network_id": 776568506, "data": 11, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 0.625], [0, 0, 0.375, 1, 1.5, 0.625]], "outline": [0, 0, 0, 1, 1, 0.625]},
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": true, "minecraft:connection_west": true}, "network_id": 1881871711, "data": 12, "collision_shapes": [[0.375, 0, 0.375, 0.625, 1.5, 1], [0, 0, 0.375, 0.625, 1.5, 0.625]], "outline": [0, 0, 0.375, 0.625, 1, 1]},
+      {"states": {"minecraft:connection_east": false, "minecraft:connection_north": true, "minecraft:connection_south": true, "minecraft:connection_west": true}, "network_id": -1417930922, "data": 13, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 1], [0, 0, 0.375, 0.625, 1.5, 0.625]], "outline": [0, 0, 0, 0.625, 1, 1]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": false, "minecraft:connection_south": true, "minecraft:connection_west": true}, "network_id": 1051462026, "data": 14, "collision_shapes": [[0.375, 0, 0.375, 0.625, 1.5, 1], [0, 0, 0.375, 1, 1.5, 0.625]], "outline": [0, 0, 0.375, 1, 1, 1]},
+      {"states": {"minecraft:connection_east": true, "minecraft:connection_north": true, "minecraft:connection_south": true, "minecraft:connection_west": true}, "network_id": 628735379, "data": 15, "collision_shapes": [[0.375, 0, 0, 0.625, 1.5, 1], [0, 0, 0.375, 1, 1.5, 0.625]], "outline": [0, 0, 0, 1, 1, 1]}
     ]
   }
 }

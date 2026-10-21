@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "cushion_dye_11_13",
+    "net_ids": {"crafting_table": 3456},
+    "type": "UserDataShapelessRecipe",
+    "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:magenta_cushion"},
+      {"item": "minecraft:yellow_dye"}
+    ],
+    "results": [
+      {"item": "minecraft:yellow_cushion"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:yellow_dye"}
+      ]
+    }
+  }
+}

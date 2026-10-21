@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_polished_sulfur_stairs_from_polished_sulfur",
-    "net_ids": {"stonecutter": 266},
+    "net_ids": {"stonecutter": 420},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,
@@ -11,7 +11,7 @@
       {"item": "minecraft:polished_sulfur"}
     ],
     "results": [
-      {"item": "minecraft:polished_sulfur_stairs", "block": {"name": "minecraft:polished_sulfur_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:polished_sulfur_stairs", "block": {"name": "minecraft:polished_sulfur_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

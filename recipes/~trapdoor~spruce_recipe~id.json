@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "TrapdoorSpruce_recipeId",
-    "net_ids": {"crafting_table": 3521},
+    "net_ids": {"crafting_table": 4629},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

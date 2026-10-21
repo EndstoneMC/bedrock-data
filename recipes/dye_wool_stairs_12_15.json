@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "dye_wool_stairs_12_15",
+    "net_ids": {"crafting_table": 4222},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:light_blue_dye"},
+      {"item": "minecraft:white_wool_stairs", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:light_blue_wool_stairs", "block": {"name": "minecraft:light_blue_wool_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:light_blue_dye"}
+      ]
+    }
+  }
+}

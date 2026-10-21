@@ -13,7 +13,7 @@
     "enchant_value": 0,
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
-    "furnace_burn_duration": 100,
+    "furnace_burn_duration": 0,
     "description_id": "item.pale_oak_sapling",
     "tags": [],
     "components": {"minecraft:block": "minecraft:pale_oak_sapling"}

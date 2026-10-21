@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:yellow_cushion",
+    "net_ids": {"crafting_table": 152},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:yellow_wool_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:yellow_cushion"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:yellow_wool_slab"}
+      ]
+    }
+  }
+}

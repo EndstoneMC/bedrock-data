@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cracked_deepslate_bricks_furnace",
-    "net_ids": {"furnace": 1},
+    "net_ids": {"furnace": 155},
     "type": "ShapelessRecipe",
     "priority": 310,
     "width": 1,

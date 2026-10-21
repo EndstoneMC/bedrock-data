@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:camera",
-    "id": 607,
+    "id": 609,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,
@@ -13,7 +13,7 @@
     "enchant_value": 0,
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
-    "furnace_burn_duration": 300,
+    "furnace_burn_duration": 0,
     "description_id": "item.camera",
     "tags": [],
     "components": {

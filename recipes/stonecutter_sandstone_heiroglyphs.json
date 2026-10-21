@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_sandstone_heiroglyphs",
-    "net_ids": {"stonecutter": 728},
+    "net_ids": {"stonecutter": 879},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

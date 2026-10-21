@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:glow_berries",
-    "id": 879,
+    "id": 883,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:lit_pumpkin",
-    "net_ids": {"crafting_table": 1286},
+    "net_ids": {"crafting_table": 1425},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

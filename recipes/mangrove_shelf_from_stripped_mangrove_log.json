@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mangrove_shelf_from_stripped_mangrove_log",
-    "net_ids": {"crafting_table": 356},
+    "net_ids": {"crafting_table": 509},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

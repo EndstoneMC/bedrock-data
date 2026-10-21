@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sign_jungle",
-    "net_ids": {"crafting_table": 611},
+    "net_ids": {"crafting_table": 762},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

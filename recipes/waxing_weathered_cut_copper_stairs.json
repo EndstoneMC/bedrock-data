@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_weathered_cut_copper_stairs",
-    "net_ids": {"crafting_table": 1584},
+    "net_ids": {"crafting_table": 1720},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 2,
@@ -12,7 +12,7 @@
       {"item": "minecraft:honeycomb"}
     ],
     "results": [
-      {"item": "minecraft:waxed_weathered_cut_copper_stairs", "block": {"name": "minecraft:waxed_weathered_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+      {"item": "minecraft:waxed_weathered_cut_copper_stairs", "block": {"name": "minecraft:waxed_weathered_cut_copper_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

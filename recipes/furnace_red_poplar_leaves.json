@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_red_poplar_leaves",
+    "net_ids": {"furnace": 22},
+    "type": "ShapelessRecipe",
+    "priority": 240,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:red_poplar_leaves"}
+    ],
+    "results": [
+      {"item": "minecraft:leaf_litter", "block": {"name": "minecraft:leaf_litter", "states": {"growth": 0, "minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:red_poplar_leaves"}
+      ]
+    }
+  }
+}

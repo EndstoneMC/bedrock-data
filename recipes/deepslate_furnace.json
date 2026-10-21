@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:deepslate_furnace",
-    "net_ids": {"furnace": 3},
+    "net_ids": {"furnace": 157},
     "type": "ShapelessRecipe",
     "priority": 430,
     "width": 1,

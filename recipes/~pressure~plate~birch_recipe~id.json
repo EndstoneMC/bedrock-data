@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "PressurePlateBirch_recipeId",
-    "net_ids": {"crafting_table": 3509},
+    "net_ids": {"crafting_table": 4617},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [
