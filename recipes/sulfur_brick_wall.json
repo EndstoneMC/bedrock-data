@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sulfur_brick_wall",
-    "net_ids": {"crafting_table": 441},
+    "net_ids": {"crafting_table": 3313},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

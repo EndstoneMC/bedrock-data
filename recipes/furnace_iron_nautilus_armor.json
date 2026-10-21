@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_nautilus_armor",
-    "net_ids": {"furnace": 287, "blast_furnace": 288},
+    "net_ids": {"furnace": 3159, "blast_furnace": 3160},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

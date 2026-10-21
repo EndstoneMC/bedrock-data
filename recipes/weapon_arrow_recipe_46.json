@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "weapon_arrow_recipe_46",
-    "net_ids": {"crafting_table": 4753},
+    "net_ids": {"crafting_table": 2855},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [
@@ -61,7 +61,9 @@
         {"item": "minecraft:lingering_potion", "data": 43},
         {"item": "minecraft:lingering_potion", "data": 44},
         {"item": "minecraft:lingering_potion", "data": 45},
-        {"item": "minecraft:lingering_potion", "data": 46}
+        {"item": "minecraft:lingering_potion", "data": 46},
+        {"item": "minecraft:lingering_potion", "data": 47},
+        {"item": "minecraft:lingering_potion", "data": 48}
       ]
     }
   }

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_leggings",
-    "net_ids": {"furnace": 285, "blast_furnace": 286},
+    "net_ids": {"furnace": 3157, "blast_furnace": 3158},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

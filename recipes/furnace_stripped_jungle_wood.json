@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_jungle_wood",
-    "net_ids": {"deprecated": 835},
+    "net_ids": {"deprecated": 3707},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

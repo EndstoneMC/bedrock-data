@@ -13,7 +13,7 @@
     "enchant_value": 0,
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
-    "furnace_burn_duration": 0,
+    "furnace_burn_duration": 300,
     "description_id": "item.dark_oak_fence_gate",
     "tags": [],
     "components": {"minecraft:block": "minecraft:dark_oak_fence_gate"}

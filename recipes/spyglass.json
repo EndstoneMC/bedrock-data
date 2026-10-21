@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:spyglass",
-    "net_ids": {"crafting_table": 1580},
+    "net_ids": {"crafting_table": 4452},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

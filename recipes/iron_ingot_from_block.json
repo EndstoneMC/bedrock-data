@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:iron_ingot_from_block",
-    "net_ids": {"crafting_table": 1384},
+    "net_ids": {"crafting_table": 4256},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

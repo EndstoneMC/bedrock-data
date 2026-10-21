@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:beehive_from_mangrove_planks",
-    "net_ids": {"crafting_table": 1737},
+    "net_ids": {"crafting_table": 4609},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

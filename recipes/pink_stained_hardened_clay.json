@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pink_stained_hardened_clay",
-    "net_ids": {"crafting_table": 734},
+    "net_ids": {"crafting_table": 3606},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

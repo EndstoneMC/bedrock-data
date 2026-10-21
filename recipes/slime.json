@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:slime",
-    "net_ids": {"crafting_table": 1556},
+    "net_ids": {"crafting_table": 4428},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

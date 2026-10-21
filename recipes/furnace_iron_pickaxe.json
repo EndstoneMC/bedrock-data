@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_pickaxe",
-    "net_ids": {"furnace": 291, "blast_furnace": 292},
+    "net_ids": {"furnace": 3163, "blast_furnace": 3164},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

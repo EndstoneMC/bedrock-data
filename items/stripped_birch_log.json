@@ -13,7 +13,7 @@
     "enchant_value": 0,
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
-    "furnace_burn_duration": 0,
+    "furnace_burn_duration": 300,
     "description_id": "item.stripped_birch_log",
     "tags": ["minecraft:logs", "minecraft:logs_that_burn", "minecraft:sulfur_cube_archetype_bouncy"],
     "components": {"minecraft:block": "minecraft:stripped_birch_log"}

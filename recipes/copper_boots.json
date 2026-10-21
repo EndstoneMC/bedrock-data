@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_boots",
-    "net_ids": {"crafting_table": 491},
+    "net_ids": {"crafting_table": 3363},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_sulfur_stairs_from_sulfur",
-    "net_ids": {"stonecutter": 436},
+    "net_ids": {"stonecutter": 3308},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

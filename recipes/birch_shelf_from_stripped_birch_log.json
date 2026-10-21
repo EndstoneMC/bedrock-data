@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:birch_shelf_from_stripped_birch_log",
-    "net_ids": {"crafting_table": 487},
+    "net_ids": {"crafting_table": 3359},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

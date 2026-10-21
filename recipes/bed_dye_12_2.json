@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "bed_dye_12_2",
-    "net_ids": {"crafting_table": 3818},
+    "net_ids": {"crafting_table": 1920},
     "type": "ShapelessRecipe",
     "priority": 50,
     "width": 2,

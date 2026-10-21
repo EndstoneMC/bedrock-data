@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_cobblestone",
-    "net_ids": {"furnace": 186},
+    "net_ids": {"furnace": 3058},
     "type": "ShapelessRecipe",
     "priority": 360,
     "width": 1,

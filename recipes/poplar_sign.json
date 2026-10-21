@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_sign",
-    "net_ids": {"crafting_table": 78},
+    "net_ids": {"crafting_table": 2950},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

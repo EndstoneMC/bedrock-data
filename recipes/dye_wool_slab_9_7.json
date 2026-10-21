@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "dye_wool_slab_9_7",
-    "net_ids": {"crafting_table": 4325},
+    "net_ids": {"crafting_table": 2427},
     "type": "ShapelessRecipe",
     "priority": 50,
     "width": 2,

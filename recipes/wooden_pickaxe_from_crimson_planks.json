@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:wooden_pickaxe_from_crimson_planks",
-    "net_ids": {"crafting_table": 1874},
+    "net_ids": {"crafting_table": 4746},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

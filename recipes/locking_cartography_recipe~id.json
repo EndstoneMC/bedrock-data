@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "locking_cartography_recipeId",
-    "net_ids": {"cartography_table": 4763},
+    "net_ids": {"cartography_table": 2867},
     "type": "MapLockingRecipe",
     "uuid": "602234e4-cac1-4353-8bb7-b1ebff70024b",
     "priority": 0,

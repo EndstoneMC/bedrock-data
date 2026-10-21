@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_shovel",
-    "net_ids": {"furnace": 293, "blast_furnace": 294},
+    "net_ids": {"furnace": 3165, "blast_furnace": 3166},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

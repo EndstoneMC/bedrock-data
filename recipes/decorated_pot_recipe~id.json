@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "decorated_pot_recipeId",
-    "net_ids": {"crafting_table": 4768},
+    "net_ids": {"crafting_table": 2872},
     "type": "DecoratedPotRecipe",
     "uuid": "685a742a-c42e-4a4e-88ea-5eb83fc98e5b",
     "priority": 0,

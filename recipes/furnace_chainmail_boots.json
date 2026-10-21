@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_chainmail_boots",
-    "net_ids": {"furnace": 168, "blast_furnace": 169},
+    "net_ids": {"furnace": 3040, "blast_furnace": 3041},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

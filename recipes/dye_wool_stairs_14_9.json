@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "dye_wool_stairs_14_9",
-    "net_ids": {"crafting_table": 4172},
+    "net_ids": {"crafting_table": 2274},
     "type": "ShapelessRecipe",
     "priority": 50,
     "width": 2,

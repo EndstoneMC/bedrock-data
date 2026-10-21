@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stone_hoe_from_cobbled_deepslate",
-    "net_ids": {"crafting_table": 1780},
+    "net_ids": {"crafting_table": 4652},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

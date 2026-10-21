@@ -1182,7 +1182,7 @@
           {"item": "minecraft:nether_wart"},
           {"item": "minecraft:end_stone", "block": {"name": "minecraft:end_stone", "states": {}}, "block_data": 0},
           {"item": "minecraft:chorus_flower", "block": {"name": "minecraft:chorus_flower", "states": {"age": 0}}, "block_data": 0},
-          {"item": "minecraft:chorus_plant", "block": {"name": "minecraft:chorus_plant", "states": {}}, "block_data": 0},
+          {"item": "minecraft:chorus_plant", "block": {"name": "minecraft:chorus_plant", "states": {"minecraft:connection_down": false, "minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_up": false, "minecraft:connection_west": false}}, "block_data": 0},
           {"item": "minecraft:chorus_fruit"},
           {"item": "minecraft:popped_chorus_fruit"},
           {"item": "minecraft:sponge", "block": {"name": "minecraft:sponge", "states": {}}, "block_data": 0},

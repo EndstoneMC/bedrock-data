@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:green_concrete_stairs",
-    "net_ids": {"crafting_table": 30},
+    "net_ids": {"crafting_table": 2902},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

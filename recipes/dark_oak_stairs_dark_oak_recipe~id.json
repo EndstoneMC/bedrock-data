@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "dark_oak_stairs_dark_oak_recipeId",
-    "net_ids": {"crafting_table": 4665},
+    "net_ids": {"crafting_table": 2767},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

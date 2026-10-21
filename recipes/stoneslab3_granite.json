@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab3_granite",
-    "net_ids": {"crafting_table": 4656},
+    "net_ids": {"crafting_table": 2758},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

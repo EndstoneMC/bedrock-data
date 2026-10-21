@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_spruce_log",
-    "net_ids": {"furnace": 374},
+    "net_ids": {"furnace": 3246},
     "type": "ShapelessRecipe",
     "priority": 90,
     "width": 1,

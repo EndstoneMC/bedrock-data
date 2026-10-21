@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_red_sand",
-    "net_ids": {"furnace": 334},
+    "net_ids": {"furnace": 3206},
     "type": "ShapelessRecipe",
     "priority": 300,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:black_concrete_slab",
-    "net_ids": {"crafting_table": 1},
+    "net_ids": {"crafting_table": 2873},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

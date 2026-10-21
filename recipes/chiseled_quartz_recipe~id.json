@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "chiseled_quartz_recipeId",
-    "net_ids": {"crafting_table": 4666},
+    "net_ids": {"crafting_table": 2768},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:gray_dye_from_ink_bonemeal",
-    "net_ids": {"crafting_table": 1362},
+    "net_ids": {"crafting_table": 4234},
     "type": "ShapelessRecipe",
     "priority": 3,
     "width": 2,

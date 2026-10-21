@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:jungle_stairs",
-    "net_ids": {"crafting_table": 683},
+    "net_ids": {"crafting_table": 3555},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

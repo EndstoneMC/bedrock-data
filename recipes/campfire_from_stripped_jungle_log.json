@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:campfire_from_stripped_jungle_log",
-    "net_ids": {"crafting_table": 1802},
+    "net_ids": {"crafting_table": 4674},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

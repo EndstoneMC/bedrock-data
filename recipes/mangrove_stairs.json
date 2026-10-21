@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mangrove_stairs",
-    "net_ids": {"crafting_table": 1452},
+    "net_ids": {"crafting_table": 4324},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

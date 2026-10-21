@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crimson_hanging_sign",
-    "net_ids": {"crafting_table": 1247},
+    "net_ids": {"crafting_table": 4119},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

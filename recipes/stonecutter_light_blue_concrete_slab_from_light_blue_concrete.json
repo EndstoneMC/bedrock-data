@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_light_blue_concrete_slab_from_light_blue_concrete",
-    "net_ids": {"stonecutter": 107},
+    "net_ids": {"stonecutter": 2979},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

@@ -1,0 +1,43 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:ice_crystal",
+    "states": {"minecraft:block_face": ["down", "up", "north", "south", "west", "east"]},
+    "default_state": {"minecraft:block_face": "up"},
+    "name_hash": "61485b98e75ec68a",
+    "destroy_speed": 1.5,
+    "explosion_resistance": 1.5,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 4,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
+    "is_solid": false,
+    "map_color": "#a0a0ffff",
+    "connection_rule": {"connections_from": 0, "enabled_directions": 60},
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.ice_crystal.name",
+    "block_id": 1503,
+    "thickness": 0,
+    "translucency": 0,
+    "type_light_emission": 4,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 23,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": ["minecraft:is_pickaxe_item_destructible"],
+    "permutations": [
+      {"states": {"minecraft:block_face": "down"}, "network_id": -1896877694, "data": 0, "collision_shapes": [[0.1875, 0.5625, 0.1875, 0.8125, 1, 0.8125]], "outline": [0.1875, 0.5625, 0.1875, 0.8125, 1, 0.8125], "visual_shape": [0.1875, 0.5625, 0.1875, 0.8125, 1, 0.8125], "ui_shape": [0.1875, 0.5625, 0.1875, 0.8125, 1, 0.8125]},
+      {"states": {"minecraft:block_face": "up"}, "network_id": 1179756793, "data": 1, "collision_shapes": [[0.1875, 0, 0.1875, 0.8125, 0.4375, 0.8125]], "outline": [0.1875, 0, 0.1875, 0.8125, 0.4375, 0.8125], "visual_shape": [0.1875, 0, 0.1875, 0.8125, 0.4375, 0.8125], "ui_shape": [0.1875, 0, 0.1875, 0.8125, 0.4375, 0.8125]},
+      {"states": {"minecraft:block_face": "north"}, "network_id": -1623514462, "data": 2, "collision_shapes": [[0.1875, 0.1875, 0.5625, 0.8125, 0.8125, 1]], "outline": [0.1875, 0.1875, 0.5625, 0.8125, 0.8125, 1], "visual_shape": [0.1875, 0.1875, 0.5625, 0.8125, 0.8125, 1], "ui_shape": [0.1875, 0.1875, 0.5625, 0.8125, 0.8125, 1]},
+      {"states": {"minecraft:block_face": "south"}, "network_id": 1897054036, "data": 3, "collision_shapes": [[0.1875, 0.1875, 0, 0.8125, 0.8125, 0.4375]], "outline": [0.1875, 0.1875, 0, 0.8125, 0.8125, 0.4375], "visual_shape": [0.1875, 0.1875, 0, 0.8125, 0.8125, 0.4375], "ui_shape": [0.1875, 0.1875, 0, 0.8125, 0.8125, 0.4375]},
+      {"states": {"minecraft:block_face": "west"}, "network_id": -388000391, "data": 4, "collision_shapes": [[0.5625, 0.1875, 0.1875, 1, 0.8125, 0.8125]], "outline": [0.5625, 0.1875, 0.1875, 1, 0.8125, 0.8125], "visual_shape": [0.5625, 0.1875, 0.1875, 1, 0.8125, 0.8125], "ui_shape": [0.5625, 0.1875, 0.1875, 1, 0.8125, 0.8125]},
+      {"states": {"minecraft:block_face": "east"}, "network_id": 1799341547, "data": 5, "collision_shapes": [[0, 0.1875, 0.1875, 0.4375, 0.8125, 0.8125]], "outline": [0, 0.1875, 0.1875, 0.4375, 0.8125, 0.8125], "visual_shape": [0, 0.1875, 0.1875, 0.4375, 0.8125, 0.8125], "ui_shape": [0, 0.1875, 0.1875, 0.4375, 0.8125, 0.8125]}
+    ]
+  }
+}

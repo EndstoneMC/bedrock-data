@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pale_oak_pressure_plate",
-    "net_ids": {"crafting_table": 564},
+    "net_ids": {"crafting_table": 3436},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crafting_table_weathered_cut_copper",
-    "net_ids": {"crafting_table": 1240},
+    "net_ids": {"crafting_table": 4112},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

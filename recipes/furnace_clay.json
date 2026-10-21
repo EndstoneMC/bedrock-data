@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_clay",
-    "net_ids": {"furnace": 182},
+    "net_ids": {"furnace": 3054},
     "type": "ShapelessRecipe",
     "priority": 440,
     "width": 1,

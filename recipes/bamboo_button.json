@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bamboo_button",
-    "net_ids": {"crafting_table": 1103},
+    "net_ids": {"crafting_table": 3975},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

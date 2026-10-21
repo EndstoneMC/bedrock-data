@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_helmet",
-    "net_ids": {"crafting_table": 495},
+    "net_ids": {"crafting_table": 3367},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

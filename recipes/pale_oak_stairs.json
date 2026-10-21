@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pale_oak_stairs",
-    "net_ids": {"crafting_table": 567},
+    "net_ids": {"crafting_table": 3439},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

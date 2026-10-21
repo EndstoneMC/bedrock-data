@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_ore",
-    "net_ids": {"furnace": 203, "blast_furnace": 204},
+    "net_ids": {"furnace": 3075, "blast_furnace": 3076},
     "type": "ShapelessRecipe",
     "priority": 140,
     "width": 1,

@@ -13,7 +13,7 @@
     "enchant_value": 0,
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
-    "furnace_burn_duration": 0,
+    "furnace_burn_duration": 16000,
     "description_id": "item.coal_block",
     "tags": ["minecraft:sulfur_cube_archetype_regular"],
     "components": {"minecraft:block": "minecraft:coal_block"}

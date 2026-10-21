@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_sponge",
-    "net_ids": {"furnace": 347},
+    "net_ids": {"furnace": 3219},
     "type": "ShapelessRecipe",
     "priority": 610,
     "width": 1,

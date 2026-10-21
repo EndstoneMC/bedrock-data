@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_golden_boots",
-    "net_ids": {"furnace": 247, "blast_furnace": 248},
+    "net_ids": {"furnace": 3119, "blast_furnace": 3120},
     "type": "ShapelessRecipe",
     "priority": 130,
     "width": 1,

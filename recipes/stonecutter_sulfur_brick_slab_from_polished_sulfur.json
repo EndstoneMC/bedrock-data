@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_sulfur_brick_slab_from_polished_sulfur",
-    "net_ids": {"stonecutter": 424},
+    "net_ids": {"stonecutter": 3296},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

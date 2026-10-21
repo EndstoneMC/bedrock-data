@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_potato",
-    "net_ids": {"smoker": 324, "furnace": 323, "soul_campfire": 326, "campfire": 325},
+    "net_ids": {"smoker": 3196, "furnace": 3195, "soul_campfire": 3198, "campfire": 3197},
     "type": "ShapelessRecipe",
     "priority": 40,
     "width": 1,

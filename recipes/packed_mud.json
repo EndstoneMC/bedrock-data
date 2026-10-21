@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:packed_mud",
-    "net_ids": {"crafting_table": 1484},
+    "net_ids": {"crafting_table": 4356},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

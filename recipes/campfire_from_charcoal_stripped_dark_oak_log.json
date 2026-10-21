@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:campfire_from_charcoal_stripped_dark_oak_log",
-    "net_ids": {"crafting_table": 1884},
+    "net_ids": {"crafting_table": 4756},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

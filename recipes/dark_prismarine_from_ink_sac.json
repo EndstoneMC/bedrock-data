@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dark_prismarine_from_ink_sac",
-    "net_ids": {"crafting_table": 656},
+    "net_ids": {"crafting_table": 3528},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

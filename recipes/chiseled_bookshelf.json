@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chiseled_bookshelf",
-    "net_ids": {"crafting_table": 1196},
+    "net_ids": {"crafting_table": 4068},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

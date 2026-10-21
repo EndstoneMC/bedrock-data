@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_trapdoor",
-    "net_ids": {"crafting_table": 82},
+    "net_ids": {"crafting_table": 2954},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

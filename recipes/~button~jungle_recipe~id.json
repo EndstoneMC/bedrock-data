@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "ButtonJungle_recipeId",
-    "net_ids": {"crafting_table": 4620},
+    "net_ids": {"crafting_table": 2722},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [
