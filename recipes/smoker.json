@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smoker",
-    "net_ids": {"crafting_table": 964},
+    "net_ids": {"crafting_table": 815},
     "type": "ShapedRecipe",
     "priority": -1,
     "pattern": [

@@ -10,7 +10,7 @@
     "scale": 0.1,
     "map_water_color": "#60b7ffa6",
     "rain": true,
-    "tags": ["legacy", "frozen", "ocean", "overworld", "spawns_cold_variant_farm_animals", "spawns_polar_bears_on_alternate_blocks"],
+    "tags": ["legacy", "frozen", "ocean", "overworld", "spawns_cold_variant_farm_animals", "spawns_polar_bears_on_alternate_blocks", "fast_fishing", "high_seas"],
     "chunk_gen_data": {
       "climate": {"temperature": 0, "downfall": 0.5, "snow_accumulation_min": 0.125, "snow_accumulation_max": 0.25},
       "consolidated_features": {

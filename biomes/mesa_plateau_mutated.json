@@ -10,7 +10,7 @@
     "scale": 0.3,
     "map_water_color": "#55809ea5",
     "rain": false,
-    "tags": ["animal", "mesa", "monster", "mutated", "overworld", "plateau", "stone", "spawns_mesa_mobs", "spawns_warm_variant_farm_animals"],
+    "tags": ["animal", "mesa", "monster", "mutated", "overworld", "plateau", "stone", "spawns_mesa_mobs", "spawns_warm_variant_farm_animals", "surface_mineshaft"],
     "chunk_gen_data": {
       "climate": {"temperature": 2, "downfall": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {

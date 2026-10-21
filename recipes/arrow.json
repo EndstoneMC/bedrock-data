@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:arrow",
-    "net_ids": {"crafting_table": 998},
+    "net_ids": {"crafting_table": 1196},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

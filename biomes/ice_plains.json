@@ -107,7 +107,8 @@
           {"temperature": 4, "weight": 3}
         ]
       },
-      "multinoise_gen_rules": {"temperature": -1, "humidity": 1, "altitude": 0.2, "weirdness": 1, "weight": 0}
+      "multinoise_gen_rules": {"temperature": -1, "humidity": 1, "altitude": 0.2, "weirdness": 1, "weight": 0},
+      "village_type": 1
     }
   }
 }

@@ -94,7 +94,8 @@
       "has_swamp_surface": false,
       "has_frozen_ocean_surface": false,
       "has_the_end_surface": false,
-      "multinoise_gen_rules": {"temperature": 0, "humidity": -0.5, "altitude": 0.2, "weirdness": 0, "weight": 0}
+      "multinoise_gen_rules": {"temperature": 0, "humidity": -0.5, "altitude": 0.2, "weirdness": 0, "weight": 0},
+      "village_type": 3
     }
   }
 }

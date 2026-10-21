@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_red_sandstone_cut",
-    "net_ids": {"stonecutter": 383},
+    "net_ids": {"stonecutter": 391},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 1,

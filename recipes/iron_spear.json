@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:iron_spear",
-    "net_ids": {"crafting_table": 9},
+    "net_ids": {"crafting_table": 2},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

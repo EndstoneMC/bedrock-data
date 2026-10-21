@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:packed_ice",
-    "net_ids": {"crafting_table": 987},
+    "net_ids": {"crafting_table": 861},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

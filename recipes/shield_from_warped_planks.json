@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:shield_from_warped_planks",
-    "net_ids": {"crafting_table": 1345},
+    "net_ids": {"crafting_table": 1377},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

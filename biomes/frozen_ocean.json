@@ -10,7 +10,7 @@
     "scale": 0.1,
     "map_water_color": "#2570b5a5",
     "rain": true,
-    "tags": ["frozen", "monster", "ocean", "overworld", "spawns_polar_bears_on_alternate_blocks", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "spawns_snow_foxes", "spawns_white_rabbits"],
+    "tags": ["frozen", "monster", "ocean", "overworld", "spawns_polar_bears_on_alternate_blocks", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "spawns_snow_foxes", "spawns_white_rabbits", "fast_fishing", "high_seas"],
     "chunk_gen_data": {
       "climate": {"temperature": 0, "downfall": 0.5, "snow_accumulation_min": 0.125, "snow_accumulation_max": 0.25},
       "consolidated_features": {

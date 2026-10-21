@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:tnt_minecart",
-    "net_ids": {"crafting_table": 708},
+    "net_ids": {"crafting_table": 886},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

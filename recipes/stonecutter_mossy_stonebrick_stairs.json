@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_mossy_stonebrick_stairs",
-    "net_ids": {"stonecutter": 416},
+    "net_ids": {"stonecutter": 410},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 1,

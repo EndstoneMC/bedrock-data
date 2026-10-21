@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_soul_sand_and_stripped_spruce_log",
-    "net_ids": {"crafting_table": 1390},
+    "net_ids": {"crafting_table": 1337},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

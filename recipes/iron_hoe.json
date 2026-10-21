@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:iron_hoe",
-    "net_ids": {"crafting_table": 826},
+    "net_ids": {"crafting_table": 686},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

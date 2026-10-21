@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:gray_dye_from_closed_eyeblossom",
-    "net_ids": {"crafting_table": 74},
+    "net_ids": {"crafting_table": 91},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

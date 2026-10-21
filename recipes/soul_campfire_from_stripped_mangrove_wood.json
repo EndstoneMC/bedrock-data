@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_stripped_mangrove_wood",
-    "net_ids": {"crafting_table": 1263},
+    "net_ids": {"crafting_table": 1289},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

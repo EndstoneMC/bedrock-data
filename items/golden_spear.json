@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:golden_spear",
-    "id": 261,
+    "id": 257,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,
@@ -42,7 +42,9 @@
       },
       "item_tags": ["minecraft:golden_tier", "minecraft:is_spear"],
       "minecraft:cooldown": {"category": "spear", "duration": 0.95, "type": "attack"},
-      "minecraft:damage": {"value": true},
+      "minecraft:damage": {
+        "value": {"$short": 1}
+      },
       "minecraft:display_name": {"value": "item.golden_spear.name"},
       "minecraft:durability": {
         "damage_chance": {"max": 100, "min": 0},
@@ -119,12 +121,12 @@
         ]
       },
       "minecraft:swing_duration": {"value": 0.95},
-      "minecraft:swing_sounds": {"attack_hit": "item.spear.attack_hit", "attack_miss": "item.spear.attack_miss"},
+      "minecraft:swing_sounds": {"attack_hit": "item.golden_spear.attack_hit", "attack_miss": "item.golden_spear.attack_miss"},
       "minecraft:tags": {"tags": ["minecraft:golden_tier", "minecraft:is_spear"]},
       "minecraft:use_modifiers": {
         "emit_vibrations": false,
         "movement_modifier": {"$float": 1},
-        "start_sound": "item.spear.use",
+        "start_sound": "item.golden_spear.use",
         "use_duration": {"$float": 72000}
       }
     }

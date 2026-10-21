@@ -104,7 +104,8 @@
         "pre_hills_edge": [],
         "post_shore_edge": [],
         "climate": []
-      }
+      },
+      "village_type": 3
     }
   }
 }

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dark_oak_chest_boat",
-    "net_ids": {"crafting_table": 808},
+    "net_ids": {"crafting_table": 824},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

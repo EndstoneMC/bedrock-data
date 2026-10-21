@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:birch_fence_gate",
-    "net_ids": {"crafting_table": 279},
+    "net_ids": {"crafting_table": 158},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

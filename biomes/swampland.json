@@ -10,7 +10,7 @@
     "scale": 0.1,
     "map_water_color": "#617b64a5",
     "rain": true,
-    "tags": ["animal", "monster", "overworld", "swamp", "spawns_slimes_on_surface"],
+    "tags": ["animal", "monster", "overworld", "swamp", "spawns_slimes_on_surface", "slime", "swamp_water_huge_mushroom"],
     "chunk_gen_data": {
       "climate": {"temperature": 0.8, "downfall": 0.9, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {

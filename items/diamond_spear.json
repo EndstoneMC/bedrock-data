@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:diamond_spear",
-    "id": 258,
+    "id": 262,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,
@@ -43,7 +43,7 @@
       "item_tags": ["minecraft:diamond_tier", "minecraft:transformable_items", "minecraft:is_spear"],
       "minecraft:cooldown": {"category": "spear", "duration": 1.05, "type": "attack"},
       "minecraft:damage": {
-        "value": {"$byte": 4}
+        "value": {"$short": 4}
       },
       "minecraft:display_name": {"value": "item.diamond_spear.name"},
       "minecraft:durability": {
@@ -121,12 +121,12 @@
         ]
       },
       "minecraft:swing_duration": {"value": 1.05},
-      "minecraft:swing_sounds": {"attack_hit": "item.spear.attack_hit", "attack_miss": "item.spear.attack_miss"},
+      "minecraft:swing_sounds": {"attack_hit": "item.diamond_spear.attack_hit", "attack_miss": "item.diamond_spear.attack_miss"},
       "minecraft:tags": {"tags": ["minecraft:diamond_tier", "minecraft:transformable_items", "minecraft:is_spear"]},
       "minecraft:use_modifiers": {
         "emit_vibrations": false,
         "movement_modifier": {"$float": 1},
-        "start_sound": "item.spear.use",
+        "start_sound": "item.diamond_spear.use",
         "use_duration": {"$float": 72000}
       }
     }

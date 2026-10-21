@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:warped_planks",
-    "net_ids": {"crafting_table": 1080},
+    "net_ids": {"crafting_table": 1177},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

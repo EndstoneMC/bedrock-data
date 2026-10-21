@@ -126,7 +126,8 @@
             "min_passing_neighbors": 1
           }
         ]
-      }
+      },
+      "village_type": 0
     }
   }
 }

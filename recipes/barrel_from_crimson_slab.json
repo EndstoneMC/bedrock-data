@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:barrel_from_crimson_slab",
-    "net_ids": {"deprecated": 1014},
+    "net_ids": {"deprecated": 712},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

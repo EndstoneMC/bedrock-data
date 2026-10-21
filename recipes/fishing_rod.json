@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:fishing_rod",
-    "net_ids": {"crafting_table": 1098},
+    "net_ids": {"crafting_table": 1133},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:wooden_spear",
-    "id": 257,
+    "id": 263,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,
@@ -42,7 +42,9 @@
       },
       "item_tags": ["minecraft:wooden_tier", "minecraft:is_spear"],
       "minecraft:cooldown": {"category": "spear", "duration": 0.65, "type": "attack"},
-      "minecraft:damage": {"value": true},
+      "minecraft:damage": {
+        "value": {"$short": 1}
+      },
       "minecraft:display_name": {"value": "item.wooden_spear.name"},
       "minecraft:durability": {
         "damage_chance": {"max": 100, "min": 0},

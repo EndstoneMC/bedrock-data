@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:host_armor_trim_smithing_template_duplicate",
-    "net_ids": {"crafting_table": 1253},
+    "net_ids": {"crafting_table": 650},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

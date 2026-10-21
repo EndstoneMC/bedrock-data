@@ -12,7 +12,7 @@
     "flame_odds": 0,
     "burn_odds": 0,
     "lava_flammable": false,
-    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
     "is_solid": false,
     "map_color": "#e5e533ff",
     "connection_rule": {"connections_from": 0, "enabled_directions": 60},

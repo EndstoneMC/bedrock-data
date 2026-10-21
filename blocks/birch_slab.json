@@ -13,11 +13,12 @@
     "flame_odds": 5,
     "burn_odds": 20,
     "lava_flammable": true,
-    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
     "is_solid": false,
     "map_color": "#f7e9a3ff",
     "connection_rule": {"connections_from": 0, "enabled_directions": 63},
     "should_connect_to_redstone": [false, false, false, false, false],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
     "translation_key": "tile.wooden_slab.birch.name",
     "block_id": 1060,
     "thickness": 0,
@@ -30,8 +31,8 @@
     "consumer_component": false,
     "tags": ["minecraft:is_axe_item_destructible", "wood"],
     "permutations": [
-      {"states": {"minecraft:vertical_half": "bottom"}, "network_id": -220706847, "data": 0, "full_support_faces": 1, "collision_shapes": [[0, 0, 0, 1, 0.5, 1]], "outline": [0, 0, 0, 1, 0.5, 1], "visual_shape": [0, 0, 0, 1, 0.5, 1], "ui_shape": [0, 0, 0, 1, 0.5, 1], "liquid_clip_shape": [0, 0.5, 0, 1, 1, 1]},
-      {"states": {"minecraft:vertical_half": "top"}, "network_id": -1170222186, "data": 1, "full_support_faces": 2, "redstone": {"redstone_conductor": false, "allows_wire_to_step_down": false}, "collision_shapes": [[0, 0.5, 0, 1, 1, 1]], "outline": [0, 0.5, 0, 1, 1, 1], "visual_shape": [0, 0.5, 0, 1, 1, 1], "ui_shape": [0, 0.5, 0, 1, 1, 1], "liquid_clip_shape": [0, 0, 0, 1, 0.5, 1]}
+      {"states": {"minecraft:vertical_half": "bottom"}, "network_id": -220706847, "data": 0, "full_support_faces": 1, "collision_shapes": [[0, 0, 0, 1, 0.5, 1]], "outline": [0, 0, 0, 1, 0.5, 1], "visual_shape": [0, 0, 0, 1, 0.5, 1], "ui_shape": [0, 0, 0, 1, 0.5, 1]},
+      {"states": {"minecraft:vertical_half": "top"}, "network_id": -1170222186, "data": 1, "full_support_faces": 2, "redstone": {"redstone_conductor": false, "allows_wire_to_step_down": false}, "collision_shapes": [[0, 0.5, 0, 1, 1, 1]], "outline": [0, 0.5, 0, 1, 1, 1], "visual_shape": [0, 0.5, 0, 1, 1, 1], "ui_shape": [0, 0.5, 0, 1, 1, 1]}
     ]
   }
 }

@@ -43,7 +43,7 @@
       "item_tags": ["minecraft:copper_tier", "minecraft:is_spear"],
       "minecraft:cooldown": {"category": "spear", "duration": 0.85, "type": "attack"},
       "minecraft:damage": {
-        "value": {"$byte": 2}
+        "value": {"$short": 2}
       },
       "minecraft:display_name": {"value": "item.copper_spear.name"},
       "minecraft:durability": {
@@ -121,12 +121,12 @@
         ]
       },
       "minecraft:swing_duration": {"value": 0.85},
-      "minecraft:swing_sounds": {"attack_hit": "item.spear.attack_hit", "attack_miss": "item.spear.attack_miss"},
+      "minecraft:swing_sounds": {"attack_hit": "item.copper_spear.attack_hit", "attack_miss": "item.copper_spear.attack_miss"},
       "minecraft:tags": {"tags": ["minecraft:copper_tier", "minecraft:is_spear"]},
       "minecraft:use_modifiers": {
         "emit_vibrations": false,
         "movement_modifier": {"$float": 1},
-        "start_sound": "item.spear.use",
+        "start_sound": "item.copper_spear.use",
         "use_duration": {"$float": 72000}
       }
     }

@@ -92,7 +92,8 @@
       "has_default_overworld_surface": true,
       "has_swamp_surface": false,
       "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false
+      "has_the_end_surface": false,
+      "village_type": 4
     }
   }
 }

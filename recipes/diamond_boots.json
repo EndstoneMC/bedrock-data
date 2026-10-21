@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:diamond_boots",
-    "net_ids": {"crafting_table": 928},
+    "net_ids": {"crafting_table": 765},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

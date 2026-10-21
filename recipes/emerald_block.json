@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:emerald_block",
-    "net_ids": {"crafting_table": 621},
+    "net_ids": {"crafting_table": 1141},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_oxidized_copper_chain",
-    "net_ids": {"crafting_table": 27},
+    "net_ids": {"crafting_table": 46},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:white_concrete_powder_from_bonemeal",
-    "net_ids": {"crafting_table": 254},
+    "net_ids": {"crafting_table": 120},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 3,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pale_oak_slab",
-    "net_ids": {"crafting_table": 113},
+    "net_ids": {"crafting_table": 90},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

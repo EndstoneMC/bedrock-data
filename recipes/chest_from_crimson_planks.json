@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chest_from_crimson_planks",
-    "net_ids": {"crafting_table": 1349},
+    "net_ids": {"crafting_table": 1345},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

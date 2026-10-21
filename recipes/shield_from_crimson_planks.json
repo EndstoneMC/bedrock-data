@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:shield_from_crimson_planks",
-    "net_ids": {"crafting_table": 1339},
+    "net_ids": {"crafting_table": 1327},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [
