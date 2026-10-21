@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_shovel",
-    "net_ids": {"crafting_table": 48},
+    "net_ids": {"crafting_table": 36},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

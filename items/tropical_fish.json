@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:tropical_fish",
-    "id": 288,
+    "id": 295,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

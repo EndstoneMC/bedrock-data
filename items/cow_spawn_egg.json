@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:cow_spawn_egg",
-    "id": 462,
+    "id": 469,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

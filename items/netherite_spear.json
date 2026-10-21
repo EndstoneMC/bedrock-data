@@ -1,0 +1,135 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:netherite_spear",
+    "id": 262,
+    "version": "data_driven",
+    "component_based": true,
+    "max_stack_size": 1,
+    "max_damage": 2030,
+    "damageable": true,
+    "attack_damage": 5,
+    "armor_value": 0,
+    "enchant_value": 15,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.netherite_spear.name",
+    "tags": ["minecraft:netherite_tier", "minecraft:is_spear"],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 3,
+        "creative_group": "",
+        "damage": 5,
+        "enchantable_slot": "melee_spear",
+        "enchantable_value": 15,
+        "foil": false,
+        "frame_count": 1,
+        "hand_equipped": true,
+        "hidden_in_commands": {"$byte": 2},
+        "liquid_clipped": false,
+        "max_stack_size": 1,
+        "minecraft:icon": {
+          "textures": {"default": "netherite_spear"}
+        },
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 1440000
+      },
+      "item_tags": ["minecraft:netherite_tier", "minecraft:is_spear"],
+      "minecraft:cooldown": {"category": "spear", "duration": 1.15, "type": "attack"},
+      "minecraft:damage": {
+        "value": {"$byte": 5}
+      },
+      "minecraft:display_name": {"value": "item.netherite_spear.name"},
+      "minecraft:durability": {
+        "damage_chance": {"max": 100, "min": 0},
+        "max_durability": 2030
+      },
+      "minecraft:enchantable": {
+        "slot": "melee_spear",
+        "value": {"$byte": 15}
+      },
+      "minecraft:fire_resistant": {"value": true},
+      "minecraft:hand_equipped": {"value": true},
+      "minecraft:kinetic_weapon": {
+        "minecraft:kinetic_weapon": {
+          "creative_reach": {
+            "max": 7.5,
+            "min": {"$float": 2}
+          },
+          "damage_conditions": {
+            "max_duration": {"$short": 175},
+            "min_relative_speed": 4.6,
+            "min_speed": {"$float": 0}
+          },
+          "damage_modifier": {"$float": 0},
+          "damage_multiplier": 1.2,
+          "delay": {"$short": 8},
+          "dismount_conditions": {
+            "max_duration": {"$short": 50},
+            "min_relative_speed": {"$float": 0},
+            "min_speed": {"$float": 9}
+          },
+          "hitbox_margin": 0.25,
+          "knockback_conditions": {
+            "max_duration": {"$short": 110},
+            "min_relative_speed": {"$float": 0},
+            "min_speed": 5.1
+          },
+          "reach": {
+            "max": 4.5,
+            "min": {"$float": 2}
+          }
+        }
+      },
+      "minecraft:max_stack_size": {"value": true},
+      "minecraft:piercing_weapon": {
+        "creative_reach": {
+          "max": 7.5,
+          "min": {"$float": 2}
+        },
+        "hitbox_margin": 0.25,
+        "reach": {
+          "max": 4.5,
+          "min": {"$float": 2}
+        }
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              {"name": "minecraft:netherite_spear"}
+            ],
+            "repair_amount": {
+              "expression": "context.other->query.remaining_durability",
+              "version": {"$short": 13}
+            }
+          },
+          {
+            "items": [
+              {"name": "minecraft:netherite_ingot"}
+            ],
+            "repair_amount": {
+              "expression": "query.max_durability * 0.25",
+              "version": {"$short": 13}
+            }
+          }
+        ]
+      },
+      "minecraft:swing_duration": {"value": 1.15},
+      "minecraft:swing_sounds": {"attack_hit": "item.spear.attack_hit", "attack_miss": "item.spear.attack_miss"},
+      "minecraft:tags": {"tags": ["minecraft:netherite_tier", "minecraft:is_spear"]},
+      "minecraft:use_modifiers": {
+        "emit_vibrations": false,
+        "movement_modifier": {"$float": 1},
+        "start_sound": "item.spear.use",
+        "use_duration": {"$float": 72000}
+      }
+    }
+  }
+}

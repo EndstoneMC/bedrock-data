@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:black_stained_glass_from_ink_sac",
-    "net_ids": {"crafting_table": 283},
+    "net_ids": {"crafting_table": 313},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

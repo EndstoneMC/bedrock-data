@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:guardian_spawn_egg",
-    "id": 487,
+    "id": 494,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

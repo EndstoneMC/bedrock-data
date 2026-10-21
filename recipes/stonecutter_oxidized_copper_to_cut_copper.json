@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_oxidized_copper_to_cut_copper",
-    "net_ids": {"stonecutter": 1213},
+    "net_ids": {"stonecutter": 635},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

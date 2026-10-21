@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:sweet_berries",
-    "id": 309,
+    "id": 316,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brewing_stand",
-    "net_ids": {"crafting_table": 1205},
+    "net_ids": {"crafting_table": 719},
     "type": "ShapedRecipe",
     "priority": -1,
     "pattern": [

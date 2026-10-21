@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:rabbit_spawn_egg",
-    "id": 485,
+    "id": 492,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

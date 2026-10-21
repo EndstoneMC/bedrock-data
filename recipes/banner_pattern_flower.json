@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:banner_pattern_flower",
-    "net_ids": {"crafting_table": 544},
+    "net_ids": {"crafting_table": 577},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

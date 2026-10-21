@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brown_stained_glass_from_cocoa_beans",
-    "net_ids": {"crafting_table": 242},
+    "net_ids": {"crafting_table": 129},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

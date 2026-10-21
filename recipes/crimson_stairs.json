@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crimson_stairs",
-    "net_ids": {"crafting_table": 657},
+    "net_ids": {"crafting_table": 774},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

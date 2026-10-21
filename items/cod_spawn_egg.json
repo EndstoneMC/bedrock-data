@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:cod_spawn_egg",
-    "id": 507,
+    "id": 514,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

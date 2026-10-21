@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:snowball",
-    "id": 399,
+    "id": 406,
     "version": "none",
     "component_based": true,
     "max_stack_size": 16,

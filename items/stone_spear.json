@@ -1,0 +1,134 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:stone_spear",
+    "id": 260,
+    "version": "data_driven",
+    "component_based": true,
+    "max_stack_size": 1,
+    "max_damage": 130,
+    "damageable": true,
+    "attack_damage": 2,
+    "armor_value": 0,
+    "enchant_value": 5,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.stone_spear.name",
+    "tags": ["minecraft:stone_tier", "minecraft:is_spear"],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 3,
+        "creative_group": "",
+        "damage": 2,
+        "enchantable_slot": "melee_spear",
+        "enchantable_value": 5,
+        "foil": false,
+        "frame_count": 1,
+        "hand_equipped": true,
+        "hidden_in_commands": {"$byte": 2},
+        "liquid_clipped": false,
+        "max_stack_size": 1,
+        "minecraft:icon": {
+          "textures": {"default": "stone_spear"}
+        },
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 1440000
+      },
+      "item_tags": ["minecraft:stone_tier", "minecraft:is_spear"],
+      "minecraft:cooldown": {"category": "spear", "duration": 0.75, "type": "attack"},
+      "minecraft:damage": {
+        "value": {"$byte": 2}
+      },
+      "minecraft:display_name": {"value": "item.stone_spear.name"},
+      "minecraft:durability": {
+        "damage_chance": {"max": 100, "min": 0},
+        "max_durability": 130
+      },
+      "minecraft:enchantable": {
+        "slot": "melee_spear",
+        "value": {"$byte": 5}
+      },
+      "minecraft:hand_equipped": {"value": true},
+      "minecraft:kinetic_weapon": {
+        "minecraft:kinetic_weapon": {
+          "creative_reach": {
+            "max": 7.5,
+            "min": {"$float": 2}
+          },
+          "damage_conditions": {
+            "max_duration": {"$short": 275},
+            "min_relative_speed": 4.6,
+            "min_speed": {"$float": 0}
+          },
+          "damage_modifier": {"$float": 0},
+          "damage_multiplier": 0.82,
+          "delay": {"$short": 14},
+          "dismount_conditions": {
+            "max_duration": {"$short": 90},
+            "min_relative_speed": {"$float": 0},
+            "min_speed": {"$float": 13}
+          },
+          "hitbox_margin": 0.25,
+          "knockback_conditions": {
+            "max_duration": {"$short": 180},
+            "min_relative_speed": {"$float": 0},
+            "min_speed": 5.1
+          },
+          "reach": {
+            "max": 4.5,
+            "min": {"$float": 2}
+          }
+        }
+      },
+      "minecraft:max_stack_size": {"value": true},
+      "minecraft:piercing_weapon": {
+        "creative_reach": {
+          "max": 7.5,
+          "min": {"$float": 2}
+        },
+        "hitbox_margin": 0.25,
+        "reach": {
+          "max": 4.5,
+          "min": {"$float": 2}
+        }
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              {"name": "minecraft:stone_spear"}
+            ],
+            "repair_amount": {
+              "expression": "context.other->query.remaining_durability",
+              "version": {"$short": 13}
+            }
+          },
+          {
+            "items": [
+              {"tags": "q.all_tags('minecraft:stone_tool_materials')"}
+            ],
+            "repair_amount": {
+              "expression": "query.max_durability * 0.25",
+              "version": {"$short": 13}
+            }
+          }
+        ]
+      },
+      "minecraft:swing_duration": {"value": 0.75},
+      "minecraft:swing_sounds": {"attack_hit": "item.spear.attack_hit", "attack_miss": "item.spear.attack_miss"},
+      "minecraft:tags": {"tags": ["minecraft:stone_tier", "minecraft:is_spear"]},
+      "minecraft:use_modifiers": {
+        "emit_vibrations": false,
+        "movement_modifier": {"$float": 1},
+        "start_sound": "item.spear.use",
+        "use_duration": {"$float": 72000}
+      }
+    }
+  }
+}

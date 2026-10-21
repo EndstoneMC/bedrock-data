@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_deepslate",
-    "net_ids": {"crafting_table": 1060},
+    "net_ids": {"crafting_table": 942},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

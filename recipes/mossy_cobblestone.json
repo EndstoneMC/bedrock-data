@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mossy_cobblestone",
-    "net_ids": {"crafting_table": 986},
+    "net_ids": {"crafting_table": 1034},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

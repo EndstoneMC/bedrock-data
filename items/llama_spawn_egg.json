@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:llama_spawn_egg",
-    "id": 500,
+    "id": 507,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

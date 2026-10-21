@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_stonebrick_stairs2",
-    "net_ids": {"stonecutter": 80},
+    "net_ids": {"stonecutter": 91},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,

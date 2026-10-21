@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "StoneSlab_Brick_recipeId",
-    "net_ids": {"crafting_table": 3179},
+    "net_ids": {"crafting_table": 3188},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

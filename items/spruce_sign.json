@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:spruce_sign",
-    "id": 608,
+    "id": 615,
     "version": "none",
     "component_based": false,
     "max_stack_size": 16,

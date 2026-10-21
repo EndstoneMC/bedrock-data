@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sign_darkoak",
-    "net_ids": {"crafting_table": 187},
+    "net_ids": {"crafting_table": 182},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

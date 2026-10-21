@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:purple_dye",
-    "net_ids": {"crafting_table": 767},
+    "net_ids": {"crafting_table": 929},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

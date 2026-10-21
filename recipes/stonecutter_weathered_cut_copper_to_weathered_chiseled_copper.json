@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_weathered_cut_copper_to_weathered_chiseled_copper",
-    "net_ids": {"stonecutter": 447},
+    "net_ids": {"stonecutter": 501},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

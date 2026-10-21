@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_weathered_copper_lantern",
-    "net_ids": {"crafting_table": 46},
+    "net_ids": {"crafting_table": 44},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

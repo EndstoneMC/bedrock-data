@@ -14,6 +14,7 @@
     "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
     "is_solid": false,
     "map_color": "#707070ff",
+    "connection_rule": {"connections_from": 0, "enabled_directions": 60},
     "full_support_faces": 0,
     "should_connect_to_redstone": [false, false, false, false, false],
     "collision_shapes": [[0, 0, 0, 1, 0.3125, 1], [0, 0, 0, 0.125, 1, 1], [0, 0, 0, 1, 1, 0.125], [0.875, 0, 0, 1, 1, 1], [0, 0, 0.875, 1, 1, 1]],

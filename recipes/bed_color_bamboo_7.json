@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "bed_color_bamboo_7",
-    "net_ids": {"crafting_table": 2847},
+    "net_ids": {"crafting_table": 2856},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

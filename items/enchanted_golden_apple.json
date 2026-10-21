@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:enchanted_golden_apple",
-    "id": 281,
+    "id": 288,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:cooked_chicken",
-    "id": 298,
+    "id": 305,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

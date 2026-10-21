@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:polar_bear_spawn_egg",
-    "id": 499,
+    "id": 506,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

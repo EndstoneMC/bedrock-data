@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "PressurePlateAcacia_recipeId",
-    "net_ids": {"crafting_table": 3160},
+    "net_ids": {"crafting_table": 3169},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

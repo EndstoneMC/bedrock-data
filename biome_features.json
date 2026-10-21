@@ -3003,6 +3003,44 @@
       "pass": "surface_pass",
       "can_use_internal_feature": true
     },
+    "minecraft:crimson_fungus_warped_feature": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "33.000000", "max_value_type": 61, "max_value": "120.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 61,
+        "iterations": "1.000000"
+      },
+      "feature": "minecraft:crimson_fungus_scatter_feature",
+      "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:crimson_roots_warped_feature": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "120.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 61,
+        "iterations": "1.000000"
+      },
+      "feature": "minecraft:crimson_roots_scatter_feature",
+      "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
     "minecraft:huge_warped_fungus_feature": {
       "scatter": {
         "coordinates": [

@@ -16,6 +16,7 @@
     "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
     "is_solid": false,
     "map_color": "#fffcf5ff",
+    "connection_rule": {"connections_from": 0, "enabled_directions": 63},
     "should_connect_to_redstone": [false, false, false, false, false],
     "translation_key": "tile.stone_slab4.smooth_quartz.name",
     "block_id": 1153,

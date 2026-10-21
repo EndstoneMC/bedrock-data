@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stone_spear",
+    "net_ids": {"crafting_table": 6},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "  A",
+      " B ",
+      "B  "
+    ],
+    "key": {
+      "A": {"tag": "minecraft:stone_tool_materials"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stone_spear"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:stone_tool_materials"}
+      ]
+    }
+  }
+}

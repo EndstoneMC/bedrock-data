@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "shulkerBox_shulker_box_color_block_19_7_0",
-    "net_ids": {"crafting_table": 1724},
+    "net_ids": {"crafting_table": 1733},
     "type": "UserDataShapelessRecipe",
     "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
     "priority": 0,

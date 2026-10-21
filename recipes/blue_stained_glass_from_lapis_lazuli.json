@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:blue_stained_glass_from_lapis_lazuli",
-    "net_ids": {"crafting_table": 117},
+    "net_ids": {"crafting_table": 135},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

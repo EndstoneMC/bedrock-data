@@ -25,6 +25,8 @@
           "minecraft:nether_cave_carver_feature"
         ],
         "surface_pass": [
+          "minecraft:crimson_fungus_warped_feature",
+          "minecraft:crimson_roots_warped_feature",
           "minecraft:huge_warped_fungus_feature",
           "minecraft:nether_sprouts_feature_rules",
           "minecraft:netherwart_forest_trees_feature",

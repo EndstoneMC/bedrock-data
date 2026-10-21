@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonebrick",
-    "net_ids": {"crafting_table": 401},
+    "net_ids": {"crafting_table": 408},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

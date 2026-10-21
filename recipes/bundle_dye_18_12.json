@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "bundle_dye_18_12",
-    "net_ids": {"crafting_table": 2062},
+    "net_ids": {"crafting_table": 2071},
     "type": "UserDataShapelessRecipe",
     "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
     "priority": 0,

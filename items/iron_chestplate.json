@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:iron_chestplate",
-    "id": 369,
+    "id": 376,
     "version": "none",
     "component_based": false,
     "max_stack_size": 1,

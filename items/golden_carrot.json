@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:golden_carrot",
-    "id": 305,
+    "id": 312,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:baked_potato",
-    "id": 303,
+    "id": 310,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

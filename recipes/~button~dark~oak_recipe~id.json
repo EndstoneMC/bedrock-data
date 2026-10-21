@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "ButtonDarkOak_recipeId",
-    "net_ids": {"crafting_table": 3163},
+    "net_ids": {"crafting_table": 3172},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

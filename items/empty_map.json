@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:empty_map",
-    "id": 548,
+    "id": 555,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

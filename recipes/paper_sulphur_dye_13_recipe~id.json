@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "paper_sulphur_dye_13_recipeId",
-    "net_ids": {"crafting_table": 3229},
+    "net_ids": {"crafting_table": 3238},
     "type": "ShapelessRecipe",
     "priority": 50,
     "width": 2,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:oak_wood",
-    "net_ids": {"crafting_table": 573},
+    "net_ids": {"crafting_table": 600},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

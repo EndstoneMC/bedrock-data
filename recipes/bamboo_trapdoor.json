@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bamboo_trapdoor",
-    "net_ids": {"crafting_table": 961},
+    "net_ids": {"crafting_table": 1250},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chiseled_polished_blackstone",
-    "net_ids": {"crafting_table": 1184},
+    "net_ids": {"crafting_table": 629},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

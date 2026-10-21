@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crimson_button",
-    "net_ids": {"crafting_table": 1154},
+    "net_ids": {"crafting_table": 744},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

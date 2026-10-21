@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:yellow_banner",
-    "net_ids": {"crafting_table": 292},
+    "net_ids": {"crafting_table": 294},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
