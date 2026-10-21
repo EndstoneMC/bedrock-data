@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_birch_log",
-    "net_ids": {"furnace": 2},
+    "net_ids": {"furnace": 84},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

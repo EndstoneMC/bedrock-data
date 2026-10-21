@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_spear",
-    "net_ids": {"furnace": 63, "blast_furnace": 64},
+    "net_ids": {"furnace": 133, "blast_furnace": 134},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

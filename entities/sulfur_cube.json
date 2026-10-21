@@ -1,0 +1,13 @@
+{
+  "format_version": "1.0.0",
+  "entity": {
+    "identifier": "minecraft:sulfur_cube",
+    "rid": 153,
+    "bid": "",
+    "has_spawn_egg": true,
+    "summonable": true,
+    "properties": {
+      "minecraft:sulfur_cube_archetype": {"type": "enum", "values": ["none", "bouncy", "regular", "slow_bouncy", "slow_flat", "fast_flat", "light", "fast_sliding", "slow_sliding", "sticky", "high_resistance", "explosive", "hot"]}
+    }
+  }
+}

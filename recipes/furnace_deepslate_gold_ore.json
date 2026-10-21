@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_deepslate_gold_ore",
-    "net_ids": {"furnace": 1279, "blast_furnace": 1280},
+    "net_ids": {"furnace": 1173, "blast_furnace": 1174},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

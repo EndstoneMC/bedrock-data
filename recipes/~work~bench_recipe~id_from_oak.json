@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:WorkBench_recipeId_from_oak",
-    "net_ids": {"crafting_table": 692},
+    "net_ids": {"crafting_table": 30},
     "type": "ShapedRecipe",
-    "priority": -1,
+    "priority": 1,
     "pattern": [
       "AA",
       "AA"

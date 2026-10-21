@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_dark_oak_log",
-    "net_ids": {"furnace": 16},
+    "net_ids": {"furnace": 88},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

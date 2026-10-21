@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_copper_block",
-    "net_ids": {"crafting_table": 968},
+    "net_ids": {"crafting_table": 1154},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 2,

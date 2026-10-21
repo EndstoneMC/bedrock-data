@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_log",
-    "net_ids": {"furnace": 1102},
+    "net_ids": {"furnace": 1546},
     "type": "ShapelessRecipe",
     "priority": -1,
     "width": 1,

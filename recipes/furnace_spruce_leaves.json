@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_spruce_leaves",
-    "net_ids": {"furnace": 22},
+    "net_ids": {"furnace": 83},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

@@ -16,6 +16,6 @@
     "furnace_burn_duration": 0,
     "description_id": "item.deepslate_brick_double_slab",
     "tags": [],
-    "components": {"minecraft:block": "minecraft:deepslate_brick_double_slab"}
+    "components": {"minecraft:block": "minecraft:deepslate_brick_double_slab", "minecraft:stacked_by_data": true}
   }
 }

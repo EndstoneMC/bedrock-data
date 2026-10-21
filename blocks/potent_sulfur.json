@@ -2,10 +2,9 @@
   "format_version": "1.0.0",
   "block": {
     "identifier": "minecraft:potent_sulfur",
-    "states": {},
-    "default_state": {},
+    "states": {"potent_sulfur_state": ["dry", "wet", "dormant", "erupting", "continuous"]},
+    "default_state": {"potent_sulfur_state": "dry"},
     "name_hash": "96f9a0bd9aea7110",
-    "data": 0,
     "destroy_speed": 1.5,
     "explosion_resistance": 6,
     "friction": 0.6,
@@ -37,7 +36,11 @@
     "consumer_component": false,
     "tags": ["minecraft:is_pickaxe_item_destructible"],
     "permutations": [
-      {"states": {}, "network_id": -714919926}
+      {"states": {"potent_sulfur_state": "dry"}, "network_id": -660266133, "data": 0},
+      {"states": {"potent_sulfur_state": "wet"}, "network_id": 211563958, "data": 1},
+      {"states": {"potent_sulfur_state": "dormant"}, "network_id": -1539185341, "data": 2},
+      {"states": {"potent_sulfur_state": "erupting"}, "network_id": -1512648217, "data": 3},
+      {"states": {"potent_sulfur_state": "continuous"}, "network_id": 1688575440, "data": 4}
     ]
   }
 }

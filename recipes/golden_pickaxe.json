@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:golden_pickaxe",
-    "net_ids": {"crafting_table": 1338},
+    "net_ids": {"crafting_table": 1472},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

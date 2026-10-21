@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.red_sand",
-    "tags": ["minecraft:sand", "minecraft:sulfur_cube_archetype_regular"],
+    "tags": ["minecraft:sand"],
     "components": {"minecraft:block": "minecraft:red_sand"}
   }
 }

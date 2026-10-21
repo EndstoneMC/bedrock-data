@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_oxidized_copper_trapdoor",
-    "net_ids": {"crafting_table": 668},
+    "net_ids": {"crafting_table": 674},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 2,

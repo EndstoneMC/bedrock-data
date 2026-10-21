@@ -6,7 +6,7 @@
     "default_state": {"upside_down_bit": false, "weirdo_direction": 0},
     "name_hash": "6c46181f31f27cee",
     "destroy_speed": 1.5,
-    "explosion_resistance": 3,
+    "explosion_resistance": 6,
     "friction": 0.6,
     "light_dampening": 0,
     "light_emission": 0,

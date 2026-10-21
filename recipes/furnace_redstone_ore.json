@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_redstone_ore",
-    "net_ids": {"furnace": 1381, "blast_furnace": 1382},
+    "net_ids": {"furnace": 1084, "blast_furnace": 1085},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

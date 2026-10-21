@@ -6,7 +6,7 @@
     "default_state": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false},
     "name_hash": "f0541babec9b345d",
     "destroy_speed": 1.5,
-    "explosion_resistance": 3,
+    "explosion_resistance": 6,
     "friction": 0.6,
     "light_dampening": 0,
     "light_emission": 0,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_cut_copper_slab",
-    "net_ids": {"crafting_table": 1133},
+    "net_ids": {"crafting_table": 1407},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 2,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "cloning_cartography_recipeId",
-    "net_ids": {"cartography_table": 3582},
+    "net_ids": {"cartography_table": 3652},
     "type": "MapCloningRecipe",
     "uuid": "442d85ed-8272-4543-a6f1-418f90ded05d",
     "priority": 0,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sandstone_stairs_from_chiseled",
-    "net_ids": {"crafting_table": 198},
+    "net_ids": {"crafting_table": 271},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

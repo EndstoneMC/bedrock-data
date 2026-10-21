@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:orange_bundle",
-    "id": 272,
+    "id": 277,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,

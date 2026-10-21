@@ -130,6 +130,7 @@
         "emit_vibrations": false,
         "movement_modifier": {"$float": 1},
         "start_sound": "item.wooden_spear.use",
+        "start_using": "always",
         "use_duration": {"$float": 72000}
       }
     }

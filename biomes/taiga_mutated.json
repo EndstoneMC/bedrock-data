@@ -67,10 +67,6 @@
         "first_pass": [
           "minecraft:taiga_first_double_plant_fern_feature"
         ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
-        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -80,6 +76,10 @@
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature",
           "minecraft:taiga_surface_trees_feature"
+        ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
         ]
       },
       "surface_builder_data": {

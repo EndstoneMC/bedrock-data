@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:carrot_on_a_stick",
-    "net_ids": {"crafting_table": 1459},
+    "net_ids": {"crafting_table": 1552},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -1,5 +1,5 @@
-# Minecraft: Bedrock Edition Data (r26_u2)
+# Minecraft: Bedrock Edition Data (r26_u3)
 
-- **Current Release:** r26_u2
-- **Minecraft Version:** 1.26.23.1 (stable)
-- **Network Version:** 975
+- **Current Release:** r26_u3
+- **Minecraft Version:** 1.26.36.1 (stable)
+- **Network Version:** 1001

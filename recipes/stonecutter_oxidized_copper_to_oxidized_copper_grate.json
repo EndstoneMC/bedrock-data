@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_oxidized_copper_to_oxidized_copper_grate",
-    "net_ids": {"stonecutter": 597},
+    "net_ids": {"stonecutter": 656},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

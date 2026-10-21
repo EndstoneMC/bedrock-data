@@ -1,0 +1,150 @@
+{
+  "format_version": "1.0.0",
+  "biome": {
+    "identifier": "minecraft:sulfur_caves",
+    "id": 194,
+    "temperature": 0.8,
+    "downfall": 0.4,
+    "foliage_snow": 0,
+    "depth": 0.1,
+    "scale": 0.2,
+    "map_water_color": "#60b7ffa6",
+    "rain": true,
+    "tags": ["caves", "sulfur_caves", "overworld", "monster"],
+    "chunk_gen_data": {
+      "climate": {"temperature": 0.8, "downfall": 0.4, "snow_accumulation_min": 0, "snow_accumulation_max": 0},
+      "consolidated_features": {
+        "after_underground_pass": [
+          "minecraft:overworld_underground_glow_lichen_feature"
+        ],
+        "after_surface_pass": [
+          "minecraft:overworld_after_surface_extra_brown_mushroom_feature_rules",
+          "minecraft:overworld_after_surface_extra_red_mushroom_feature_rules",
+          "minecraft:overworld_after_surface_firefly_bush_water_cluster",
+          "minecraft:overworld_after_surface_flowers_feature_rules",
+          "minecraft:overworld_after_surface_pumpkin_feature_rules",
+          "minecraft:overworld_after_surface_reeds_feature_rules",
+          "minecraft:overworld_after_surface_tall_grass_feature_rules",
+          "minecraft:overworld_amethyst_geode_feature",
+          "minecraft:overworld_underwater_magma_feature",
+          "minecraft:sulfur_caves_after_surface_spike_cluster_feature_rules",
+          "minecraft:sulfur_caves_after_surface_sulfur_spike_feature_rules"
+        ],
+        "underground_pass": [
+          "minecraft:overworld_underground_andesite_feature",
+          "minecraft:overworld_underground_andesite_lower_feature",
+          "minecraft:overworld_underground_andesite_upper_feature",
+          "minecraft:overworld_underground_coal_ore_feature",
+          "minecraft:overworld_underground_coal_ore_lower_feature",
+          "minecraft:overworld_underground_coal_ore_upper_feature",
+          "minecraft:overworld_underground_copper_ore_feature",
+          "minecraft:overworld_underground_diamond_ore_buried_feature",
+          "minecraft:overworld_underground_diamond_ore_feature",
+          "minecraft:overworld_underground_diamond_ore_feature_square",
+          "minecraft:overworld_underground_diamond_ore_large_feature",
+          "minecraft:overworld_underground_diorite_feature",
+          "minecraft:overworld_underground_diorite_lower_feature",
+          "minecraft:overworld_underground_diorite_upper_feature",
+          "minecraft:overworld_underground_dirt_feature",
+          "minecraft:overworld_underground_extra_gravel_ore_feature",
+          "minecraft:overworld_underground_gold_ore_feature",
+          "minecraft:overworld_underground_gold_ore_lower_feature",
+          "minecraft:overworld_underground_granite_feature",
+          "minecraft:overworld_underground_granite_lower_feature",
+          "minecraft:overworld_underground_granite_upper_feature",
+          "minecraft:overworld_underground_gravel_ore_feature",
+          "minecraft:overworld_underground_iron_ore_feature",
+          "minecraft:overworld_underground_iron_ore_middle_feature",
+          "minecraft:overworld_underground_iron_ore_small_feature",
+          "minecraft:overworld_underground_iron_ore_upper_feature",
+          "minecraft:overworld_underground_lapis_ore_buried_feature",
+          "minecraft:overworld_underground_lapis_ore_feature",
+          "minecraft:overworld_underground_redstone_ore_feature",
+          "minecraft:overworld_underground_redstone_ore_lower_feature",
+          "minecraft:overworld_underground_tuff_feature"
+        ],
+        "before_underground_pass": [
+          "minecraft:overworld_underground_deepslate_feature"
+        ],
+        "surface_pass": [
+          "minecraft:minecraft:overworld_surface_sand_feature",
+          "minecraft:overworld_surface_clay_feature",
+          "minecraft:overworld_surface_gravel_feature",
+          "minecraft:overworld_surface_springs_feature",
+          "minecraft:sulfur_caves_surface_sulfur_pool_with_potent_sulfur_feature_rules"
+        ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
+        "before_surface_pass": [
+          "minecraft:sulfur_caves_before_surface_sulfur_spring_trail_to_surface_feature_rules"
+        ]
+      },
+      "surface_builder_data": {
+        "has_default_overworld_surface": false,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false,
+        "noise_gradient_surface": {
+          "non_replaceable_blocks": [
+            {"name": "minecraft:bedrock", "states": {"infiniburn_bit": false}}
+          ],
+          "gradient_block_ranges": [
+            {
+              "noise": "",
+              "threshold": 0,
+              "range": {"min": -0.4, "max": -0.1},
+              "block_runtime_id": {"name": "minecraft:cinnabar", "states": {}}
+            },
+            {
+              "noise": "",
+              "threshold": 0,
+              "range": {"min": 0, "max": 0.4},
+              "block_runtime_id": {"name": "minecraft:sulfur", "states": {}}
+            },
+            {
+              "noise": "",
+              "threshold": 0,
+              "range": {"min": 0.4, "max": 1},
+              "block_runtime_id": {"name": "minecraft:cinnabar", "states": {}}
+            }
+          ],
+          "noise_descriptor": {"name": "minecraft:sulfur_cave_gradient", "first_octave": -5, "amplitudes": [1, 0, 1]}
+        }
+      },
+      "subsurface_builder_data": {
+        "has_default_overworld_surface": false,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false,
+        "noise_gradient_surface": {
+          "non_replaceable_blocks": [
+            {"name": "minecraft:bedrock", "states": {"infiniburn_bit": false}}
+          ],
+          "gradient_block_ranges": [
+            {
+              "noise": "",
+              "threshold": 0,
+              "range": {"min": -0.4, "max": -0.1},
+              "block_runtime_id": {"name": "minecraft:cinnabar", "states": {}}
+            },
+            {
+              "noise": "",
+              "threshold": 0,
+              "range": {"min": 0, "max": 0.4},
+              "block_runtime_id": {"name": "minecraft:sulfur", "states": {}}
+            },
+            {
+              "noise": "",
+              "threshold": 0,
+              "range": {"min": 0.4, "max": 1},
+              "block_runtime_id": {"name": "minecraft:cinnabar", "states": {}}
+            }
+          ],
+          "noise_descriptor": {"name": "minecraft:sulfur_cave_gradient", "first_octave": -5, "amplitudes": [1, 0, 1]}
+        }
+      }
+    }
+  }
+}

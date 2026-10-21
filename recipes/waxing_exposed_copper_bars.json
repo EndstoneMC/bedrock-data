@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_exposed_copper_bars",
-    "net_ids": {"crafting_table": 106},
+    "net_ids": {"crafting_table": 185},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

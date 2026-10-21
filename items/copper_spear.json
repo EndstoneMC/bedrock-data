@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:copper_spear",
-    "id": 262,
+    "id": 260,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,
@@ -127,6 +127,7 @@
         "emit_vibrations": false,
         "movement_modifier": {"$float": 1},
         "start_sound": "item.copper_spear.use",
+        "start_using": "always",
         "use_duration": {"$float": 72000}
       }
     }

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:suspicious_stew_from_torchflower",
-    "net_ids": {"crafting_table": 799},
+    "net_ids": {"crafting_table": 976},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

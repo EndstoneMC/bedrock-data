@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_golden_sword",
-    "net_ids": {"furnace": 1516, "blast_furnace": 1517},
+    "net_ids": {"furnace": 851, "blast_furnace": 852},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

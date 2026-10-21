@@ -21,12 +21,12 @@
           "minecraft:overworld_underground_coal_ore_feature",
           "minecraft:overworld_underground_iron_ore_feature"
         ],
-        "pregeneration_pass": [
-          "minecraft:nether_cave_carver_feature"
-        ],
         "surface_pass": [
           "minecraft:basalt_columns_feature",
           "minecraft:delta_feature"
+        ],
+        "pregeneration_pass": [
+          "minecraft:nether_cave_carver_feature"
         ]
       },
       "multinoise_gen_rules": {"temperature": -0.5, "humidity": 0, "altitude": 0, "weirdness": 0, "weight": 0.175},

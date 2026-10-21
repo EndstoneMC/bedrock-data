@@ -37,10 +37,10 @@
     "permutations": [
       {"states": {"growth": 0}, "network_id": 1485804093, "data": 0, "outline": [0, 0, 0, 1, 0.14285715, 1]},
       {"states": {"growth": 1}, "network_id": 1547278916, "data": 1, "outline": [0, 0, 0, 1, 0.2857143, 1]},
-      {"states": {"growth": 2}, "network_id": 1362854447, "data": 2, "outline": [0, 0, 0, 1, 0.42857146, 1]},
+      {"states": {"growth": 2}, "network_id": 1362854447, "data": 2, "outline": [0, 0, 0, 1, 0.42857143, 1]},
       {"states": {"growth": 3}, "network_id": 1424329270, "data": 3, "outline": [0, 0, 0, 1, 0.5714286, 1]},
       {"states": {"growth": 4}, "network_id": 1731703385, "data": 4, "outline": [0, 0, 0, 1, 0.71428573, 1]},
-      {"states": {"growth": 5}, "network_id": 1793178208, "data": 5, "outline": [0, 0, 0, 1, 0.8571429, 1]},
+      {"states": {"growth": 5}, "network_id": 1793178208, "data": 5, "outline": [0, 0, 0, 1, 0.85714287, 1]},
       {"states": {"growth": 6}, "network_id": 1608753739, "data": 6, "outline": [0, 0, 0, 1, 1, 1]},
       {"states": {"growth": 7}, "network_id": 1670228562, "data": 7, "outline": [0, 0, 0, 1, 1.1428572, 1]}
     ]

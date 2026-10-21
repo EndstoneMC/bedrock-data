@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_pickaxe",
-    "net_ids": {"furnace": 141, "blast_furnace": 142},
+    "net_ids": {"furnace": 152, "blast_furnace": 153},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

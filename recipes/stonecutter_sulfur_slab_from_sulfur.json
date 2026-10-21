@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_sulfur_slab_from_sulfur",
+    "net_ids": {"stonecutter": 15},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:sulfur"}
+    ],
+    "results": [
+      {"item": "minecraft:sulfur_slab", "count": 2, "block": {"name": "minecraft:sulfur_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sulfur"}
+      ]
+    }
+  }
+}

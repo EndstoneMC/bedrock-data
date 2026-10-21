@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:golden_helmet",
-    "net_ids": {"crafting_table": 1386},
+    "net_ids": {"crafting_table": 1413},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

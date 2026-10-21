@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:Jukebox_recipeId",
-    "net_ids": {"crafting_table": 1408},
+    "net_ids": {"crafting_table": 1045},
     "type": "ShapedRecipe",
     "priority": -1,
     "pattern": [

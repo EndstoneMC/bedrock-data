@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stonecutter_stairs_from_polished_blackstone_bricks",
-    "net_ids": {"stonecutter": 1394},
+    "net_ids": {"stonecutter": 1274},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,

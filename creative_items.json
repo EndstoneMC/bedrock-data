@@ -46,7 +46,13 @@
           {"item": "minecraft:tuff_brick_wall", "block": {"name": "minecraft:tuff_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:polished_tuff_wall", "block": {"name": "minecraft:polished_tuff_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:mud_brick_wall", "block": {"name": "minecraft:mud_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
-          {"item": "minecraft:resin_brick_wall", "block": {"name": "minecraft:resin_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+          {"item": "minecraft:resin_brick_wall", "block": {"name": "minecraft:resin_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:cinnabar_wall", "block": {"name": "minecraft:cinnabar_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:polished_cinnabar_wall", "block": {"name": "minecraft:polished_cinnabar_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:cinnabar_brick_wall", "block": {"name": "minecraft:cinnabar_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:sulfur_wall", "block": {"name": "minecraft:sulfur_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:polished_sulfur_wall", "block": {"name": "minecraft:polished_sulfur_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:sulfur_brick_wall", "block": {"name": "minecraft:sulfur_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
         ]
       },
       {"name": "itemGroup.name.fence", "icon": {"item": "minecraft:oak_fence", "block": {"name": "minecraft:oak_fence", "states": {}}, "block_data": 0},
@@ -141,7 +147,13 @@
           {"item": "minecraft:waxed_exposed_cut_copper_stairs", "block": {"name": "minecraft:waxed_exposed_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:waxed_weathered_cut_copper_stairs", "block": {"name": "minecraft:waxed_weathered_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:waxed_oxidized_cut_copper_stairs", "block": {"name": "minecraft:waxed_oxidized_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
-          {"item": "minecraft:resin_brick_stairs", "block": {"name": "minecraft:resin_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+          {"item": "minecraft:resin_brick_stairs", "block": {"name": "minecraft:resin_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:cinnabar_stairs", "block": {"name": "minecraft:cinnabar_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:polished_cinnabar_stairs", "block": {"name": "minecraft:polished_cinnabar_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:cinnabar_brick_stairs", "block": {"name": "minecraft:cinnabar_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:sulfur_stairs", "block": {"name": "minecraft:sulfur_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:polished_sulfur_stairs", "block": {"name": "minecraft:polished_sulfur_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:sulfur_brick_stairs", "block": {"name": "minecraft:sulfur_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
         ]
       },
       {"name": "itemGroup.name.door", "icon": {"item": "minecraft:wooden_door"},
@@ -319,7 +331,13 @@
           {"item": "minecraft:waxed_exposed_cut_copper_slab", "block": {"name": "minecraft:waxed_exposed_cut_copper_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:waxed_weathered_cut_copper_slab", "block": {"name": "minecraft:waxed_weathered_cut_copper_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:waxed_oxidized_cut_copper_slab", "block": {"name": "minecraft:waxed_oxidized_cut_copper_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
-          {"item": "minecraft:resin_brick_slab", "block": {"name": "minecraft:resin_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+          {"item": "minecraft:resin_brick_slab", "block": {"name": "minecraft:resin_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:cinnabar_slab", "block": {"name": "minecraft:cinnabar_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:polished_cinnabar_slab", "block": {"name": "minecraft:polished_cinnabar_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:cinnabar_brick_slab", "block": {"name": "minecraft:cinnabar_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:sulfur_slab", "block": {"name": "minecraft:sulfur_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:polished_sulfur_slab", "block": {"name": "minecraft:polished_sulfur_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:sulfur_brick_slab", "block": {"name": "minecraft:sulfur_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
         ]
       },
       {"name": "itemGroup.name.stoneBrick", "icon": {"item": "minecraft:stone_bricks", "block": {"name": "minecraft:stone_bricks", "states": {}}, "block_data": 0},
@@ -341,7 +359,11 @@
           {"item": "minecraft:cracked_deepslate_bricks", "block": {"name": "minecraft:cracked_deepslate_bricks", "states": {}}, "block_data": 0},
           {"item": "minecraft:chiseled_deepslate", "block": {"name": "minecraft:chiseled_deepslate", "states": {}}, "block_data": 0},
           {"item": "minecraft:chiseled_tuff", "block": {"name": "minecraft:chiseled_tuff", "states": {}}, "block_data": 0},
-          {"item": "minecraft:chiseled_tuff_bricks", "block": {"name": "minecraft:chiseled_tuff_bricks", "states": {}}, "block_data": 0}
+          {"item": "minecraft:chiseled_tuff_bricks", "block": {"name": "minecraft:chiseled_tuff_bricks", "states": {}}, "block_data": 0},
+          {"item": "minecraft:cinnabar_bricks", "block": {"name": "minecraft:cinnabar_bricks", "states": {}}, "block_data": 0},
+          {"item": "minecraft:chiseled_cinnabar", "block": {"name": "minecraft:chiseled_cinnabar", "states": {}}, "block_data": 0},
+          {"item": "minecraft:sulfur_bricks", "block": {"name": "minecraft:sulfur_bricks", "states": {}}, "block_data": 0},
+          {"item": "minecraft:chiseled_sulfur", "block": {"name": "minecraft:chiseled_sulfur", "states": {}}, "block_data": 0}
         ]
       },
       {"name": "",
@@ -639,7 +661,12 @@
           {"item": "minecraft:polished_deepslate", "block": {"name": "minecraft:polished_deepslate", "states": {}}, "block_data": 0},
           {"item": "minecraft:polished_tuff", "block": {"name": "minecraft:polished_tuff", "states": {}}, "block_data": 0},
           {"item": "minecraft:polished_basalt", "block": {"name": "minecraft:polished_basalt", "states": {"pillar_axis": "y"}}, "block_data": 0},
-          {"item": "minecraft:smooth_basalt", "block": {"name": "minecraft:smooth_basalt", "states": {}}, "block_data": 0}
+          {"item": "minecraft:smooth_basalt", "block": {"name": "minecraft:smooth_basalt", "states": {}}, "block_data": 0},
+          {"item": "minecraft:cinnabar", "block": {"name": "minecraft:cinnabar", "states": {}}, "block_data": 0},
+          {"item": "minecraft:polished_cinnabar", "block": {"name": "minecraft:polished_cinnabar", "states": {}}, "block_data": 0},
+          {"item": "minecraft:sulfur", "block": {"name": "minecraft:sulfur", "states": {}}, "block_data": 0},
+          {"item": "minecraft:polished_sulfur", "block": {"name": "minecraft:polished_sulfur", "states": {}}, "block_data": 0},
+          {"item": "minecraft:potent_sulfur", "block": {"name": "minecraft:potent_sulfur", "states": {"potent_sulfur_state": "dry"}}, "block_data": 0}
         ]
       },
       {"name": "",
@@ -905,7 +932,8 @@
           {"item": "minecraft:large_amethyst_bud", "block": {"name": "minecraft:large_amethyst_bud", "states": {"minecraft:block_face": "up"}}, "block_data": 1},
           {"item": "minecraft:medium_amethyst_bud", "block": {"name": "minecraft:medium_amethyst_bud", "states": {"minecraft:block_face": "up"}}, "block_data": 1},
           {"item": "minecraft:small_amethyst_bud", "block": {"name": "minecraft:small_amethyst_bud", "states": {"minecraft:block_face": "up"}}, "block_data": 1},
-          {"item": "minecraft:calcite", "block": {"name": "minecraft:calcite", "states": {}}, "block_data": 0}
+          {"item": "minecraft:calcite", "block": {"name": "minecraft:calcite", "states": {}}, "block_data": 0},
+          {"item": "minecraft:sulfur_spike", "block": {"name": "minecraft:sulfur_spike", "states": {"dripstone_thickness": "tip", "hanging": true}}, "block_data": 8}
         ]
       },
       {"name": "itemGroup.name.rawFood", "icon": {"item": "minecraft:chicken"},
@@ -1039,6 +1067,7 @@
           {"item": "minecraft:phantom_spawn_egg"},
           {"item": "minecraft:silverfish_spawn_egg"},
           {"item": "minecraft:slime_spawn_egg"},
+          {"item": "minecraft:sulfur_cube_spawn_egg"},
           {"item": "minecraft:warden_spawn_egg"},
           {"item": "minecraft:witch_spawn_egg"},
           {"item": "minecraft:evoker_spawn_egg"},
@@ -1805,7 +1834,8 @@
           {"item": "minecraft:music_disc_creator_music_box"},
           {"item": "minecraft:music_disc_precipice"},
           {"item": "minecraft:music_disc_tears"},
-          {"item": "minecraft:music_disc_lava_chicken"}
+          {"item": "minecraft:music_disc_lava_chicken"},
+          {"item": "minecraft:music_disc_bounce"}
         ]
       },
       {"name": "",
@@ -1867,7 +1897,8 @@
           {"item": "minecraft:pufferfish_bucket"},
           {"item": "minecraft:powder_snow_bucket"},
           {"item": "minecraft:axolotl_bucket"},
-          {"item": "minecraft:tadpole_bucket"}
+          {"item": "minecraft:tadpole_bucket"},
+          {"item": "minecraft:sulfur_cube_bucket"}
         ]
       },
       {"name": "itemGroup.name.skull", "icon": {"item": "minecraft:creeper_head", "block": {"name": "minecraft:creeper_head", "states": {"facing_direction": 0}}, "block_data": 0},

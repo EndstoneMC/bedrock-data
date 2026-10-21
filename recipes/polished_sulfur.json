@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_sulfur",
+    "net_ids": {"crafting_table": 18},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:sulfur"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_sulfur", "count": 4, "block": {"name": "minecraft:polished_sulfur", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sulfur"}
+      ]
+    }
+  }
+}

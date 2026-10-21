@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_sulfur_stairs",
+    "net_ids": {"crafting_table": 29},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:polished_sulfur"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_sulfur_stairs", "count": 4, "block": {"name": "minecraft:polished_sulfur_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_sulfur"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "chiseled_stonebrick_recipeId",
-    "net_ids": {"crafting_table": 3491},
+    "net_ids": {"crafting_table": 3561},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

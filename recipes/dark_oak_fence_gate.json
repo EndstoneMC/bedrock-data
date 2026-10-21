@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dark_oak_fence_gate",
-    "net_ids": {"crafting_table": 313},
+    "net_ids": {"crafting_table": 302},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:barrel_from_mangrove_slab",
-    "net_ids": {"deprecated": 781},
+    "net_ids": {"deprecated": 1058},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

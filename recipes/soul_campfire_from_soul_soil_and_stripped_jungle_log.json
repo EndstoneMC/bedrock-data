@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_soul_soil_and_stripped_jungle_log",
-    "net_ids": {"crafting_table": 1662},
+    "net_ids": {"crafting_table": 1701},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

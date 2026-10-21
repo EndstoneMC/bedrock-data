@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_coal_ore",
-    "net_ids": {"furnace": 1314, "blast_furnace": 1315},
+    "net_ids": {"furnace": 982, "blast_furnace": 983},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

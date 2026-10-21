@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:potent_sulfur",
+    "net_ids": {"crafting_table": 8},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:sulfur"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:potent_sulfur", "block": {"name": "minecraft:potent_sulfur", "states": {"potent_sulfur_state": "dry"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sulfur"}
+      ]
+    }
+  }
+}

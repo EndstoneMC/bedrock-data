@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.ice",
-    "tags": ["minecraft:sulfur_cube_archetype_fast_sliding"],
+    "tags": [],
     "components": {"minecraft:block": "minecraft:ice"}
   }
 }

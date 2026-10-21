@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_acacia_wood",
-    "net_ids": {"deprecated": 462},
+    "net_ids": {"deprecated": 523},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

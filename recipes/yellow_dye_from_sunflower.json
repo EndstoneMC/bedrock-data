@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:yellow_dye_from_sunflower",
-    "net_ids": {"crafting_table": 286},
+    "net_ids": {"crafting_table": 372},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

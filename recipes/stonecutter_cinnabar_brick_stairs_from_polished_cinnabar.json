@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_cinnabar_brick_stairs_from_polished_cinnabar",
+    "net_ids": {"stonecutter": 55},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:polished_cinnabar"}
+    ],
+    "results": [
+      {"item": "minecraft:cinnabar_brick_stairs", "block": {"name": "minecraft:cinnabar_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_cinnabar"}
+      ]
+    }
+  }
+}

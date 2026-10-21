@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_tuff_to_tuff_brick_stairs",
-    "net_ids": {"stonecutter": 601},
+    "net_ids": {"stonecutter": 667},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

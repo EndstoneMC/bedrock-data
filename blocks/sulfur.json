@@ -7,7 +7,7 @@
     "name_hash": "d8b1eaee61b77e23",
     "data": 0,
     "destroy_speed": 1.5,
-    "explosion_resistance": 3,
+    "explosion_resistance": 6,
     "friction": 0.6,
     "light_dampening": 15,
     "light_emission": 0,

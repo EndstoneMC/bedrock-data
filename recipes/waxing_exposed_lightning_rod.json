@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_exposed_lightning_rod",
-    "net_ids": {"crafting_table": 144},
+    "net_ids": {"crafting_table": 216},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

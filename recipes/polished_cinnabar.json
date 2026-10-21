@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_cinnabar",
+    "net_ids": {"crafting_table": 40},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cinnabar"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_cinnabar", "count": 4, "block": {"name": "minecraft:polished_cinnabar", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cinnabar"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_smooth_basalt",
-    "net_ids": {"furnace": 1229},
+    "net_ids": {"furnace": 1528},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

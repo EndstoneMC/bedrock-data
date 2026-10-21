@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_chestplate",
-    "net_ids": {"furnace": 83, "blast_furnace": 84},
+    "net_ids": {"furnace": 204, "blast_furnace": 205},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

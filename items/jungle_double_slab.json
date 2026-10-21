@@ -16,6 +16,6 @@
     "furnace_burn_duration": 300,
     "description_id": "item.jungle_double_slab",
     "tags": [],
-    "components": {"minecraft:block": "minecraft:jungle_double_slab"}
+    "components": {"minecraft:block": "minecraft:jungle_double_slab", "minecraft:stacked_by_data": true}
   }
 }

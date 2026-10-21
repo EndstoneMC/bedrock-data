@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:banner_pattern_skull",
-    "net_ids": {"crafting_table": 1363},
+    "net_ids": {"crafting_table": 1040},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:empty_map_to_enhanced",
-    "net_ids": {"crafting_table": 1409},
+    "net_ids": {"crafting_table": 1144},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

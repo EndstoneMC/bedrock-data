@@ -6,7 +6,7 @@
     "default_state": {"minecraft:vertical_half": "bottom"},
     "name_hash": "cc208eabd7a962cd",
     "destroy_speed": 1.5,
-    "explosion_resistance": 3,
+    "explosion_resistance": 6,
     "friction": 0.6,
     "light_dampening": 0,
     "light_emission": 0,

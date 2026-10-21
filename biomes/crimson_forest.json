@@ -21,9 +21,6 @@
           "minecraft:overworld_underground_coal_ore_feature",
           "minecraft:overworld_underground_iron_ore_feature"
         ],
-        "pregeneration_pass": [
-          "minecraft:nether_cave_carver_feature"
-        ],
         "surface_pass": [
           "minecraft:crimson_feature",
           "minecraft:crimson_roots_feature",
@@ -31,6 +28,9 @@
           "minecraft:netherwart_forest_trees_feature",
           "minecraft:warped_fungus_crimson_feature",
           "minecraft:weeping_vines_cluster_feature"
+        ],
+        "pregeneration_pass": [
+          "minecraft:nether_cave_carver_feature"
         ]
       },
       "surface_material_adjustments": {

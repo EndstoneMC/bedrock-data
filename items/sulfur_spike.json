@@ -1,8 +1,8 @@
 {
   "format_version": "1.0.0",
   "item": {
-    "identifier": "minecraft:item.crimson_door",
-    "id": -244,
+    "identifier": "minecraft:sulfur_spike",
+    "id": -1125,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,
@@ -14,8 +14,8 @@
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
-    "description_id": "item.item.crimson_door",
+    "description_id": "item.sulfur_spike",
     "tags": [],
-    "components": {"minecraft:block": "minecraft:crimson_door"}
+    "components": {"minecraft:block": "minecraft:sulfur_spike"}
   }
 }

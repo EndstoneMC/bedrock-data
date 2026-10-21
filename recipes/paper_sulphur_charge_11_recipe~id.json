@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "paper_sulphur_charge_11_recipeId",
-    "net_ids": {"crafting_table": 3511},
+    "net_ids": {"crafting_table": 3581},
     "type": "ShapelessRecipe",
     "priority": 50,
     "width": 2,

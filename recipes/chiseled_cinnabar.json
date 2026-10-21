@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:chiseled_cinnabar",
+    "net_ids": {"crafting_table": 46},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cinnabar_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:chiseled_cinnabar", "block": {"name": "minecraft:chiseled_cinnabar", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cinnabar_slab"}
+      ]
+    }
+  }
+}

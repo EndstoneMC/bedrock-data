@@ -44,6 +44,7 @@
       },
       "minecraft:use_modifiers": {
         "emit_vibrations": true,
+        "start_using": "always",
         "use_duration": {"$float": 0}
       }
     }

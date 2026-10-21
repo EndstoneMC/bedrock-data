@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:sulfur_slab",
+    "net_ids": {"crafting_table": 21},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:sulfur"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:sulfur_slab", "count": 6, "block": {"name": "minecraft:sulfur_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sulfur"}
+      ]
+    }
+  }
+}

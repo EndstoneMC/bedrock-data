@@ -818,44 +818,6 @@
       "pass": "underground_pass",
       "can_use_internal_feature": true
     },
-    "minecraft:overworld_cave_carver_feature": {
-      "scatter": {
-        "coordinates": [
-          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
-          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
-          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
-        ],
-        "eval_order": 0,
-        "chance_percent_type": 61,
-        "chance_percent": "100.000000",
-        "chance_numerator": 0,
-        "chance_denominator": 0,
-        "iterations_type": 61,
-        "iterations": "0.000000"
-      },
-      "feature": "minecraft:underground_cave_carver_feature",
-      "pass": "pregeneration_pass",
-      "can_use_internal_feature": true
-    },
-    "minecraft:overworld_extra_cave_carver_feature": {
-      "scatter": {
-        "coordinates": [
-          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
-          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
-          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
-        ],
-        "eval_order": 0,
-        "chance_percent_type": 61,
-        "chance_percent": "100.000000",
-        "chance_numerator": 0,
-        "chance_denominator": 0,
-        "iterations_type": 61,
-        "iterations": "0.000000"
-      },
-      "feature": "minecraft:underground_extra_cave_carver_feature",
-      "pass": "pregeneration_pass",
-      "can_use_internal_feature": true
-    },
     "minecraft:overworld_underground_deepslate_feature": {
       "scatter": {
         "coordinates": [
@@ -949,6 +911,44 @@
       },
       "feature": "minecraft:legacy:springs_feature",
       "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:overworld_cave_carver_feature": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 0,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 61,
+        "iterations": "0.000000"
+      },
+      "feature": "minecraft:underground_cave_carver_feature",
+      "pass": "pregeneration_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:overworld_extra_cave_carver_feature": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 65535, "min_value": "", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 0,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 61,
+        "iterations": "0.000000"
+      },
+      "feature": "minecraft:underground_extra_cave_carver_feature",
+      "pass": "pregeneration_pass",
       "can_use_internal_feature": true
     },
     "minecraft:overworld_after_surface_bush_feature_rules": {
@@ -1939,25 +1939,6 @@
       "pass": "after_surface_pass",
       "can_use_internal_feature": true
     },
-    "minecraft:birch_forest_before_surface_wildflowers_feature_rules": {
-      "scatter": {
-        "coordinates": [
-          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
-          {"min_value_type": 73, "min_value": "query.heightmap(variable.worldx, variable.worldz)", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 0},
-          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
-        ],
-        "eval_order": 1,
-        "chance_percent_type": 61,
-        "chance_percent": "100.000000",
-        "chance_numerator": 1,
-        "chance_denominator": 2,
-        "iterations_type": 61,
-        "iterations": "3.000000"
-      },
-      "feature": "minecraft:scatter_birch_forest_wildflowers_feature",
-      "pass": "before_surface_pass",
-      "can_use_internal_feature": true
-    },
     "minecraft:birch_forest_surface_trees_feature": {
       "scatter": {
         "coordinates": [
@@ -1975,6 +1956,25 @@
       },
       "feature": "minecraft:legacy:birch_forest_tree_feature",
       "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:birch_forest_before_surface_wildflowers_feature_rules": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 73, "min_value": "query.heightmap(variable.worldx, variable.worldz)", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 0},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 1,
+        "chance_denominator": 2,
+        "iterations_type": 61,
+        "iterations": "3.000000"
+      },
+      "feature": "minecraft:scatter_birch_forest_wildflowers_feature",
+      "pass": "before_surface_pass",
       "can_use_internal_feature": true
     },
     "minecraft:roofed_forest_surface_roofed_tree_feature_rules": {
@@ -2566,25 +2566,6 @@
       "pass": "after_surface_pass",
       "can_use_internal_feature": true
     },
-    "minecraft:bamboo_jungle_before_surface_bamboo_feature_rules": {
-      "scatter": {
-        "coordinates": [
-          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
-          {"min_value_type": 73, "min_value": "query.heightmap(variable.worldx, variable.worldz)", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 0},
-          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
-        ],
-        "eval_order": 1,
-        "chance_percent_type": 61,
-        "chance_percent": "100.000000",
-        "chance_numerator": 0,
-        "chance_denominator": 0,
-        "iterations_type": 73,
-        "iterations": "math.ceil((query.noise(variable.originx / 80.0, variable.originz / 80.0) + 0.3) * 160.0)"
-      },
-      "feature": "minecraft:bamboo_then_podzol_feature",
-      "pass": "before_surface_pass",
-      "can_use_internal_feature": true
-    },
     "minecraft:bamboo_jungle_surface_trees_feature": {
       "scatter": {
         "coordinates": [
@@ -2602,6 +2583,25 @@
       },
       "feature": "minecraft:legacy:bamboo_jungle_tree_feature",
       "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:bamboo_jungle_before_surface_bamboo_feature_rules": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 73, "min_value": "query.heightmap(variable.worldx, variable.worldz)", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 0},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 73,
+        "iterations": "math.ceil((query.noise(variable.originx / 80.0, variable.originz / 80.0) + 0.3) * 160.0)"
+      },
+      "feature": "minecraft:bamboo_then_podzol_feature",
+      "pass": "before_surface_pass",
       "can_use_internal_feature": true
     },
     "minecraft:plains_after_surface_double_plant_sunflower_feature_rules": {
@@ -3288,25 +3288,6 @@
       "pass": "after_surface_pass",
       "can_use_internal_feature": true
     },
-    "minecraft:meadow_before_surface_wildflowers_feature_rules": {
-      "scatter": {
-        "coordinates": [
-          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
-          {"min_value_type": 73, "min_value": "query.heightmap(variable.worldx, variable.worldz)", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 0},
-          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
-        ],
-        "eval_order": 1,
-        "chance_percent_type": 61,
-        "chance_percent": "100.000000",
-        "chance_numerator": 0,
-        "chance_denominator": 0,
-        "iterations_type": 73,
-        "iterations": "(query.noise((variable.originx + 8) / 200.0, (variable.originz + 8) / 200.0) < -0.8) ? 5 : 10"
-      },
-      "feature": "minecraft:scatter_meadow_wildflowers_feature",
-      "pass": "before_surface_pass",
-      "can_use_internal_feature": true
-    },
     "minecraft:meadow_surface_trees_feature": {
       "scatter": {
         "coordinates": [
@@ -3324,6 +3305,25 @@
       },
       "feature": "minecraft:legacy:meadow_trees_feature",
       "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:meadow_before_surface_wildflowers_feature_rules": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 73, "min_value": "query.heightmap(variable.worldx, variable.worldz)", "max_value_type": 65535, "max_value": "", "grid_offset": 0, "grid_step_size": 1, "distribution": 0},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 73,
+        "iterations": "(query.noise((variable.originx + 8) / 200.0, (variable.originz + 8) / 200.0) < -0.8) ? 5 : 10"
+      },
+      "feature": "minecraft:scatter_meadow_wildflowers_feature",
+      "pass": "before_surface_pass",
       "can_use_internal_feature": true
     },
     "minecraft:lush_caves_after_surface_azalea_root_system_feature": {
@@ -3894,6 +3894,82 @@
       },
       "feature": "minecraft:scatter_tall_grass_feature",
       "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:sulfur_caves_after_surface_spike_cluster_feature_rules": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "-64.000000", "max_value_type": 61, "max_value": "256.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 73,
+        "iterations": "Math.Random(48, 96)"
+      },
+      "feature": "minecraft:sulfur_spike_cluster_feature",
+      "pass": "after_surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:sulfur_caves_after_surface_sulfur_spike_feature_rules": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "-64.000000", "max_value_type": 61, "max_value": "256.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 73,
+        "iterations": "Math.Random(192, 256)"
+      },
+      "feature": "minecraft:sulfur_spike_feature",
+      "pass": "after_surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:sulfur_caves_surface_sulfur_pool_with_potent_sulfur_feature_rules": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "-64.000000", "max_value_type": 61, "max_value": "256.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 61,
+        "iterations": "256.000000"
+      },
+      "feature": "minecraft:sulfur_pool_with_potent_sulfur_snap_to_surface_feature",
+      "pass": "surface_pass",
+      "can_use_internal_feature": true
+    },
+    "minecraft:sulfur_caves_before_surface_sulfur_spring_trail_to_surface_feature_rules": {
+      "scatter": {
+        "coordinates": [
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "-64.000000", "max_value_type": 61, "max_value": "256.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1},
+          {"min_value_type": 61, "min_value": "0.000000", "max_value_type": 61, "max_value": "16.000000", "grid_offset": 0, "grid_step_size": 1, "distribution": 1}
+        ],
+        "eval_order": 1,
+        "chance_percent_type": 61,
+        "chance_percent": "100.000000",
+        "chance_numerator": 0,
+        "chance_denominator": 0,
+        "iterations_type": 73,
+        "iterations": "Math.Random(1, 2)"
+      },
+      "feature": "minecraft:sulfur_spring_trail_to_surface_snap_to_ceiling_feature",
+      "pass": "before_surface_pass",
       "can_use_internal_feature": true
     }
   }

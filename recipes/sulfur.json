@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:sulfur",
+    "net_ids": {"crafting_table": 49},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:sulfur_spike"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:sulfur", "block": {"name": "minecraft:sulfur", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sulfur_spike"}
+      ]
+    }
+  }
+}

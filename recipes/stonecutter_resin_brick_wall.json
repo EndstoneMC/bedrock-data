@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_resin_brick_wall",
-    "net_ids": {"stonecutter": 159},
+    "net_ids": {"stonecutter": 256},
     "type": "ShapelessRecipe",
     "priority": 3,
     "width": 1,

@@ -16,6 +16,6 @@
     "furnace_burn_duration": 0,
     "description_id": "item.exposed_double_cut_copper_slab",
     "tags": [],
-    "components": {"minecraft:block": "minecraft:exposed_double_cut_copper_slab"}
+    "components": {"minecraft:block": "minecraft:exposed_double_cut_copper_slab", "minecraft:stacked_by_data": true}
   }
 }
