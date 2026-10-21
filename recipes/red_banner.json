@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:red_banner",
-    "net_ids": {"crafting_table": 3623},
+    "net_ids": {"crafting_table": 3628},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

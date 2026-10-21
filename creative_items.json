@@ -50,6 +50,7 @@
           {"item": "minecraft:resin_brick_wall", "block": {"name": "minecraft:resin_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:cinnabar_wall", "block": {"name": "minecraft:cinnabar_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:polished_cinnabar_wall", "block": {"name": "minecraft:polished_cinnabar_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_bricks_wall", "block": {"name": "minecraft:packed_ice_bricks_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:cinnabar_brick_wall", "block": {"name": "minecraft:cinnabar_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:sulfur_wall", "block": {"name": "minecraft:sulfur_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:polished_sulfur_wall", "block": {"name": "minecraft:polished_sulfur_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
@@ -133,6 +134,7 @@
           {"item": "minecraft:crimson_stairs", "block": {"name": "minecraft:crimson_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:warped_stairs", "block": {"name": "minecraft:warped_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:blackstone_stairs", "block": {"name": "minecraft:blackstone_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_bricks_stairs", "block": {"name": "minecraft:packed_ice_bricks_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:polished_blackstone_stairs", "block": {"name": "minecraft:polished_blackstone_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:polished_blackstone_brick_stairs", "block": {"name": "minecraft:polished_blackstone_brick_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:cobbled_deepslate_stairs", "block": {"name": "minecraft:cobbled_deepslate_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
@@ -303,7 +305,7 @@
       {"name": "",
         "items": [
           {"item": "minecraft:ladder", "block": {"name": "minecraft:ladder", "states": {"facing_direction": 0}}, "block_data": 0},
-          {"item": "minecraft:scaffolding", "block": {"name": "minecraft:scaffolding", "states": {"stability": 0, "stability_check": false}}, "block_data": 0},
+          {"item": "minecraft:scaffolding", "block": {"name": "minecraft:scaffolding", "states": {"bottom": false, "stability": 0, "stability_check": false}}, "block_data": 0},
           {"item": "minecraft:brick_block", "block": {"name": "minecraft:brick_block", "states": {}}, "block_data": 0}
         ]
       },
@@ -349,6 +351,7 @@
           {"item": "minecraft:prismarine_slab", "block": {"name": "minecraft:prismarine_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:dark_prismarine_slab", "block": {"name": "minecraft:dark_prismarine_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:prismarine_brick_slab", "block": {"name": "minecraft:prismarine_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_bricks_slab", "block": {"name": "minecraft:packed_ice_bricks_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:crimson_slab", "block": {"name": "minecraft:crimson_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:warped_slab", "block": {"name": "minecraft:warped_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:blackstone_slab", "block": {"name": "minecraft:blackstone_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
@@ -434,7 +437,9 @@
           {"item": "minecraft:cinnabar_bricks", "block": {"name": "minecraft:cinnabar_bricks", "states": {}}, "block_data": 0},
           {"item": "minecraft:chiseled_cinnabar", "block": {"name": "minecraft:chiseled_cinnabar", "states": {}}, "block_data": 0},
           {"item": "minecraft:sulfur_bricks", "block": {"name": "minecraft:sulfur_bricks", "states": {}}, "block_data": 0},
-          {"item": "minecraft:chiseled_sulfur", "block": {"name": "minecraft:chiseled_sulfur", "states": {}}, "block_data": 0}
+          {"item": "minecraft:chiseled_sulfur", "block": {"name": "minecraft:chiseled_sulfur", "states": {}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_bricks", "block": {"name": "minecraft:packed_ice_bricks", "states": {}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_bricks_chiseled", "block": {"name": "minecraft:packed_ice_bricks_chiseled", "states": {}}, "block_data": 0}
         ]
       },
       {"name": "",
@@ -987,6 +992,9 @@
           {"item": "minecraft:ice", "block": {"name": "minecraft:ice", "states": {}}, "block_data": 0},
           {"item": "minecraft:packed_ice", "block": {"name": "minecraft:packed_ice", "states": {}}, "block_data": 0},
           {"item": "minecraft:blue_ice", "block": {"name": "minecraft:blue_ice", "states": {}}, "block_data": 0},
+          {"item": "minecraft:brittle_ice", "block": {"name": "minecraft:brittle_ice", "states": {"age": 0}}, "block_data": 0},
+          {"item": "minecraft:icicle"},
+          {"item": "minecraft:ice_crystal"},
           {"item": "minecraft:snow_layer", "block": {"name": "minecraft:snow_layer", "states": {"covered_bit": false, "height": 0}}, "block_data": 0},
           {"item": "minecraft:pointed_dripstone", "block": {"name": "minecraft:pointed_dripstone", "states": {"dripstone_thickness": "tip", "hanging": true}}, "block_data": 8},
           {"item": "minecraft:dripstone_block", "block": {"name": "minecraft:dripstone_block", "states": {}}, "block_data": 0},
@@ -1129,6 +1137,7 @@
           {"item": "minecraft:bogged_spawn_egg"},
           {"item": "minecraft:camel_husk_spawn_egg"},
           {"item": "minecraft:drowned_spawn_egg"},
+          {"item": "minecraft:frostbite_spawn_egg"},
           {"item": "minecraft:husk_spawn_egg"},
           {"item": "minecraft:parched_spawn_egg"},
           {"item": "minecraft:skeleton_spawn_egg"},
@@ -1382,7 +1391,9 @@
           {"item": "minecraft:arrow", "data": 44},
           {"item": "minecraft:arrow", "data": 45},
           {"item": "minecraft:arrow", "data": 46},
-          {"item": "minecraft:arrow", "data": 47}
+          {"item": "minecraft:arrow", "data": 47},
+          {"item": "minecraft:arrow", "data": 48},
+          {"item": "minecraft:arrow", "data": 49}
         ]
       },
       {"name": "",
@@ -1433,6 +1444,7 @@
           {"item": "minecraft:carrot_on_a_stick"},
           {"item": "minecraft:warped_fungus_on_a_stick"},
           {"item": "minecraft:snowball"},
+          {"item": "minecraft:ice_ball"},
           {"item": "minecraft:wind_charge"},
           {"item": "minecraft:shears"},
           {"item": "minecraft:flint_and_steel"},
@@ -1583,7 +1595,9 @@
           {"item": "minecraft:potion", "data": 43},
           {"item": "minecraft:potion", "data": 44},
           {"item": "minecraft:potion", "data": 45},
-          {"item": "minecraft:potion", "data": 46}
+          {"item": "minecraft:potion", "data": 46},
+          {"item": "minecraft:potion", "data": 47},
+          {"item": "minecraft:potion", "data": 48}
         ]
       },
       {"name": "itemGroup.name.splashPotion", "icon": {"item": "minecraft:splash_potion"},
@@ -1634,7 +1648,9 @@
           {"item": "minecraft:splash_potion", "data": 43},
           {"item": "minecraft:splash_potion", "data": 44},
           {"item": "minecraft:splash_potion", "data": 45},
-          {"item": "minecraft:splash_potion", "data": 46}
+          {"item": "minecraft:splash_potion", "data": 46},
+          {"item": "minecraft:splash_potion", "data": 47},
+          {"item": "minecraft:splash_potion", "data": 48}
         ]
       },
       {"name": "itemGroup.name.lingeringPotion", "icon": {"item": "minecraft:lingering_potion"},
@@ -1685,7 +1701,9 @@
           {"item": "minecraft:lingering_potion", "data": 43},
           {"item": "minecraft:lingering_potion", "data": 44},
           {"item": "minecraft:lingering_potion", "data": 45},
-          {"item": "minecraft:lingering_potion", "data": 46}
+          {"item": "minecraft:lingering_potion", "data": 46},
+          {"item": "minecraft:lingering_potion", "data": 47},
+          {"item": "minecraft:lingering_potion", "data": 48}
         ]
       },
       {"name": "itemGroup.name.ominousBottle", "icon": {"item": "minecraft:ominous_bottle"},

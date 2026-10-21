@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brush",
-    "net_ids": {"crafting_table": 4036},
+    "net_ids": {"crafting_table": 4041},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

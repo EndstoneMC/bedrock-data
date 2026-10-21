@@ -10,10 +10,14 @@
     "scale": 0.5,
     "map_water_color": "#0e63aba5",
     "rain": true,
-    "tags": ["animal", "extreme_hills", "forest", "monster", "mountain", "overworld", "spawns_cold_variant_farm_animals", "has_structure_abandoned_camp"],
+    "tags": ["animal", "extreme_hills", "forest", "monster", "mountain", "overworld", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "has_structure_abandoned_camp"],
     "chunk_gen_data": {
       "climate": {"temperature": 0.2, "downfall": 0.3, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
         "after_underground_pass": [
           "minecraft:overworld_underground_glow_lichen_feature"
         ],
@@ -66,10 +70,6 @@
           "minecraft:overworld_underground_redstone_ore_feature",
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
         ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"

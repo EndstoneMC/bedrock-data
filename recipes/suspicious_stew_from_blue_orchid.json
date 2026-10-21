@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:suspicious_stew_from_blue_orchid",
-    "net_ids": {"crafting_table": 3002},
+    "net_ids": {"crafting_table": 3007},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

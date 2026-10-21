@@ -1,8 +1,8 @@
 {
   "format_version": "1.0.0",
   "item": {
-    "identifier": "minecraft:disc_press",
-    "id": -1251,
+    "identifier": "minecraft:packed_ice_bricks_chiseled",
+    "id": -1258,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,
@@ -14,8 +14,8 @@
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
-    "description_id": "item.disc_press",
-    "tags": [],
-    "components": {"minecraft:block": "minecraft:disc_press"}
+    "description_id": "item.packed_ice_bricks_chiseled",
+    "tags": ["minecraft:sulfur_cube_archetype_fast_sliding"],
+    "components": {"minecraft:block": "minecraft:packed_ice_bricks_chiseled"}
   }
 }

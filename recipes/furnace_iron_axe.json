@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_axe",
-    "net_ids": {"furnace": 3147, "blast_furnace": 3148},
+    "net_ids": {"furnace": 3152, "blast_furnace": 3153},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

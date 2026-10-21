@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pink_wool_stairs",
-    "net_ids": {"crafting_table": 2936},
+    "net_ids": {"crafting_table": 2941},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

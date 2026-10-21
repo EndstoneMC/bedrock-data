@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:jungle_wood_stripped",
-    "net_ids": {"crafting_table": 3943},
+    "net_ids": {"crafting_table": 3948},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:white_dye_from_lily_of_the_valley",
-    "net_ids": {"crafting_table": 3926},
+    "net_ids": {"crafting_table": 3931},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

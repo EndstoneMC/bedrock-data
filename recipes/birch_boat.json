@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:birch_boat",
-    "net_ids": {"crafting_table": 3472},
+    "net_ids": {"crafting_table": 3477},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

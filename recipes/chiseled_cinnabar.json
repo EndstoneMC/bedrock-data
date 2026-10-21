@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chiseled_cinnabar",
-    "net_ids": {"crafting_table": 3247},
+    "net_ids": {"crafting_table": 3252},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

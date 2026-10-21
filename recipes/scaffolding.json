@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:scaffolding",
-    "net_ids": {"crafting_table": 4420},
+    "net_ids": {"crafting_table": 4425},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
@@ -16,7 +16,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:scaffolding", "count": 6, "block": {"name": "minecraft:scaffolding", "states": {"stability": 0, "stability_check": false}}, "block_data": 0}
+      {"item": "minecraft:scaffolding", "count": 6, "block": {"name": "minecraft:scaffolding", "states": {"bottom": false, "stability": 0, "stability_check": false}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

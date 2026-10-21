@@ -1,0 +1,13 @@
+{
+  "format_version": "1.0.0",
+  "entity": {
+    "identifier": "minecraft:frostbite",
+    "rid": 155,
+    "bid": "",
+    "has_spawn_egg": true,
+    "summonable": true,
+    "properties": {
+      "minecraft:is_ranged_mode": {"type": "bool"}
+    }
+  }
+}

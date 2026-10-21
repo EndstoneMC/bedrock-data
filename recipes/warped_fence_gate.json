@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:warped_fence_gate",
-    "net_ids": {"crafting_table": 4563},
+    "net_ids": {"crafting_table": 4568},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

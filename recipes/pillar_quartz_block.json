@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pillar_quartz_block",
-    "net_ids": {"crafting_table": 3737},
+    "net_ids": {"crafting_table": 3742},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

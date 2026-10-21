@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_chicken",
-    "net_ids": {"smoker": 3050, "furnace": 3049, "soul_campfire": 3052, "campfire": 3051},
+    "net_ids": {"smoker": 3055, "furnace": 3054, "soul_campfire": 3057, "campfire": 3056},
     "type": "ShapelessRecipe",
     "priority": 50,
     "width": 1,

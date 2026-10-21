@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:recovery_compass_from_lodestone_compass",
-    "net_ids": {"crafting_table": 4406},
+    "net_ids": {"crafting_table": 4411},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

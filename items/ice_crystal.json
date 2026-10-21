@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:ice_crystal",
-    "id": -1248,
-    "version": "none",
-    "component_based": false,
+    "id": 854,
+    "version": "data_driven",
+    "component_based": true,
     "max_stack_size": 64,
     "max_damage": 0,
     "damageable": false,
@@ -14,8 +14,36 @@
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
-    "description_id": "item.ice_crystal",
-    "tags": [],
-    "components": {"minecraft:block": "minecraft:ice_crystal"}
+    "description_id": "tile.ice_crystal.name",
+    "tags": ["minecraft:is_pickaxe_item_destructible"],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 2,
+        "creative_group": "",
+        "damage": 0,
+        "enchantable_slot": "none",
+        "enchantable_value": 0,
+        "foil": false,
+        "frame_count": 1,
+        "hand_equipped": false,
+        "hidden_in_commands": {"$byte": 2},
+        "liquid_clipped": false,
+        "max_stack_size": 64,
+        "minecraft:icon": {
+          "textures": {"default": "ice_crystal"}
+        },
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 0
+      },
+      "item_tags": ["minecraft:is_pickaxe_item_destructible"],
+      "minecraft:block_placer": {"alignedPlacement": false, "block": "minecraft:ice_crystal", "canUseBlockAsIcon": true, "replaceBlockItem": true, "use_on": []},
+      "minecraft:display_name": {"value": "tile.ice_crystal.name"},
+      "minecraft:publisher_on_use_on": {"autoSucceedOnClient": false}
+    }
   }
 }

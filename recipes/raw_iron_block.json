@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:raw_iron_block",
-    "net_ids": {"crafting_table": 4403},
+    "net_ids": {"crafting_table": 4408},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

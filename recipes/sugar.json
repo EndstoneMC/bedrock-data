@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sugar",
-    "net_ids": {"crafting_table": 4549},
+    "net_ids": {"crafting_table": 4554},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

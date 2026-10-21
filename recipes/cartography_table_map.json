@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cartography_table_map",
-    "net_ids": {"cartography_table": 4044},
+    "net_ids": {"cartography_table": 4049},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

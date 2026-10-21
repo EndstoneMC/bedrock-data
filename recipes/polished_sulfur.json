@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_sulfur",
-    "net_ids": {"crafting_table": 3261},
+    "net_ids": {"crafting_table": 3266},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

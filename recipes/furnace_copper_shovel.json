@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_shovel",
-    "net_ids": {"furnace": 3079, "blast_furnace": 3080},
+    "net_ids": {"furnace": 3084, "blast_furnace": 3085},
     "type": "ShapelessRecipe",
     "priority": 150,
     "width": 1,

@@ -1,0 +1,56 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:packed_ice_bricks_double_slab",
+    "states": {"minecraft:vertical_half": ["bottom", "top"]},
+    "default_state": {"minecraft:vertical_half": "bottom"},
+    "name_hash": "a7da01900f8a52ea",
+    "destroy_speed": 0.5,
+    "explosion_resistance": 0.5,
+    "friction": 0.6,
+    "light_dampening": 15,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
+    "is_solid": true,
+    "map_color": "#a0a0ffff",
+    "full_support_faces": 63,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [[0, 0, 0, 1, 1, 1]],
+    "outline": [0, 0, 0, 1, 1, 1],
+    "visual_shape": [0, 0, 0, 1, 1, 1],
+    "ui_shape": [0, 0, 0, 1, 1, 1],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.packed_ice_bricks_double_slab.name",
+    "block_id": 1515,
+    "thickness": 0,
+    "translucency": 0,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 23,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": ["minecraft:is_pickaxe_item_destructible"],
+    "definition": {
+      "vanilla_block_data": {
+        "block_id": 1515,
+        "material": "solid",
+        "block_archetype": {"type": "slab_block", "double_slab_block": "minecraft:packed_ice_bricks_slab", "is_double": true}
+      },
+      "molangVersion": 13,
+      "menu_category": {"group": "", "category": "none", "is_hidden_in_commands": true},
+      "components": {
+        "minecraft:destructible_by_mining": {"value": 0.5},
+        "minecraft:destruction_particles": {"particle_count": 100, "texture": "", "tint_method": "none"}
+      },
+      "blockTags": ["minecraft:is_pickaxe_item_destructible"]
+    },
+    "permutations": [
+      {"states": {"minecraft:vertical_half": "bottom"}, "network_id": -153503897, "data": 0},
+      {"states": {"minecraft:vertical_half": "top"}, "network_id": -1434036712, "data": 1}
+    ]
+  }
+}

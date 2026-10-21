@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:lectern_from_mangrove_slab",
-    "net_ids": {"crafting_table": 4624},
+    "net_ids": {"crafting_table": 4629},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

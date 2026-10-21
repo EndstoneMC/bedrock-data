@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:wolf_armor",
-    "net_ids": {"crafting_table": 3927},
+    "net_ids": {"crafting_table": 3932},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

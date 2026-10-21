@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:wheat",
-    "net_ids": {"crafting_table": 4594},
+    "net_ids": {"crafting_table": 4599},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

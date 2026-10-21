@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_quartz_block",
-    "net_ids": {"furnace": 3199},
+    "net_ids": {"furnace": 3204},
     "type": "ShapelessRecipe",
     "priority": 390,
     "width": 1,

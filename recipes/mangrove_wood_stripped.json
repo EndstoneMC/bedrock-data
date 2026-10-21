@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mangrove_wood_stripped",
-    "net_ids": {"crafting_table": 4327},
+    "net_ids": {"crafting_table": 4332},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

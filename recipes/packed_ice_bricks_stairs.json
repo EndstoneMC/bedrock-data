@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:packed_ice_bricks_stairs",
+    "net_ids": {"crafting_table": 2876},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:packed_ice_bricks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:packed_ice_bricks_stairs", "count": 4, "block": {"name": "minecraft:packed_ice_bricks_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:packed_ice_bricks"}
+      ]
+    }
+  }
+}

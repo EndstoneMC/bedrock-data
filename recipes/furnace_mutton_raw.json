@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_mutton_raw",
-    "net_ids": {"smoker": 3183, "furnace": 3182, "soul_campfire": 3185, "campfire": 3184},
+    "net_ids": {"smoker": 3188, "furnace": 3187, "soul_campfire": 3190, "campfire": 3189},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

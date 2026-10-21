@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_lime_concrete_stairs_from_lime_concrete",
-    "net_ids": {"stonecutter": 2984},
+    "net_ids": {"stonecutter": 2989},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

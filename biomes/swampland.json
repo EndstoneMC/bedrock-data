@@ -14,6 +14,10 @@
     "chunk_gen_data": {
       "climate": {"temperature": 0.8, "downfall": 0.9, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
         "after_underground_pass": [
           "minecraft:overworld_underground_glow_lichen_feature"
         ],
@@ -68,10 +72,6 @@
           "minecraft:overworld_underground_redstone_ore_feature",
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
         ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"

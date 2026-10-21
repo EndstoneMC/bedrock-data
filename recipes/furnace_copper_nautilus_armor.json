@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_nautilus_armor",
-    "net_ids": {"furnace": 3073, "blast_furnace": 3074},
+    "net_ids": {"furnace": 3078, "blast_furnace": 3079},
     "type": "ShapelessRecipe",
     "priority": 150,
     "width": 1,

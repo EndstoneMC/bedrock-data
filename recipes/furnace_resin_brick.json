@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_resin_brick",
-    "net_ids": {"furnace": 3210},
+    "net_ids": {"furnace": 3215},
     "type": "ShapelessRecipe",
     "priority": 190,
     "width": 1,

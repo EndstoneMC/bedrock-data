@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_chain",
-    "net_ids": {"crafting_table": 3364},
+    "net_ids": {"crafting_table": 3369},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

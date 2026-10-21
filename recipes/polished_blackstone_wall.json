@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_blackstone_wall",
-    "net_ids": {"crafting_table": 4373},
+    "net_ids": {"crafting_table": 4378},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

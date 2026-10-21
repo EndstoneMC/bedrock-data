@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:enchanting_table",
-    "net_ids": {"crafting_table": 4194},
+    "net_ids": {"crafting_table": 4199},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
