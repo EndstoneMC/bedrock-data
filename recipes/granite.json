@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:granite",
-    "net_ids": {"crafting_table": 80},
+    "net_ids": {"crafting_table": 148},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

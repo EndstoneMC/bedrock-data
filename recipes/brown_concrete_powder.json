@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brown_concrete_powder",
-    "net_ids": {"crafting_table": 103},
+    "net_ids": {"crafting_table": 203},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 3,

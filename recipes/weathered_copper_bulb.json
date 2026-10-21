@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:weathered_copper_bulb",
-    "net_ids": {"crafting_table": 405},
+    "net_ids": {"crafting_table": 520},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

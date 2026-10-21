@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_polished_granite_slab",
-    "net_ids": {"stonecutter": 335},
+    "net_ids": {"stonecutter": 390},
     "type": "ShapelessRecipe",
     "priority": 4,
     "width": 1,

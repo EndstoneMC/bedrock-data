@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_exposed_cut_copper",
-    "net_ids": {"crafting_table": 892},
+    "net_ids": {"crafting_table": 1200},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 2,

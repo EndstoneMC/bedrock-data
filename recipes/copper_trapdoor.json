@@ -2,12 +2,12 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_trapdoor",
-    "net_ids": {"crafting_table": 431},
+    "net_ids": {"crafting_table": 33},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
-      "AAA",
-      "AAA"
+      "AA",
+      "AA"
     ],
     "key": {
       "A": {"item": "minecraft:copper_ingot"}

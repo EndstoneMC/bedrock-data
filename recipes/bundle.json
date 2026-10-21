@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bundle",
-    "net_ids": {"crafting_table": 94},
+    "net_ids": {"crafting_table": 290},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

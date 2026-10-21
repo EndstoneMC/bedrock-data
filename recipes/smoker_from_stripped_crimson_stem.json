@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smoker_from_stripped_crimson_stem",
-    "net_ids": {"crafting_table": 1325},
+    "net_ids": {"crafting_table": 1322},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

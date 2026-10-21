@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:magenta_dye_from_lapis_ink_white",
-    "net_ids": {"crafting_table": 626},
+    "net_ids": {"crafting_table": 772},
     "type": "ShapelessRecipe",
     "priority": 7,
     "width": 2,

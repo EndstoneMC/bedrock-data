@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.salmon",
-    "tags": ["minecraft:is_fish"],
+    "tags": ["minecraft:is_fish", "minecraft:is_food"],
     "components": {
       "minecraft:food": {
         "can_always_eat": false,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxed_exposed_copper_grate",
-    "net_ids": {"crafting_table": 443},
+    "net_ids": {"crafting_table": 428},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

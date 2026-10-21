@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chain",
-    "net_ids": {"crafting_table": 827},
+    "net_ids": {"crafting_table": 1086},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
@@ -16,7 +16,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:chain"}
+      {"item": "minecraft:iron_chain", "block": {"name": "minecraft:iron_chain", "states": {"pillar_axis": "y"}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

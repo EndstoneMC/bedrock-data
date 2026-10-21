@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_ingot_from_nuggets",
+    "net_ids": {"crafting_table": 23},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_nugget"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_ingot"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_nugget"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:diorite",
-    "net_ids": {"crafting_table": 60},
+    "net_ids": {"crafting_table": 124},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

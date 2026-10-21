@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:birch_shelf_from_stripped_birch_log",
+    "net_ids": {"crafting_table": 31},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "   ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_birch_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:birch_shelf", "count": 6, "block": {"name": "minecraft:birch_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_birch_log"}
+      ]
+    }
+  }
+}

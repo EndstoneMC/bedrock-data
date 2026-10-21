@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.suspicious_stew",
-    "tags": [],
+    "tags": ["minecraft:is_food"],
     "components": {
       "minecraft:food": {
         "can_always_eat": true,

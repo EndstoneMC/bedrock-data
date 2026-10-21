@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_door",
-    "net_ids": {"crafting_table": 445},
+    "net_ids": {"crafting_table": 532},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

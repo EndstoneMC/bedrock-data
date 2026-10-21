@@ -72,6 +72,7 @@
     "campfiresmoketall": 69,
     "dragonbreathfire": 70,
     "dragonbreathtrail": 71,
+    "blueflame": 72,
     "soul": 73,
     "obsidiantear": 74,
     "portalreverse": 75,
@@ -89,6 +90,7 @@
     "creakingcrumble": 94,
     "paleoakleaves": 95,
     "eyeblossomopen": 96,
-    "eyeblossomclose": 97
+    "eyeblossomclose": 97,
+    "greenflame": 98
   }
 }

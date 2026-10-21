@@ -1,8 +1,8 @@
 {
   "format_version": "1.0.0",
   "item": {
-    "identifier": "minecraft:item.chain",
-    "id": -286,
+    "identifier": "minecraft:oxidized_lightning_rod",
+    "id": -1061,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,
@@ -14,8 +14,8 @@
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
-    "description_id": "item.item.chain",
+    "description_id": "item.oxidized_lightning_rod",
     "tags": [],
-    "components": {"minecraft:block": "minecraft:chain"}
+    "components": {"minecraft:block": "minecraft:oxidized_lightning_rod"}
   }
 }

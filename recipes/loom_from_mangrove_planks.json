@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:loom_from_mangrove_planks",
-    "net_ids": {"crafting_table": 1209},
+    "net_ids": {"crafting_table": 1265},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:campfire_from_charcoal",
-    "net_ids": {"crafting_table": 1361},
+    "net_ids": {"crafting_table": 1398},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

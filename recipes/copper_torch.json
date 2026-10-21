@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_torch",
+    "net_ids": {"crafting_table": 46},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B",
+      "C"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_nugget"},
+      "B": {"tag": "minecraft:coals"},
+      "C": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_torch", "count": 4, "block": {"name": "minecraft:copper_torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_nugget"}
+      ]
+    }
+  }
+}

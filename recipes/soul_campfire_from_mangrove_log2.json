@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_mangrove_log2",
-    "net_ids": {"crafting_table": 1222},
+    "net_ids": {"crafting_table": 1293},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

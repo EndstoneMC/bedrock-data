@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_lantern",
+    "net_ids": {"crafting_table": 5},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_nugget"},
+      "B": {"item": "minecraft:copper_torch"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_lantern", "block": {"name": "minecraft:copper_lantern", "states": {"hanging": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_nugget"},
+        {"item": "minecraft:copper_ingot"}
+      ]
+    }
+  }
+}

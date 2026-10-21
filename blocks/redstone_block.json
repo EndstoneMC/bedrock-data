@@ -19,7 +19,8 @@
     "map_color": "#ff0000ff",
     "full_support_faces": 63,
     "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
-    "should_connect_to_redstone": [true, true, true, true, true],
+    "redstone_producer": {"connected_faces": 63},
+    "should_connect_to_redstone": [false, false, false, false, false],
     "collision_shapes": [[0, 0, 0, 1, 1, 1]],
     "outline": [0, 0, 0, 1, 1, 1],
     "visual_shape": [0, 0, 0, 1, 1, 1],
@@ -33,7 +34,7 @@
     "requires_correct_tool_for_drops": true,
     "tint_method": "none",
     "material_type": 3,
-    "signal_source": true,
+    "signal_source": false,
     "consumer_component": false,
     "tags": ["minecraft:is_pickaxe_item_destructible"],
     "permutations": [

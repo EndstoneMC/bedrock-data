@@ -12,7 +12,7 @@
     "rain": false,
     "tags": ["the_end", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs"],
     "chunk_gen_data": {
-      "climate": {"temperature": 0.5, "downfall": 0.5, "red_spore_density": 0, "blue_spore_density": 0, "ash_density": 0, "white_ash_density": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
+      "climate": {"temperature": 0.5, "downfall": 0.5, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {
         "after_surface_pass": [
           "minecraft:overworld_underwater_magma_feature"
@@ -22,6 +22,7 @@
           "minecraft:overworld_underground_iron_ore_feature"
         ]
       },
+      "has_default_overworld_surface": false,
       "has_swamp_surface": false,
       "has_frozen_ocean_surface": false,
       "has_the_end_surface": true

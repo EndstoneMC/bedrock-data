@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_chain",
+    "net_ids": {"crafting_table": 24},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_nugget"},
+      "B": {"item": "minecraft:copper_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_chain", "block": {"name": "minecraft:copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_nugget"},
+        {"item": "minecraft:copper_ingot"}
+      ]
+    }
+  }
+}

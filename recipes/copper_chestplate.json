@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_chestplate",
+    "net_ids": {"crafting_table": 16},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_chestplate"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_ingot"}
+      ]
+    }
+  }
+}

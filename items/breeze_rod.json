@@ -28,6 +28,7 @@
         "foil": false,
         "frame_count": 1,
         "hand_equipped": true,
+        "hidden_in_commands": {"$byte": 2},
         "liquid_clipped": false,
         "max_stack_size": 64,
         "minecraft:icon": {

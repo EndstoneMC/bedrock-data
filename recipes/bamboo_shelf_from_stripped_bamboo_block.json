@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bamboo_shelf_from_stripped_bamboo_block",
+    "net_ids": {"crafting_table": 11},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "   ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_bamboo_block"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bamboo_shelf", "count": 6, "block": {"name": "minecraft:bamboo_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_bamboo_block"}
+      ]
+    }
+  }
+}

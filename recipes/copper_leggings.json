@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_leggings",
+    "net_ids": {"crafting_table": 37},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "A A",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_leggings"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_ingot"}
+      ]
+    }
+  }
+}

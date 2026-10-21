@@ -17,7 +17,8 @@
     "is_solid": false,
     "map_color": "#976d4dff",
     "full_support_faces": 0,
-    "should_connect_to_redstone": [true, true, true, true, true],
+    "redstone_producer": {"connected_faces": 63},
+    "should_connect_to_redstone": [false, false, false, false, false],
     "collision_shapes": [],
     "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
     "translation_key": "tile.jungle_pressure_plate.name",
@@ -28,7 +29,7 @@
     "requires_correct_tool_for_drops": false,
     "tint_method": "none",
     "material_type": 2,
-    "signal_source": true,
+    "signal_source": false,
     "consumer_component": false,
     "tags": ["minecraft:is_axe_item_destructible", "wood"],
     "permutations": [

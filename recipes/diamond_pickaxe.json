@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:diamond_pickaxe",
-    "net_ids": {"crafting_table": 1183},
+    "net_ids": {"crafting_table": 1109},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

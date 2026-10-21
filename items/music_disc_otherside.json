@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:music_disc_otherside",
-    "id": 663,
+    "id": 662,
     "version": "none",
     "component_based": true,
     "max_stack_size": 1,
@@ -28,6 +28,7 @@
         "foil": false,
         "frame_count": 1,
         "hand_equipped": false,
+        "hidden_in_commands": {"$byte": 2},
         "liquid_clipped": false,
         "max_stack_size": 1,
         "mining_speed": {"$float": 1},

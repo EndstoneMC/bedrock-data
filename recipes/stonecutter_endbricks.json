@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_endbricks",
-    "net_ids": {"stonecutter": 1088},
+    "net_ids": {"stonecutter": 994},
     "type": "ShapelessRecipe",
     "priority": 3,
     "width": 1,

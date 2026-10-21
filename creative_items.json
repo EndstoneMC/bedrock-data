@@ -194,9 +194,17 @@
           {"item": "minecraft:waxed_oxidized_copper_trapdoor", "block": {"name": "minecraft:waxed_oxidized_copper_trapdoor", "states": {"direction": 0, "open_bit": false, "upside_down_bit": false}}, "block_data": 0}
         ]
       },
-      {"name": "",
+      {"name": "itemGroup.name.bars", "icon": {"item": "minecraft:iron_bars", "block": {"name": "minecraft:iron_bars", "states": {}}, "block_data": 0},
         "items": [
-          {"item": "minecraft:iron_bars", "block": {"name": "minecraft:iron_bars", "states": {}}, "block_data": 0}
+          {"item": "minecraft:iron_bars", "block": {"name": "minecraft:iron_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:copper_bars", "block": {"name": "minecraft:copper_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:exposed_copper_bars", "block": {"name": "minecraft:exposed_copper_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:weathered_copper_bars", "block": {"name": "minecraft:weathered_copper_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:oxidized_copper_bars", "block": {"name": "minecraft:oxidized_copper_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:waxed_copper_bars", "block": {"name": "minecraft:waxed_copper_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:waxed_exposed_copper_bars", "block": {"name": "minecraft:waxed_exposed_copper_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:waxed_weathered_copper_bars", "block": {"name": "minecraft:waxed_weathered_copper_bars", "states": {}}, "block_data": 0},
+          {"item": "minecraft:waxed_oxidized_copper_bars", "block": {"name": "minecraft:waxed_oxidized_copper_bars", "states": {}}, "block_data": 0}
         ]
       },
       {"name": "itemGroup.name.glass", "icon": {"item": "minecraft:glass", "block": {"name": "minecraft:glass", "states": {}}, "block_data": 0},
@@ -364,8 +372,8 @@
       {"name": "itemGroup.name.copper", "icon": {"item": "minecraft:copper_block", "block": {"name": "minecraft:copper_block", "states": {}}, "block_data": 0},
         "items": [
           {"item": "minecraft:copper_block", "block": {"name": "minecraft:copper_block", "states": {}}, "block_data": 0},
-          {"item": "minecraft:weathered_copper", "block": {"name": "minecraft:weathered_copper", "states": {}}, "block_data": 0},
           {"item": "minecraft:exposed_copper", "block": {"name": "minecraft:exposed_copper", "states": {}}, "block_data": 0},
+          {"item": "minecraft:weathered_copper", "block": {"name": "minecraft:weathered_copper", "states": {}}, "block_data": 0},
           {"item": "minecraft:oxidized_copper", "block": {"name": "minecraft:oxidized_copper", "states": {}}, "block_data": 0},
           {"item": "minecraft:waxed_copper", "block": {"name": "minecraft:waxed_copper", "states": {}}, "block_data": 0},
           {"item": "minecraft:waxed_exposed_copper", "block": {"name": "minecraft:waxed_exposed_copper", "states": {}}, "block_data": 0},
@@ -1039,6 +1047,7 @@
           {"item": "minecraft:pillager_spawn_egg"},
           {"item": "minecraft:ravager_spawn_egg"},
           {"item": "minecraft:iron_golem_spawn_egg"},
+          {"item": "minecraft:copper_golem_spawn_egg"},
           {"item": "minecraft:snow_golem_spawn_egg"},
           {"item": "minecraft:sniffer_spawn_egg"},
           {"item": "minecraft:breeze_spawn_egg"},
@@ -1099,6 +1108,7 @@
       {"name": "itemGroup.name.helmet", "icon": {"item": "minecraft:leather_helmet"},
         "items": [
           {"item": "minecraft:leather_helmet"},
+          {"item": "minecraft:copper_helmet"},
           {"item": "minecraft:chainmail_helmet"},
           {"item": "minecraft:iron_helmet"},
           {"item": "minecraft:golden_helmet"},
@@ -1109,6 +1119,7 @@
       {"name": "itemGroup.name.chestplate", "icon": {"item": "minecraft:leather_chestplate"},
         "items": [
           {"item": "minecraft:leather_chestplate"},
+          {"item": "minecraft:copper_chestplate"},
           {"item": "minecraft:chainmail_chestplate"},
           {"item": "minecraft:iron_chestplate"},
           {"item": "minecraft:golden_chestplate"},
@@ -1119,6 +1130,7 @@
       {"name": "itemGroup.name.leggings", "icon": {"item": "minecraft:leather_leggings"},
         "items": [
           {"item": "minecraft:leather_leggings"},
+          {"item": "minecraft:copper_leggings"},
           {"item": "minecraft:chainmail_leggings"},
           {"item": "minecraft:iron_leggings"},
           {"item": "minecraft:golden_leggings"},
@@ -1129,6 +1141,7 @@
       {"name": "itemGroup.name.boots", "icon": {"item": "minecraft:leather_boots"},
         "items": [
           {"item": "minecraft:leather_boots"},
+          {"item": "minecraft:copper_boots"},
           {"item": "minecraft:chainmail_boots"},
           {"item": "minecraft:iron_boots"},
           {"item": "minecraft:golden_boots"},
@@ -1140,6 +1153,7 @@
         "items": [
           {"item": "minecraft:wooden_sword"},
           {"item": "minecraft:stone_sword"},
+          {"item": "minecraft:copper_sword"},
           {"item": "minecraft:iron_sword"},
           {"item": "minecraft:golden_sword"},
           {"item": "minecraft:diamond_sword"},
@@ -1150,6 +1164,7 @@
         "items": [
           {"item": "minecraft:wooden_axe"},
           {"item": "minecraft:stone_axe"},
+          {"item": "minecraft:copper_axe"},
           {"item": "minecraft:iron_axe"},
           {"item": "minecraft:golden_axe"},
           {"item": "minecraft:diamond_axe"},
@@ -1160,6 +1175,7 @@
         "items": [
           {"item": "minecraft:wooden_pickaxe"},
           {"item": "minecraft:stone_pickaxe"},
+          {"item": "minecraft:copper_pickaxe"},
           {"item": "minecraft:iron_pickaxe"},
           {"item": "minecraft:golden_pickaxe"},
           {"item": "minecraft:diamond_pickaxe"},
@@ -1170,6 +1186,7 @@
         "items": [
           {"item": "minecraft:wooden_shovel"},
           {"item": "minecraft:stone_shovel"},
+          {"item": "minecraft:copper_shovel"},
           {"item": "minecraft:iron_shovel"},
           {"item": "minecraft:golden_shovel"},
           {"item": "minecraft:diamond_shovel"},
@@ -1180,6 +1197,7 @@
         "items": [
           {"item": "minecraft:wooden_hoe"},
           {"item": "minecraft:stone_hoe"},
+          {"item": "minecraft:copper_hoe"},
           {"item": "minecraft:iron_hoe"},
           {"item": "minecraft:golden_hoe"},
           {"item": "minecraft:diamond_hoe"},
@@ -1348,6 +1366,7 @@
       {"name": "itemGroup.name.horseArmor", "icon": {"item": "minecraft:leather_horse_armor"},
         "items": [
           {"item": "minecraft:leather_horse_armor"},
+          {"item": "minecraft:copper_horse_armor"},
           {"item": "minecraft:iron_horse_armor"},
           {"item": "minecraft:golden_horse_armor"},
           {"item": "minecraft:diamond_horse_armor"}
@@ -1562,9 +1581,22 @@
         "items": [
           {"item": "minecraft:torch", "block": {"name": "minecraft:torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0},
           {"item": "minecraft:soul_torch", "block": {"name": "minecraft:soul_torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0},
-          {"item": "minecraft:sea_pickle", "block": {"name": "minecraft:sea_pickle", "states": {"cluster_count": 0, "dead_bit": false}}, "block_data": 0},
+          {"item": "minecraft:copper_torch", "block": {"name": "minecraft:copper_torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0},
+          {"item": "minecraft:sea_pickle", "block": {"name": "minecraft:sea_pickle", "states": {"cluster_count": 0, "dead_bit": false}}, "block_data": 0}
+        ]
+      },
+      {"name": "itemGroup.name.lanterns", "icon": {"item": "minecraft:lantern", "block": {"name": "minecraft:lantern", "states": {"hanging": false}}, "block_data": 0},
+        "items": [
           {"item": "minecraft:lantern", "block": {"name": "minecraft:lantern", "states": {"hanging": false}}, "block_data": 0},
-          {"item": "minecraft:soul_lantern", "block": {"name": "minecraft:soul_lantern", "states": {"hanging": false}}, "block_data": 0}
+          {"item": "minecraft:soul_lantern", "block": {"name": "minecraft:soul_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:copper_lantern", "block": {"name": "minecraft:copper_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:exposed_copper_lantern", "block": {"name": "minecraft:exposed_copper_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:weathered_copper_lantern", "block": {"name": "minecraft:weathered_copper_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:oxidized_copper_lantern", "block": {"name": "minecraft:oxidized_copper_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_copper_lantern", "block": {"name": "minecraft:waxed_copper_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_exposed_copper_lantern", "block": {"name": "minecraft:waxed_exposed_copper_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_weathered_copper_lantern", "block": {"name": "minecraft:waxed_weathered_copper_lantern", "states": {"hanging": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_oxidized_copper_lantern", "block": {"name": "minecraft:waxed_oxidized_copper_lantern", "states": {"hanging": false}}, "block_data": 0}
         ]
       },
       {"name": "itemGroup.name.candles", "icon": {"item": "minecraft:candle", "block": {"name": "minecraft:candle", "states": {"candles": 0, "lit": false}}, "block_data": 0},
@@ -1618,7 +1650,27 @@
           {"item": "minecraft:grindstone", "block": {"name": "minecraft:grindstone", "states": {"attachment": "standing", "direction": 0}}, "block_data": 0},
           {"item": "minecraft:enchanting_table", "block": {"name": "minecraft:enchanting_table", "states": {}}, "block_data": 0},
           {"item": "minecraft:bookshelf", "block": {"name": "minecraft:bookshelf", "states": {}}, "block_data": 0},
-          {"item": "minecraft:chiseled_bookshelf", "block": {"name": "minecraft:chiseled_bookshelf", "states": {"books_stored": 0, "direction": 0}}, "block_data": 0},
+          {"item": "minecraft:chiseled_bookshelf", "block": {"name": "minecraft:chiseled_bookshelf", "states": {"books_stored": 0, "direction": 0}}, "block_data": 0}
+        ]
+      },
+      {"name": "itemGroup.name.shelf", "icon": {"item": "minecraft:oak_shelf", "block": {"name": "minecraft:oak_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+        "items": [
+          {"item": "minecraft:oak_shelf", "block": {"name": "minecraft:oak_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:spruce_shelf", "block": {"name": "minecraft:spruce_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:birch_shelf", "block": {"name": "minecraft:birch_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:jungle_shelf", "block": {"name": "minecraft:jungle_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:acacia_shelf", "block": {"name": "minecraft:acacia_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:dark_oak_shelf", "block": {"name": "minecraft:dark_oak_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:mangrove_shelf", "block": {"name": "minecraft:mangrove_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:cherry_shelf", "block": {"name": "minecraft:cherry_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:pale_oak_shelf", "block": {"name": "minecraft:pale_oak_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:bamboo_shelf", "block": {"name": "minecraft:bamboo_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:crimson_shelf", "block": {"name": "minecraft:crimson_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0},
+          {"item": "minecraft:warped_shelf", "block": {"name": "minecraft:warped_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0}
+        ]
+      },
+      {"name": "",
+        "items": [
           {"item": "minecraft:lectern", "block": {"name": "minecraft:lectern", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false}}, "block_data": 0},
           {"item": "minecraft:cauldron"},
           {"item": "minecraft:composter", "block": {"name": "minecraft:composter", "states": {"composter_fill_level": 0}}, "block_data": 0}
@@ -1628,7 +1680,15 @@
         "items": [
           {"item": "minecraft:chest", "block": {"name": "minecraft:chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
           {"item": "minecraft:trapped_chest", "block": {"name": "minecraft:trapped_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
-          {"item": "minecraft:ender_chest", "block": {"name": "minecraft:ender_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2}
+          {"item": "minecraft:ender_chest", "block": {"name": "minecraft:ender_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:copper_chest", "block": {"name": "minecraft:copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:exposed_copper_chest", "block": {"name": "minecraft:exposed_copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:weathered_copper_chest", "block": {"name": "minecraft:weathered_copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:oxidized_copper_chest", "block": {"name": "minecraft:oxidized_copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:waxed_copper_chest", "block": {"name": "minecraft:waxed_copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:waxed_exposed_copper_chest", "block": {"name": "minecraft:waxed_exposed_copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:waxed_weathered_copper_chest", "block": {"name": "minecraft:waxed_weathered_copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2},
+          {"item": "minecraft:waxed_oxidized_copper_chest", "block": {"name": "minecraft:waxed_oxidized_copper_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2}
         ]
       },
       {"name": "",
@@ -1659,7 +1719,23 @@
       },
       {"name": "",
         "items": [
-          {"item": "minecraft:armor_stand"},
+          {"item": "minecraft:armor_stand"}
+        ]
+      },
+      {"name": "itemGroup.name.copper_golem_statue", "icon": {"item": "minecraft:copper_golem_statue", "block": {"name": "minecraft:copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+        "items": [
+          {"item": "minecraft:copper_golem_statue", "block": {"name": "minecraft:copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:exposed_copper_golem_statue", "block": {"name": "minecraft:exposed_copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:weathered_copper_golem_statue", "block": {"name": "minecraft:weathered_copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:oxidized_copper_golem_statue", "block": {"name": "minecraft:oxidized_copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:waxed_copper_golem_statue", "block": {"name": "minecraft:waxed_copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:waxed_exposed_copper_golem_statue", "block": {"name": "minecraft:waxed_exposed_copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:waxed_weathered_copper_golem_statue", "block": {"name": "minecraft:waxed_weathered_copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:waxed_oxidized_copper_golem_statue", "block": {"name": "minecraft:waxed_oxidized_copper_golem_statue", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+        ]
+      },
+      {"name": "",
+        "items": [
           {"item": "minecraft:noteblock", "block": {"name": "minecraft:noteblock", "states": {}}, "block_data": 0},
           {"item": "minecraft:jukebox", "block": {"name": "minecraft:jukebox", "states": {}}, "block_data": 0}
         ]
@@ -1762,6 +1838,18 @@
           {"item": "minecraft:piglin_head", "block": {"name": "minecraft:piglin_head", "states": {"facing_direction": 0}}, "block_data": 0}
         ]
       },
+      {"name": "itemGroup.name.lightning_rod", "icon": {"item": "minecraft:lightning_rod", "block": {"name": "minecraft:lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+        "items": [
+          {"item": "minecraft:lightning_rod", "block": {"name": "minecraft:lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+          {"item": "minecraft:exposed_lightning_rod", "block": {"name": "minecraft:exposed_lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+          {"item": "minecraft:weathered_lightning_rod", "block": {"name": "minecraft:weathered_lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+          {"item": "minecraft:oxidized_lightning_rod", "block": {"name": "minecraft:oxidized_lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_lightning_rod", "block": {"name": "minecraft:waxed_lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_exposed_lightning_rod", "block": {"name": "minecraft:waxed_exposed_lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_weathered_lightning_rod", "block": {"name": "minecraft:waxed_weathered_lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0},
+          {"item": "minecraft:waxed_oxidized_lightning_rod", "block": {"name": "minecraft:waxed_oxidized_lightning_rod", "states": {"facing_direction": 0, "powered_bit": false}}, "block_data": 0}
+        ]
+      },
       {"name": "",
         "items": [
           {"item": "minecraft:beacon", "block": {"name": "minecraft:beacon", "states": {}}, "block_data": 0},
@@ -1774,6 +1862,7 @@
           {"item": "minecraft:iron_nugget"},
           {"item": "minecraft:raw_iron"},
           {"item": "minecraft:raw_gold"},
+          {"item": "minecraft:copper_nugget"},
           {"item": "minecraft:raw_copper"},
           {"item": "minecraft:copper_ingot"},
           {"item": "minecraft:iron_ingot"},
@@ -1818,7 +1907,6 @@
           {"item": "minecraft:ender_eye"},
           {"item": "minecraft:nether_star"},
           {"item": "minecraft:end_rod", "block": {"name": "minecraft:end_rod", "states": {"facing_direction": 0}}, "block_data": 0},
-          {"item": "minecraft:lightning_rod", "block": {"name": "minecraft:lightning_rod", "states": {"facing_direction": 0}}, "block_data": 0},
           {"item": "minecraft:end_crystal"},
           {"item": "minecraft:paper"},
           {"item": "minecraft:book"},
@@ -2189,9 +2277,21 @@
           {"item": "minecraft:firework_star", "data": 6, "user_data": {"FireworksItem": {"FireworkColor": {"$byte_array": [6]}, "FireworkFade": {"$byte_array": []}, "FireworkFlicker": false, "FireworkTrail": false, "FireworkType": false}, "customColor": -15295332}}
         ]
       },
+      {"name": "itemGroup.name.chains", "icon": {"item": "minecraft:iron_chain", "block": {"name": "minecraft:iron_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+        "items": [
+          {"item": "minecraft:iron_chain", "block": {"name": "minecraft:iron_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:copper_chain", "block": {"name": "minecraft:copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:exposed_copper_chain", "block": {"name": "minecraft:exposed_copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:weathered_copper_chain", "block": {"name": "minecraft:weathered_copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:oxidized_copper_chain", "block": {"name": "minecraft:oxidized_copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:waxed_copper_chain", "block": {"name": "minecraft:waxed_copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:waxed_exposed_copper_chain", "block": {"name": "minecraft:waxed_exposed_copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:waxed_weathered_copper_chain", "block": {"name": "minecraft:waxed_weathered_copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0},
+          {"item": "minecraft:waxed_oxidized_copper_chain", "block": {"name": "minecraft:waxed_oxidized_copper_chain", "states": {"pillar_axis": "y"}}, "block_data": 0}
+        ]
+      },
       {"name": "",
         "items": [
-          {"item": "minecraft:chain"},
           {"item": "minecraft:target", "block": {"name": "minecraft:target", "states": {}}, "block_data": 0},
           {"item": "minecraft:decorated_pot", "block": {"name": "minecraft:decorated_pot", "states": {"direction": 0}}, "block_data": 0},
           {"item": "minecraft:trial_key"},

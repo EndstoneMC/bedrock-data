@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "entity": {
+    "identifier": "minecraft:copper_golem",
+    "rid": 148,
+    "bid": "",
+    "has_spawn_egg": true,
+    "summonable": true,
+    "properties": {
+      "minecraft:chest_interaction": {"type": "enum", "values": ["none", "take", "take_fail", "put", "put_fail"]},
+      "minecraft:has_flower": {"type": "bool"},
+      "minecraft:oxidation_level": {"type": "enum", "values": ["unoxidized", "exposed", "weathered", "oxidized"]}
+    }
+  }
+}

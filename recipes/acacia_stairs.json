@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:acacia_stairs",
-    "net_ids": {"crafting_table": 75},
+    "net_ids": {"crafting_table": 199},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

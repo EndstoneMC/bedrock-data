@@ -12,7 +12,7 @@
     "rain": false,
     "tags": ["animal", "mesa", "monster", "mutated", "overworld", "spawns_mesa_mobs", "spawns_warm_variant_farm_animals"],
     "chunk_gen_data": {
-      "climate": {"temperature": 2, "downfall": 0, "red_spore_density": 0, "blue_spore_density": 0, "ash_density": 0, "white_ash_density": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
+      "climate": {"temperature": 2, "downfall": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
       "consolidated_features": {
         "after_underground_pass": [
           "minecraft:overworld_underground_glow_lichen_feature"
@@ -88,6 +88,7 @@
         "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
         "sea_floor_depth": 7
       },
+      "has_default_overworld_surface": false,
       "has_swamp_surface": false,
       "has_frozen_ocean_surface": false,
       "has_the_end_surface": false,

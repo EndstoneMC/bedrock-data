@@ -12,7 +12,7 @@
     "rain": true,
     "tags": ["animal", "forest", "monster", "overworld", "taiga", "has_structure_trail_ruins", "spawns_cold_variant_farm_animals"],
     "chunk_gen_data": {
-      "climate": {"temperature": 0.25, "downfall": 0.8, "red_spore_density": 0, "blue_spore_density": 0, "ash_density": 0, "white_ash_density": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.25},
+      "climate": {"temperature": 0.25, "downfall": 0.8, "snow_accumulation_min": 0, "snow_accumulation_max": 0.25},
       "consolidated_features": {
         "after_underground_pass": [
           "minecraft:overworld_underground_glow_lichen_feature"
@@ -90,6 +90,7 @@
         "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
         "sea_floor_depth": 7
       },
+      "has_default_overworld_surface": true,
       "has_swamp_surface": false,
       "has_frozen_ocean_surface": false,
       "has_the_end_surface": false,

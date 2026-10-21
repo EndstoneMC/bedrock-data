@@ -28,6 +28,7 @@
         "foil": false,
         "frame_count": 1,
         "hand_equipped": false,
+        "hidden_in_commands": {"$byte": 2},
         "liquid_clipped": false,
         "max_stack_size": 16,
         "mining_speed": {"$float": 1},

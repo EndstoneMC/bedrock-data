@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:honey_block",
-    "net_ids": {"crafting_table": 780},
+    "net_ids": {"crafting_table": 911},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

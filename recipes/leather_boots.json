@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:leather_boots",
-    "net_ids": {"crafting_table": 1021},
+    "net_ids": {"crafting_table": 726},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

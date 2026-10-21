@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:warped_shelf_from_stripped_warped_stem",
+    "net_ids": {"crafting_table": 52},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "   ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_warped_stem"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:warped_shelf", "count": 6, "block": {"name": "minecraft:warped_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_warped_stem"}
+      ]
+    }
+  }
+}

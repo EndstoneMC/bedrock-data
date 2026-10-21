@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:jungle_planks_from_wood",
-    "net_ids": {"crafting_table": 524},
+    "net_ids": {"crafting_table": 591},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

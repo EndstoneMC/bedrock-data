@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "Painting_VanillaBlocks_recipeId",
-    "net_ids": {"crafting_table": 3130},
+    "net_ids": {"crafting_table": 3182},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crimson_shelf_from_stripped_crimson_stem",
+    "net_ids": {"crafting_table": 42},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "   ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_crimson_stem"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:crimson_shelf", "count": 6, "block": {"name": "minecraft:crimson_shelf", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false, "powered_shelf_type": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_crimson_stem"}
+      ]
+    }
+  }
+}
