@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:honey_bottle",
-    "id": 633,
+    "id": 604,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 16,

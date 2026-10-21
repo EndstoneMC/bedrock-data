@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_golden_hoe",
-    "net_ids": {"furnace": 1582, "blast_furnace": 1583},
+    "net_ids": {"furnace": 99, "blast_furnace": 100},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 130,
     "width": 1,
     "height": 1,
     "ingredients": [

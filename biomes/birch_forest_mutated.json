@@ -62,9 +62,6 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
-        "first_pass": [
-          "minecraft:forest_first_foliage_feature"
-        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -81,6 +78,9 @@
         ],
         "before_surface_pass": [
           "minecraft:birch_forest_before_surface_wildflowers_feature_rules"
+        ],
+        "first_pass": [
+          "minecraft:forest_first_foliage_feature"
         ]
       },
       "surface_builder_data": {

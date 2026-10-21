@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:kelp",
-    "id": 414,
+    "id": 385,
     "version": "none",
     "component_based": true,
     "max_stack_size": 64,

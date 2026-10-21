@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:white_candle_from_bonemeal",
-    "net_ids": {"crafting_table": 1419},
+    "net_ids": {"crafting_table": 1588},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_chainmail_chestplate",
-    "net_ids": {"furnace": 1506, "blast_furnace": 1507},
+    "net_ids": {"furnace": 16, "blast_furnace": 17},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 110,
     "width": 1,
     "height": 1,
     "ingredients": [

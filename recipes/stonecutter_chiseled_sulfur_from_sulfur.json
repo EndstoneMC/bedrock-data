@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_chiseled_sulfur_from_sulfur",
-    "net_ids": {"stonecutter": 20},
+    "net_ids": {"stonecutter": 241},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

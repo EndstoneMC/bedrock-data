@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_birch_leaves",
-    "net_ids": {"furnace": 91},
+    "net_ids": {"furnace": 12},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 240,
     "width": 1,
     "height": 1,
     "ingredients": [

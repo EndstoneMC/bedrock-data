@@ -1,0 +1,43 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:poplar_sapling",
+    "states": {"age_bit": [false, true]},
+    "default_state": {"age_bit": false},
+    "name_hash": "e260441e4d62293f",
+    "destroy_speed": 0,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 5,
+    "burn_odds": 20,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "popped", "liquid_type": "water", "clip_against_collider": false},
+    "is_solid": false,
+    "map_color": "#d87f33ff",
+    "connection_rule": {"connections_from": 0, "enabled_directions": 60},
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [],
+    "outline": [0.1, 0, 0.1, 0.9, 0.8, 0.9],
+    "visual_shape": [0.1, 0, 0.1, 0.9, 0.8, 0.9],
+    "ui_shape": [0.1, 0, 0.1, 0.9, 0.8, 0.9],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.poplar_sapling.name",
+    "block_id": 1398,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 8,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {"age_bit": false}, "network_id": -67767387, "data": 0},
+      {"states": {"age_bit": true}, "network_id": -1123073958, "data": 1}
+    ]
+  }
+}

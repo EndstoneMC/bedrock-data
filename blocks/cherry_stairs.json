@@ -30,7 +30,7 @@
     "material_type": 2,
     "signal_source": false,
     "consumer_component": false,
-    "tags": ["minecraft:is_axe_item_destructible"],
+    "tags": ["minecraft:cornerable_stairs", "minecraft:is_axe_item_destructible"],
     "permutations": [
       {"states": {"upside_down_bit": false, "weirdo_direction": 0}, "network_id": -173161904, "data": 0, "connection_rule": {"connections_from": 15, "enabled_directions": 32}, "full_support_faces": 33, "collision_shapes": [[0, 0, 0, 1, 0.5, 1], [0.5, 0.5, 0, 1, 1, 1]], "liquid_clip_shape": [0, 0.5, 0, 0.5, 1, 1]},
       {"states": {"upside_down_bit": false, "weirdo_direction": 1}, "network_id": -234636727, "data": 1, "connection_rule": {"connections_from": 15, "enabled_directions": 16}, "full_support_faces": 17, "collision_shapes": [[0, 0, 0, 1, 0.5, 1], [0, 0.5, 0, 0.5, 1, 1]], "liquid_clip_shape": [0.5, 0.5, 0, 1, 1, 1]},

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:blue_dye",
-    "id": 431,
+    "id": 402,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

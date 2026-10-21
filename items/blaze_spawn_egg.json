@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:blaze_spawn_egg",
-    "id": 489,
+    "id": 460,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

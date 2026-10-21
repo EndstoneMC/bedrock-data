@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_cinnabar_slab_from_cinnabar",
-    "net_ids": {"stonecutter": 37},
+    "net_ids": {"stonecutter": 253},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

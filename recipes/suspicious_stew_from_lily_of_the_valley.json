@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:suspicious_stew_from_lily_of_the_valley",
-    "net_ids": {"crafting_table": 754},
+    "net_ids": {"crafting_table": 908},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

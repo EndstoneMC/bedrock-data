@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:stone_shovel",
-    "id": 344,
+    "id": 315,
     "version": "none",
     "component_based": false,
     "max_stack_size": 1,

@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_leggings",
-    "net_ids": {"furnace": 168, "blast_furnace": 169},
+    "net_ids": {"furnace": 45, "blast_furnace": 46},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 150,
     "width": 1,
     "height": 1,
     "ingredients": [

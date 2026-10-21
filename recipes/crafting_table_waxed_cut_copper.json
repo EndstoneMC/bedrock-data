@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crafting_table_waxed_cut_copper",
-    "net_ids": {"crafting_table": 1192},
+    "net_ids": {"crafting_table": 1089},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

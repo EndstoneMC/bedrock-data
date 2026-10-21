@@ -665,8 +665,8 @@
           {"item": "minecraft:cinnabar", "block": {"name": "minecraft:cinnabar", "states": {}}, "block_data": 0},
           {"item": "minecraft:polished_cinnabar", "block": {"name": "minecraft:polished_cinnabar", "states": {}}, "block_data": 0},
           {"item": "minecraft:sulfur", "block": {"name": "minecraft:sulfur", "states": {}}, "block_data": 0},
-          {"item": "minecraft:polished_sulfur", "block": {"name": "minecraft:polished_sulfur", "states": {}}, "block_data": 0},
-          {"item": "minecraft:potent_sulfur", "block": {"name": "minecraft:potent_sulfur", "states": {"potent_sulfur_state": "dry"}}, "block_data": 0}
+          {"item": "minecraft:potent_sulfur", "block": {"name": "minecraft:potent_sulfur", "states": {"potent_sulfur_state": "dry"}}, "block_data": 0},
+          {"item": "minecraft:polished_sulfur", "block": {"name": "minecraft:polished_sulfur", "states": {}}, "block_data": 0}
         ]
       },
       {"name": "",

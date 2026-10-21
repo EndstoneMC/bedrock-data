@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:gold_ingot_from_nuggets",
-    "net_ids": {"crafting_table": 1164},
+    "net_ids": {"crafting_table": 1206},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

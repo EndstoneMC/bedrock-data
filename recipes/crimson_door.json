@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crimson_door",
-    "net_ids": {"crafting_table": 1133},
+    "net_ids": {"crafting_table": 1105},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

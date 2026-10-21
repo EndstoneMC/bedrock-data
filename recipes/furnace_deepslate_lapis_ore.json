@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_deepslate_lapis_ore",
-    "net_ids": {"furnace": 1162, "blast_furnace": 1163},
+    "net_ids": {"furnace": 74, "blast_furnace": 75},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 280,
     "width": 1,
     "height": 1,
     "ingredients": [

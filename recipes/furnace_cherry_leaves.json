@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_cherry_leaves",
-    "net_ids": {"furnace": 87},
+    "net_ids": {"furnace": 22},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 240,
     "width": 1,
     "height": 1,
     "ingredients": [

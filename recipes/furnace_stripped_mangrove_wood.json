@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_mangrove_wood",
-    "net_ids": {"furnace": 89},
+    "net_ids": {"furnace": 218},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 90,
     "width": 1,
     "height": 1,
     "ingredients": [

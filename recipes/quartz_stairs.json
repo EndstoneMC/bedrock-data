@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:quartz_stairs",
-    "net_ids": {"crafting_table": 1378},
+    "net_ids": {"crafting_table": 1383},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

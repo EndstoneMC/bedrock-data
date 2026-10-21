@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:banner_pattern_creeper",
-    "net_ids": {"crafting_table": 1106},
+    "net_ids": {"crafting_table": 982},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

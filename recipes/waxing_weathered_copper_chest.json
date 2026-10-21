@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_weathered_copper_chest",
-    "net_ids": {"crafting_table": 213},
+    "net_ids": {"crafting_table": 381},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

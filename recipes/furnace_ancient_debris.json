@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_ancient_debris",
-    "net_ids": {"furnace": 1363, "blast_furnace": 1364},
+    "net_ids": {"furnace": 5, "blast_furnace": 6},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 180,
     "width": 1,
     "height": 1,
     "ingredients": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:hopper_minecart",
-    "id": 565,
+    "id": 536,
     "version": "none",
     "component_based": false,
     "max_stack_size": 1,

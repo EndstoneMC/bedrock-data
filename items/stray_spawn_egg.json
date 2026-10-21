@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:stray_spawn_egg",
-    "id": 495,
+    "id": 466,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

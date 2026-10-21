@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:filled_map",
-    "id": 452,
+    "id": 423,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

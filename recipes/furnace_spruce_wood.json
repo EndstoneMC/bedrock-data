@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_spruce_wood",
-    "net_ids": {"deprecated": 539},
+    "net_ids": {"deprecated": 680},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

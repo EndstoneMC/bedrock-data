@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_deepslate_copper_ore",
-    "net_ids": {"furnace": 1342, "blast_furnace": 1343},
+    "net_ids": {"furnace": 64, "blast_furnace": 65},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 140,
     "width": 1,
     "height": 1,
     "ingredients": [

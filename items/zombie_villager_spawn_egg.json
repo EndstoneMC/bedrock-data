@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:zombie_villager_spawn_egg",
-    "id": 511,
+    "id": 482,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

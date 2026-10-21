@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_quartz_ore",
-    "net_ids": {"furnace": 1539, "blast_furnace": 1540},
+    "net_ids": {"furnace": 174, "blast_furnace": 175},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 230,
     "width": 1,
     "height": 1,
     "ingredients": [

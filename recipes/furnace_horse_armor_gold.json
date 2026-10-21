@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_horse_armor_gold",
-    "net_ids": {"furnace": 1314, "blast_furnace": 1315},
+    "net_ids": {"furnace": 115, "blast_furnace": 116},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 130,
     "width": 1,
     "height": 1,
     "ingredients": [

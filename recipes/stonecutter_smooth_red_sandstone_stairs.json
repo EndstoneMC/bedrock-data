@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_smooth_red_sandstone_stairs",
-    "net_ids": {"stonecutter": 573},
+    "net_ids": {"stonecutter": 732},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 1,

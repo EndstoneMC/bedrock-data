@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_beef",
-    "net_ids": {"smoker": 1579, "furnace": 1578, "soul_campfire": 1581, "campfire": 1580},
+    "net_ids": {"smoker": 9, "furnace": 8, "soul_campfire": 11, "campfire": 10},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 30,
     "width": 1,
     "height": 1,
     "ingredients": [

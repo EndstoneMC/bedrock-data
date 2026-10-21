@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stone_brick",
-    "net_ids": {"furnace": 610},
+    "net_ids": {"furnace": 212},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 350,
     "width": 1,
     "height": 1,
     "ingredients": [

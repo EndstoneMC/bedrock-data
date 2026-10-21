@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:cooked_beef",
-    "id": 303,
+    "id": 274,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_sandstone",
-    "net_ids": {"furnace": 565},
+    "net_ids": {"furnace": 190},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 410,
     "width": 1,
     "height": 1,
     "ingredients": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:wandering_trader_spawn_egg",
-    "id": 526,
+    "id": 497,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

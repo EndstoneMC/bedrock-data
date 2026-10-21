@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_pale_oak_leaves",
-    "net_ids": {"furnace": 74},
+    "net_ids": {"furnace": 164},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 240,
     "width": 1,
     "height": 1,
     "ingredients": [

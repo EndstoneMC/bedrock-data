@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:campfire_from_mangrove_wood",
-    "net_ids": {"crafting_table": 1630},
+    "net_ids": {"crafting_table": 1606},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

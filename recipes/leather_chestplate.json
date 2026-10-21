@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:leather_chestplate",
-    "net_ids": {"crafting_table": 1294},
+    "net_ids": {"crafting_table": 1263},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

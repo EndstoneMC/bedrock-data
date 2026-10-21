@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper",
-    "net_ids": {"furnace": 1275, "blast_furnace": 1276},
+    "net_ids": {"furnace": 33, "blast_furnace": 34},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 140,
     "width": 1,
     "height": 1,
     "ingredients": [

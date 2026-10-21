@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:bogged_spawn_egg",
-    "id": 496,
+    "id": 467,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:arrow",
-    "id": 332,
+    "id": 303,
     "version": "none",
     "component_based": true,
     "max_stack_size": 64,

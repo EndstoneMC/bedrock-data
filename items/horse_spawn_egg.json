@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:horse_spawn_egg",
-    "id": 491,
+    "id": 462,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

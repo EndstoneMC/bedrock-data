@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_deepslate_coal_ore",
-    "net_ids": {"furnace": 1185, "blast_furnace": 1186},
+    "net_ids": {"furnace": 62, "blast_furnace": 63},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 250,
     "width": 1,
     "height": 1,
     "ingredients": [

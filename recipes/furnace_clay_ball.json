@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_clay_ball",
-    "net_ids": {"furnace": 862},
+    "net_ids": {"furnace": 29},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 160,
     "width": 1,
     "height": 1,
     "ingredients": [

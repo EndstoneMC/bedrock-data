@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:salmon",
-    "id": 294,
+    "id": 265,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

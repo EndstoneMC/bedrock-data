@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_helmet",
-    "net_ids": {"furnace": 1397, "blast_furnace": 1398},
+    "net_ids": {"furnace": 127, "blast_furnace": 128},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 110,
     "width": 1,
     "height": 1,
     "ingredients": [

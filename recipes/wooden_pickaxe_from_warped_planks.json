@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:wooden_pickaxe_from_warped_planks",
-    "net_ids": {"crafting_table": 1691},
+    "net_ids": {"crafting_table": 1739},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

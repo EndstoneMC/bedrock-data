@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_trapdoor",
-    "net_ids": {"crafting_table": 211},
+    "net_ids": {"crafting_table": 352},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_blackstone_brick_stairs",
-    "net_ids": {"crafting_table": 1180},
+    "net_ids": {"crafting_table": 1356},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:gray_stained_glass",
-    "net_ids": {"crafting_table": 344},
+    "net_ids": {"crafting_table": 516},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

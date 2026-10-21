@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:board",
-    "id": 635,
+    "id": 606,
     "version": "none",
     "component_based": false,
     "max_stack_size": 16,

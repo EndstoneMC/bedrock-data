@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:bucket",
-    "id": 392,
+    "id": 363,
     "version": "none",
     "component_based": false,
     "max_stack_size": 16,

@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_fish",
-    "net_ids": {"smoker": 1269, "furnace": 1268, "soul_campfire": 1271, "campfire": 1270},
+    "net_ids": {"smoker": 83, "furnace": 82, "soul_campfire": 85, "campfire": 84},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 60,
     "width": 1,
     "height": 1,
     "ingredients": [

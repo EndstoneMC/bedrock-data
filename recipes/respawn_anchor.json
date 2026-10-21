@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:respawn_anchor",
-    "net_ids": {"crafting_table": 1593},
+    "net_ids": {"crafting_table": 1407},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

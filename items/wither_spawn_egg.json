@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:wither_spawn_egg",
-    "id": 542,
+    "id": 513,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

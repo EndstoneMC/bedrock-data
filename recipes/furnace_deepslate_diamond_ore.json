@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_deepslate_diamond_ore",
-    "net_ids": {"furnace": 964, "blast_furnace": 965},
+    "net_ids": {"furnace": 66, "blast_furnace": 67},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 260,
     "width": 1,
     "height": 1,
     "ingredients": [

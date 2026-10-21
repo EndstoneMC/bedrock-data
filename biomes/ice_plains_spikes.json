@@ -61,10 +61,6 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
-        "first_pass": [
-          "minecraft:ice_plains_spikes_first_ice_patch_feature",
-          "minecraft:ice_plains_spikes_first_ice_spike_feature"
-        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -77,6 +73,10 @@
         "pregeneration_pass": [
           "minecraft:overworld_cave_carver_feature",
           "minecraft:overworld_extra_cave_carver_feature"
+        ],
+        "first_pass": [
+          "minecraft:ice_plains_spikes_first_ice_patch_feature",
+          "minecraft:ice_plains_spikes_first_ice_spike_feature"
         ]
       },
       "overworld_gen_rules": {

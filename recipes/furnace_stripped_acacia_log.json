@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stripped_acacia_log",
-    "net_ids": {"furnace": 96},
+    "net_ids": {"furnace": 213},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 90,
     "width": 1,
     "height": 1,
     "ingredients": [

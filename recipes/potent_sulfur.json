@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:potent_sulfur",
-    "net_ids": {"crafting_table": 8},
+    "net_ids": {"crafting_table": 239},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

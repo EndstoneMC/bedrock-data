@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_soul_sand_and_stripped_acacia_log",
-    "net_ids": {"crafting_table": 1743},
+    "net_ids": {"crafting_table": 1706},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

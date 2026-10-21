@@ -2,9 +2,9 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_deepslate_redstone_ore",
-    "net_ids": {"furnace": 1181, "blast_furnace": 1182},
+    "net_ids": {"furnace": 76, "blast_furnace": 77},
     "type": "ShapelessRecipe",
-    "priority": 0,
+    "priority": 290,
     "width": 1,
     "height": 1,
     "ingredients": [

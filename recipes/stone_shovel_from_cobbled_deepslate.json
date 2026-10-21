@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stone_shovel_from_cobbled_deepslate",
-    "net_ids": {"crafting_table": 1644},
+    "net_ids": {"crafting_table": 1646},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

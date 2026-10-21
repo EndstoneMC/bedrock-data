@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:beef",
-    "id": 302,
+    "id": 273,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,
