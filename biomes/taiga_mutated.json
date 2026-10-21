@@ -82,18 +82,20 @@
           "minecraft:taiga_surface_trees_feature"
         ]
       },
-      "surface_materials": {
-        "top_block": {"name": "minecraft:grass_block", "states": {}},
-        "mid_block": {"name": "minecraft:dirt", "states": {}},
-        "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
-        "foundation_block": {"name": "minecraft:stone", "states": {}},
-        "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
-        "sea_floor_depth": 7
-      },
-      "has_default_overworld_surface": true,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false
+      "surface_builder_data": {
+        "surface_materials": {
+          "top_block": {"name": "minecraft:grass_block", "states": {}},
+          "mid_block": {"name": "minecraft:dirt", "states": {}},
+          "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
+          "foundation_block": {"name": "minecraft:stone", "states": {}},
+          "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
+          "sea_floor_depth": 7
+        },
+        "has_default_overworld_surface": true,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false
+      }
     }
   }
 }

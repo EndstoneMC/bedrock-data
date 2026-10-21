@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_chainmail_helmet",
+    "net_ids": {"furnace": 1062, "blast_furnace": 1063},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chainmail_helmet"}
+    ],
+    "results": [
+      {"item": "minecraft:iron_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:chainmail_helmet"}
+      ]
+    }
+  }
+}

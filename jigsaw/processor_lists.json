@@ -1,57 +1,6 @@
 {
   "format_version": "1.0.0",
   "processor_lists": {
-    "minecraft:trail_ruins_roads_archaeology": {
-      "processors": [
-        {
-          "type": "block_rules",
-          "rules": [
-            {
-              "input_predicate": {"type": "random_block_match", "block_name": "minecraft:gravel", "probability": 0.2},
-              "location_predicate": {"type": "always_true_block"},
-              "output_state": {
-                "block_name": "minecraft:dirt",
-                "states": {}
-              }
-            },
-            {
-              "input_predicate": {"type": "random_block_match", "block_name": "minecraft:gravel", "probability": 0.1},
-              "location_predicate": {"type": "always_true_block"},
-              "output_state": {
-                "block_name": "minecraft:gravel",
-                "states": {}
-              }
-            },
-            {
-              "input_predicate": {"type": "random_block_match", "block_name": "minecraft:mud_bricks", "probability": 0.1},
-              "location_predicate": {"type": "always_true_block"},
-              "output_state": {
-                "block_name": "minecraft:packed_mud",
-                "states": {}
-              }
-            }
-          ]
-        },
-        {
-          "type": "capped",
-          "delegate": {
-            "type": "block_rules",
-            "rules": [
-              {
-                "input_predicate": {"type": "block_match", "block_name": "minecraft:gravel"},
-                "location_predicate": {"type": "always_true_block"},
-                "block_entity_modifier": {"type": "append_loot", "loot_table": "loot_tables/entities/trail_ruins_brushable_block_common.json"},
-                "output_state": {
-                  "block_name": "minecraft:suspicious_gravel",
-                  "states": {}
-                }
-              }
-            ]
-          },
-          "limit": {"type": "int", "value": 2}
-        }
-      ]
-    },
     "minecraft:trail_ruins_houses_archaeology": {
       "processors": [
         {
@@ -118,6 +67,57 @@
             ]
           },
           "limit": {"type": "int", "value": 3}
+        }
+      ]
+    },
+    "minecraft:trail_ruins_roads_archaeology": {
+      "processors": [
+        {
+          "type": "block_rules",
+          "rules": [
+            {
+              "input_predicate": {"type": "random_block_match", "block_name": "minecraft:gravel", "probability": 0.2},
+              "location_predicate": {"type": "always_true_block"},
+              "output_state": {
+                "block_name": "minecraft:dirt",
+                "states": {}
+              }
+            },
+            {
+              "input_predicate": {"type": "random_block_match", "block_name": "minecraft:gravel", "probability": 0.1},
+              "location_predicate": {"type": "always_true_block"},
+              "output_state": {
+                "block_name": "minecraft:gravel",
+                "states": {}
+              }
+            },
+            {
+              "input_predicate": {"type": "random_block_match", "block_name": "minecraft:mud_bricks", "probability": 0.1},
+              "location_predicate": {"type": "always_true_block"},
+              "output_state": {
+                "block_name": "minecraft:packed_mud",
+                "states": {}
+              }
+            }
+          ]
+        },
+        {
+          "type": "capped",
+          "delegate": {
+            "type": "block_rules",
+            "rules": [
+              {
+                "input_predicate": {"type": "block_match", "block_name": "minecraft:gravel"},
+                "location_predicate": {"type": "always_true_block"},
+                "block_entity_modifier": {"type": "append_loot", "loot_table": "loot_tables/entities/trail_ruins_brushable_block_common.json"},
+                "output_state": {
+                  "block_name": "minecraft:suspicious_gravel",
+                  "states": {}
+                }
+              }
+            ]
+          },
+          "limit": {"type": "int", "value": 2}
         }
       ]
     },

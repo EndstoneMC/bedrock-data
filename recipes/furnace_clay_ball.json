@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_clay_ball",
+    "net_ids": {"furnace": 1295},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:clay_ball"}
+    ],
+    "results": [
+      {"item": "minecraft:brick"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:clay_ball"}
+      ]
+    }
+  }
+}

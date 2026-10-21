@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.soul_soil",
-    "tags": ["minecraft:soul_fire_base_blocks"],
+    "tags": ["minecraft:soul_fire_base_blocks", "minecraft:sulfur_cube_archetype_high_resistance"],
     "components": {"minecraft:block": "minecraft:soul_soil"}
   }
 }

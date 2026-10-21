@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:black_dye_from_wither_rose",
-    "net_ids": {"crafting_table": 1147},
+    "net_ids": {"crafting_table": 1074},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_potato",
+    "net_ids": {"smoker": 1398, "furnace": 1397, "soul_campfire": 1400, "campfire": 1399},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:potato"}
+    ],
+    "results": [
+      {"item": "minecraft:baked_potato"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:potato"}
+      ]
+    }
+  }
+}

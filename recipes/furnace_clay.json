@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_clay",
+    "net_ids": {"furnace": 1239},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:clay"}
+    ],
+    "results": [
+      {"item": "minecraft:hardened_clay", "block": {"name": "minecraft:hardened_clay", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:clay"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:light_blue_bundle",
-    "id": 278,
+    "id": 264,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,

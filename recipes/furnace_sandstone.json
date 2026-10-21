@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_sandstone",
+    "net_ids": {"furnace": 510},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:sandstone", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:smooth_sandstone", "block": {"name": "minecraft:smooth_sandstone", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sandstone", "data": 0}
+      ]
+    }
+  }
+}

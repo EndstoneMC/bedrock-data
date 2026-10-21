@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_sponge",
+    "net_ids": {"furnace": 486},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:wet_sponge"}
+    ],
+    "results": [
+      {"item": "minecraft:sponge", "block": {"name": "minecraft:sponge", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sponge", "descriptor": "complex_alias", "data": 0}
+      ]
+    }
+  }
+}

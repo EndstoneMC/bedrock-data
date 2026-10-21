@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_deepslate_iron_ore",
+    "net_ids": {"furnace": 1503, "blast_furnace": 1504},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:deepslate_iron_ore"}
+    ],
+    "results": [
+      {"item": "minecraft:iron_ingot"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_iron_ore"}
+      ]
+    }
+  }
+}

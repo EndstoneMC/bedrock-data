@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:minecart",
-    "net_ids": {"crafting_table": 887},
+    "net_ids": {"crafting_table": 1179},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_stained_hardened_clay1",
+    "net_ids": {"furnace": 303},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:orange_terracotta"}
+    ],
+    "results": [
+      {"item": "minecraft:orange_glazed_terracotta", "block": {"name": "minecraft:orange_glazed_terracotta", "states": {"facing_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:orange_terracotta"}
+      ]
+    }
+  }
+}

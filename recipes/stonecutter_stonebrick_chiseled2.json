@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_stonebrick_chiseled2",
-    "net_ids": {"stonecutter": 136},
+    "net_ids": {"stonecutter": 184},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

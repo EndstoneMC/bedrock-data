@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.white_wool",
-    "tags": ["minecraft:vibration_damper", "minecraft:wool"],
+    "tags": ["minecraft:vibration_damper", "minecraft:wool", "minecraft:sulfur_cube_archetype_light"],
     "components": {"minecraft:block": "minecraft:white_wool"}
   }
 }

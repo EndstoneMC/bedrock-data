@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_log",
+    "net_ids": {"furnace": 1102},
+    "type": "ShapelessRecipe",
+    "priority": -1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"tag": "minecraft:logs_that_burn"}
+    ],
+    "results": [
+      {"item": "minecraft:charcoal"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:logs_that_burn"}
+      ]
+    }
+  }
+}

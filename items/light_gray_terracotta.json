@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.light_gray_terracotta",
-    "tags": [],
+    "tags": ["minecraft:sulfur_cube_archetype_regular"],
     "components": {"minecraft:block": "minecraft:light_gray_terracotta"}
   }
 }

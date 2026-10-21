@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:golden_apple",
-    "net_ids": {"crafting_table": 894},
+    "net_ids": {"crafting_table": 855},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

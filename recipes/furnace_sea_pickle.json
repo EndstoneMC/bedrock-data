@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_sea_pickle",
+    "net_ids": {"furnace": 1090},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:sea_pickle"}
+    ],
+    "results": [
+      {"item": "minecraft:lime_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sea_pickle"}
+      ]
+    }
+  }
+}

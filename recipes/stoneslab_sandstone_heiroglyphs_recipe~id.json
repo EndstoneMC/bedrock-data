@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab_sandstone_heiroglyphs_recipeId",
-    "net_ids": {"crafting_table": 3223},
+    "net_ids": {"crafting_table": 3461},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:warped_hyphae",
-    "net_ids": {"crafting_table": 814},
+    "net_ids": {"crafting_table": 1452},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

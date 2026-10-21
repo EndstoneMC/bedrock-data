@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.honey_block",
-    "tags": [],
+    "tags": ["minecraft:sulfur_cube_archetype_fast_flat"],
     "components": {"minecraft:block": "minecraft:honey_block"}
   }
 }

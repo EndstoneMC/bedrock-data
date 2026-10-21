@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_iron_leggings",
+    "net_ids": {"furnace": 1366, "blast_furnace": 1367},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:iron_leggings"}
+    ],
+    "results": [
+      {"item": "minecraft:iron_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_leggings"}
+      ]
+    }
+  }
+}

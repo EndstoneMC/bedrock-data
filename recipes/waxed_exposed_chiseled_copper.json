@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxed_exposed_chiseled_copper",
-    "net_ids": {"crafting_table": 581},
+    "net_ids": {"crafting_table": 562},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

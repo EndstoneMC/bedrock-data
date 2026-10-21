@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_porkchop",
+    "net_ids": {"smoker": 1186, "furnace": 1185, "soul_campfire": 1188, "campfire": 1187},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:porkchop"}
+    ],
+    "results": [
+      {"item": "minecraft:cooked_porkchop"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:porkchop"}
+      ]
+    }
+  }
+}

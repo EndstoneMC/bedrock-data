@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_stripped_birch_log",
+    "net_ids": {"furnace": 2},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:stripped_birch_log"}
+    ],
+    "results": [
+      {"item": "minecraft:charcoal"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_birch_log"}
+      ]
+    }
+  }
+}

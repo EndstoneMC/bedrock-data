@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_smooth_basalt",
+    "net_ids": {"furnace": 1229},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:basalt"}
+    ],
+    "results": [
+      {"item": "minecraft:smooth_basalt", "block": {"name": "minecraft:smooth_basalt", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:basalt"}
+      ]
+    }
+  }
+}

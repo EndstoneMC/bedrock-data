@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.warped_hyphae",
-    "tags": ["minecraft:warped_stems", "minecraft:logs"],
+    "tags": ["minecraft:warped_stems", "minecraft:logs", "minecraft:sulfur_cube_archetype_bouncy"],
     "components": {"minecraft:block": "minecraft:warped_hyphae"}
   }
 }

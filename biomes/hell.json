@@ -58,19 +58,21 @@
           }
         ]
       },
-      "surface_materials": {
-        "top_block": {"name": "minecraft:netherrack", "states": {}},
-        "mid_block": {"name": "minecraft:netherrack", "states": {}},
-        "sea_floor_block": {"name": "minecraft:netherrack", "states": {}},
-        "foundation_block": {"name": "minecraft:netherrack", "states": {}},
-        "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
-        "sea_floor_depth": 7
-      },
-      "has_default_overworld_surface": true,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false,
-      "multinoise_gen_rules": {"temperature": 0, "humidity": 0, "altitude": 0, "weirdness": 0, "weight": 0}
+      "multinoise_gen_rules": {"temperature": 0, "humidity": 0, "altitude": 0, "weirdness": 0, "weight": 0},
+      "surface_builder_data": {
+        "surface_materials": {
+          "top_block": {"name": "minecraft:netherrack", "states": {}},
+          "mid_block": {"name": "minecraft:netherrack", "states": {}},
+          "sea_floor_block": {"name": "minecraft:netherrack", "states": {}},
+          "foundation_block": {"name": "minecraft:netherrack", "states": {}},
+          "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
+          "sea_floor_depth": 7
+        },
+        "has_default_overworld_surface": true,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false
+      }
     }
   }
 }

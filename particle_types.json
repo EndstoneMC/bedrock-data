@@ -93,6 +93,7 @@
     "eyeblossomclose": 97,
     "greenflame": 98,
     "pausemobgrowth": 99,
-    "resetmobgrowth": 100
+    "resetmobgrowth": 100,
+    "sulfurcube": 101
   }
 }

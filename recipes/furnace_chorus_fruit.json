@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_chorus_fruit",
+    "net_ids": {"furnace": 1098},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chorus_fruit"}
+    ],
+    "results": [
+      {"item": "minecraft:popped_chorus_fruit"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:chorus_fruit"}
+      ]
+    }
+  }
+}

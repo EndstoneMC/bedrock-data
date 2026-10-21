@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_granite",
-    "net_ids": {"crafting_table": 153},
+    "net_ids": {"crafting_table": 411},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

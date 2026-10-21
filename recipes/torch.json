@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:torch",
-    "net_ids": {"crafting_table": 783},
+    "net_ids": {"crafting_table": 10},
     "type": "ShapedRecipe",
     "priority": -1,
     "pattern": [
@@ -19,7 +19,9 @@
     ],
     "unlock": {"context": "none",
       "ingredients": [
-        {"item": "minecraft:stone_pickaxe"}
+        {"tag": "minecraft:coals"},
+        {"item": "minecraft:stick"},
+        {"tag": "minecraft:is_pickaxe"}
       ]
     }
   }

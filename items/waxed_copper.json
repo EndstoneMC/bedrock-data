@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.waxed_copper",
-    "tags": [],
+    "tags": ["minecraft:sulfur_cube_archetype_slow_flat"],
     "components": {"minecraft:block": "minecraft:waxed_copper"}
   }
 }

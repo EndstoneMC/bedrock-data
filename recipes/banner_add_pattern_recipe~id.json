@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "banner_add_pattern_recipeId",
-    "net_ids": {"crafting_table": 3340},
+    "net_ids": {"crafting_table": 3578},
     "type": "BannerAddPatternRecipe",
     "uuid": "d81aaeaf-e172-4440-9225-868df030d27b",
     "priority": 0,

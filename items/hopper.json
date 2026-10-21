@@ -38,7 +38,7 @@
         "use_duration": 0
       },
       "item_tags": [],
-      "minecraft:block_placer": {"alignedPlacement": false, "block": "minecraft:hopper", "canUseBlockAsIcon": true, "use_on": []},
+      "minecraft:block_placer": {"alignedPlacement": false, "block": "minecraft:hopper", "canUseBlockAsIcon": true, "replaceBlockItem": false, "use_on": []},
       "minecraft:publisher_on_use_on": {"autoSucceedOnClient": false}
     }
   }

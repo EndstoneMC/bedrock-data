@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_iron_sword",
+    "net_ids": {"furnace": 1401, "blast_furnace": 1402},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:iron_sword"}
+    ],
+    "results": [
+      {"item": "minecraft:iron_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_sword"}
+      ]
+    }
+  }
+}

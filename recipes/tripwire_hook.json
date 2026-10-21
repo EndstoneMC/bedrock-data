@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:tripwire_hook",
-    "net_ids": {"crafting_table": 788},
+    "net_ids": {"crafting_table": 902},
     "type": "ShapedRecipe",
     "priority": -1,
     "pattern": [

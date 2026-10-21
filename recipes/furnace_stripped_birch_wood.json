@@ -1,0 +1,18 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_stripped_birch_wood",
+    "net_ids": {"deprecated": 488},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:stripped_birch_wood", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:charcoal"}
+    ],
+    "unlock": {"context": "always_unlocked", "ingredients": []}
+  }
+}

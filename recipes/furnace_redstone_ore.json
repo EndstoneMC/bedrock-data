@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_redstone_ore",
+    "net_ids": {"furnace": 1381, "blast_furnace": 1382},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:redstone_ore"}
+    ],
+    "results": [
+      {"item": "minecraft:redstone"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:redstone_ore"}
+      ]
+    }
+  }
+}

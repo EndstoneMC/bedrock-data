@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.cracked_stone_bricks",
-    "tags": ["minecraft:stone_bricks"],
+    "tags": ["minecraft:stone_bricks", "minecraft:sulfur_cube_archetype_regular"],
     "components": {"minecraft:block": "minecraft:cracked_stone_bricks"}
   }
 }

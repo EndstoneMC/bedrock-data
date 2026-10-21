@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_oxidized_copper_lantern",
-    "net_ids": {"crafting_table": 82},
+    "net_ids": {"crafting_table": 138},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

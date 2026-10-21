@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smithing_table_from_crimson_planks",
-    "net_ids": {"crafting_table": 1366},
+    "net_ids": {"crafting_table": 1668},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

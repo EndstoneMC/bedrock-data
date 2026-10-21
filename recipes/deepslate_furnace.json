@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:deepslate_furnace",
+    "net_ids": {"furnace": 817},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:cobbled_deepslate"}
+    ],
+    "results": [
+      {"item": "minecraft:deepslate", "block": {"name": "minecraft:deepslate", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cobbled_deepslate", "data": 0}
+      ]
+    }
+  }
+}

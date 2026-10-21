@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_gold",
+    "net_ids": {"furnace": 1128, "blast_furnace": 1129},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:raw_gold"}
+    ],
+    "results": [
+      {"item": "minecraft:gold_ingot"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:raw_gold"}
+      ]
+    }
+  }
+}

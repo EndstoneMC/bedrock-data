@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_rabbit",
+    "net_ids": {"smoker": 1117, "furnace": 1116, "soul_campfire": 1119, "campfire": 1118},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:rabbit"}
+    ],
+    "results": [
+      {"item": "minecraft:cooked_rabbit"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:rabbit"}
+      ]
+    }
+  }
+}

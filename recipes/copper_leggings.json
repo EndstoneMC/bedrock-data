@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_leggings",
-    "net_ids": {"crafting_table": 50},
+    "net_ids": {"crafting_table": 87},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

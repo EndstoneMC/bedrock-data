@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_golden_boots",
+    "net_ids": {"furnace": 1498, "blast_furnace": 1499},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:golden_boots"}
+    ],
+    "results": [
+      {"item": "minecraft:gold_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:golden_boots"}
+      ]
+    }
+  }
+}

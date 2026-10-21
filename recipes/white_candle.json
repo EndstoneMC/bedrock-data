@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:white_candle",
-    "net_ids": {"crafting_table": 745},
+    "net_ids": {"crafting_table": 1021},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

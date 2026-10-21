@@ -76,10 +76,6 @@
           "minecraft:overworld_surface_springs_feature"
         ]
       },
-      "has_default_overworld_surface": false,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [],
         "mutate_transformations": [],

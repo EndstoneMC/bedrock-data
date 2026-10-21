@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 300,
     "description_id": "item.acacia_planks",
-    "tags": ["minecraft:planks"],
+    "tags": ["minecraft:planks", "minecraft:sulfur_cube_archetype_bouncy"],
     "components": {"minecraft:block": "minecraft:acacia_planks"}
   }
 }

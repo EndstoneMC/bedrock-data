@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_golden_pickaxe",
+    "net_ids": {"furnace": 1261, "blast_furnace": 1262},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:golden_pickaxe"}
+    ],
+    "results": [
+      {"item": "minecraft:gold_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:golden_pickaxe"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_mangrove_wood",
+    "net_ids": {"furnace": 18},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:mangrove_wood"}
+    ],
+    "results": [
+      {"item": "minecraft:charcoal"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mangrove_wood"}
+      ]
+    }
+  }
+}

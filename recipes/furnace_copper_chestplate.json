@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_copper_chestplate",
+    "net_ids": {"furnace": 83, "blast_furnace": 84},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:copper_chestplate"}
+    ],
+    "results": [
+      {"item": "minecraft:copper_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_chestplate"}
+      ]
+    }
+  }
+}

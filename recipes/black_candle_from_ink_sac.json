@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:black_candle_from_ink_sac",
-    "net_ids": {"crafting_table": 786},
+    "net_ids": {"crafting_table": 828},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

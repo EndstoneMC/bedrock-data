@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:turtle_helmet",
-    "net_ids": {"crafting_table": 1185},
+    "net_ids": {"crafting_table": 1154},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

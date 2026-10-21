@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_beef",
+    "net_ids": {"smoker": 1174, "furnace": 1173, "soul_campfire": 1176, "campfire": 1175},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:beef"}
+    ],
+    "results": [
+      {"item": "minecraft:cooked_beef"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:beef"}
+      ]
+    }
+  }
+}

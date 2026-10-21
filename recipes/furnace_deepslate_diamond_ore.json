@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_deepslate_diamond_ore",
+    "net_ids": {"furnace": 875, "blast_furnace": 876},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:deepslate_diamond_ore"}
+    ],
+    "results": [
+      {"item": "minecraft:diamond"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_diamond_ore"}
+      ]
+    }
+  }
+}

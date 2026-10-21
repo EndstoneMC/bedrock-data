@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "birch_stairs_birch_recipeId",
-    "net_ids": {"crafting_table": 3246},
+    "net_ids": {"crafting_table": 3484},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

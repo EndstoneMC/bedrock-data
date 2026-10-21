@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "cloning_crafting_recipeId",
-    "net_ids": {"crafting_table": 3343},
+    "net_ids": {"crafting_table": 3581},
     "type": "MapCloningRecipe",
     "uuid": "85939755-ba10-4d9d-a4cc-efb7a8e943c4",
     "priority": 0,

@@ -1,0 +1,18 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_log_jungle",
+    "net_ids": {"deprecated": 471},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:jungle_log", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:charcoal"}
+    ],
+    "unlock": {"context": "always_unlocked", "ingredients": []}
+  }
+}

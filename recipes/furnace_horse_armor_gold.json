@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_horse_armor_gold",
+    "net_ids": {"furnace": 1425, "blast_furnace": 1426},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:golden_horse_armor"}
+    ],
+    "results": [
+      {"item": "minecraft:gold_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:golden_horse_armor"}
+      ]
+    }
+  }
+}

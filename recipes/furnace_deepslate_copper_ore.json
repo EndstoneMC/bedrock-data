@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_deepslate_copper_ore",
+    "net_ids": {"furnace": 1248, "blast_furnace": 1249},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:deepslate_copper_ore"}
+    ],
+    "results": [
+      {"item": "minecraft:copper_ingot"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_copper_ore"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pale_oak_planks_from_stripped_log",
-    "net_ids": {"crafting_table": 113},
+    "net_ids": {"crafting_table": 173},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_kelp",
+    "net_ids": {"smoker": 1486, "furnace": 1485, "soul_campfire": 1488, "campfire": 1487},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:kelp"}
+    ],
+    "results": [
+      {"item": "minecraft:dried_kelp"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:kelp"}
+      ]
+    }
+  }
+}

@@ -29,22 +29,24 @@
           "minecraft:delta_feature"
         ]
       },
-      "has_default_overworld_surface": false,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false,
-      "capped_surface": {
-        "floor_blocks": [
-          {"name": "minecraft:basalt", "states": {"pillar_axis": "y"}},
-          {"name": "minecraft:blackstone", "states": {}}
-        ],
-        "ceiling_blocks": [
-          {"name": "minecraft:basalt", "states": {"pillar_axis": "y"}}
-        ],
-        "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
-        "foundation_block": {"name": "minecraft:netherrack", "states": {}}
-      },
-      "multinoise_gen_rules": {"temperature": -0.5, "humidity": 0, "altitude": 0, "weirdness": 0, "weight": 0.175}
+      "multinoise_gen_rules": {"temperature": -0.5, "humidity": 0, "altitude": 0, "weirdness": 0, "weight": 0.175},
+      "surface_builder_data": {
+        "has_default_overworld_surface": false,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false,
+        "capped_surface": {
+          "floor_blocks": [
+            {"name": "minecraft:basalt", "states": {"pillar_axis": "y"}},
+            {"name": "minecraft:blackstone", "states": {}}
+          ],
+          "ceiling_blocks": [
+            {"name": "minecraft:basalt", "states": {"pillar_axis": "y"}}
+          ],
+          "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
+          "foundation_block": {"name": "minecraft:netherrack", "states": {}}
+        }
+      }
     }
   }
 }

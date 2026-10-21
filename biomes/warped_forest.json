@@ -53,19 +53,21 @@
           }
         ]
       },
-      "surface_materials": {
-        "top_block": {"name": "minecraft:warped_nylium", "states": {}},
-        "mid_block": {"name": "minecraft:netherrack", "states": {}},
-        "sea_floor_block": {"name": "minecraft:warped_nylium", "states": {}},
-        "foundation_block": {"name": "minecraft:netherrack", "states": {}},
-        "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
-        "sea_floor_depth": 1
-      },
-      "has_default_overworld_surface": true,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false,
-      "multinoise_gen_rules": {"temperature": 0, "humidity": 0.5, "altitude": 0, "weirdness": 0, "weight": 0.375}
+      "multinoise_gen_rules": {"temperature": 0, "humidity": 0.5, "altitude": 0, "weirdness": 0, "weight": 0.375},
+      "surface_builder_data": {
+        "surface_materials": {
+          "top_block": {"name": "minecraft:warped_nylium", "states": {}},
+          "mid_block": {"name": "minecraft:netherrack", "states": {}},
+          "sea_floor_block": {"name": "minecraft:warped_nylium", "states": {}},
+          "foundation_block": {"name": "minecraft:netherrack", "states": {}},
+          "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
+          "sea_floor_depth": 1
+        },
+        "has_default_overworld_surface": true,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false
+      }
     }
   }
 }

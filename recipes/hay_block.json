@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:hay_block",
-    "net_ids": {"crafting_table": 1184},
+    "net_ids": {"crafting_table": 1325},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

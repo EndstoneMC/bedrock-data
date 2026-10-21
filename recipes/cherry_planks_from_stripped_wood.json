@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cherry_planks_from_stripped_wood",
-    "net_ids": {"crafting_table": 900},
+    "net_ids": {"crafting_table": 765},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

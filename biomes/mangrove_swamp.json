@@ -80,18 +80,20 @@
           "minecraft:overworld_surface_springs_feature"
         ]
       },
-      "surface_materials": {
-        "top_block": {"name": "minecraft:mud", "states": {}},
-        "mid_block": {"name": "minecraft:mud", "states": {}},
-        "sea_floor_block": {"name": "minecraft:mud", "states": {}},
-        "foundation_block": {"name": "minecraft:stone", "states": {}},
-        "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
-        "sea_floor_depth": 7
-      },
-      "has_default_overworld_surface": false,
-      "has_swamp_surface": true,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false
+      "surface_builder_data": {
+        "surface_materials": {
+          "top_block": {"name": "minecraft:mud", "states": {}},
+          "mid_block": {"name": "minecraft:mud", "states": {}},
+          "sea_floor_block": {"name": "minecraft:mud", "states": {}},
+          "foundation_block": {"name": "minecraft:stone", "states": {}},
+          "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
+          "sea_floor_depth": 7
+        },
+        "has_default_overworld_surface": false,
+        "has_swamp_surface": true,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false
+      }
     }
   }
 }

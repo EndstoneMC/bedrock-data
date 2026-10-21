@@ -31,24 +31,26 @@
           "minecraft:soulsand_valley_fossil_surface_feature"
         ]
       },
-      "has_default_overworld_surface": false,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false,
-      "capped_surface": {
-        "floor_blocks": [
-          {"name": "minecraft:soul_sand", "states": {}},
-          {"name": "minecraft:soul_soil", "states": {}}
-        ],
-        "ceiling_blocks": [
-          {"name": "minecraft:soul_sand", "states": {}},
-          {"name": "minecraft:soul_soil", "states": {}}
-        ],
-        "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
-        "foundation_block": {"name": "minecraft:netherrack", "states": {}},
-        "beach_block": {"name": "minecraft:gravel", "states": {}}
-      },
-      "multinoise_gen_rules": {"temperature": 0, "humidity": -0.5, "altitude": 0, "weirdness": 0, "weight": 0}
+      "multinoise_gen_rules": {"temperature": 0, "humidity": -0.5, "altitude": 0, "weirdness": 0, "weight": 0},
+      "surface_builder_data": {
+        "has_default_overworld_surface": false,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false,
+        "capped_surface": {
+          "floor_blocks": [
+            {"name": "minecraft:soul_sand", "states": {}},
+            {"name": "minecraft:soul_soil", "states": {}}
+          ],
+          "ceiling_blocks": [
+            {"name": "minecraft:soul_sand", "states": {}},
+            {"name": "minecraft:soul_soil", "states": {}}
+          ],
+          "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
+          "foundation_block": {"name": "minecraft:netherrack", "states": {}},
+          "beach_block": {"name": "minecraft:gravel", "states": {}}
+        }
+      }
     }
   }
 }

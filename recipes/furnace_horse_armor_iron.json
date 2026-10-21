@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_horse_armor_iron",
+    "net_ids": {"furnace": 788, "blast_furnace": 789},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:iron_horse_armor"}
+    ],
+    "results": [
+      {"item": "minecraft:iron_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_horse_armor"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_ancient_debris",
+    "net_ids": {"furnace": 1284, "blast_furnace": 1285},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:ancient_debris"}
+    ],
+    "results": [
+      {"item": "minecraft:netherite_scrap"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:ancient_debris"}
+      ]
+    }
+  }
+}

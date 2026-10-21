@@ -76,18 +76,6 @@
           "minecraft:overworld_surface_springs_feature"
         ]
       },
-      "surface_materials": {
-        "top_block": {"name": "minecraft:grass_block", "states": {}},
-        "mid_block": {"name": "minecraft:dirt", "states": {}},
-        "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
-        "foundation_block": {"name": "minecraft:stone", "states": {}},
-        "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
-        "sea_floor_depth": 7
-      },
-      "has_default_overworld_surface": true,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
           {"biome_identifier": "minecraft:ice_mountains", "weight": 1}
@@ -108,7 +96,21 @@
         ]
       },
       "multinoise_gen_rules": {"temperature": -1, "humidity": 1, "altitude": 0.2, "weirdness": 1, "weight": 0},
-      "village_type": 1
+      "village_type": 1,
+      "surface_builder_data": {
+        "surface_materials": {
+          "top_block": {"name": "minecraft:grass_block", "states": {}},
+          "mid_block": {"name": "minecraft:dirt", "states": {}},
+          "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
+          "foundation_block": {"name": "minecraft:stone", "states": {}},
+          "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
+          "sea_floor_depth": 7
+        },
+        "has_default_overworld_surface": true,
+        "has_swamp_surface": false,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false
+      }
     }
   }
 }

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_copper_leggings",
+    "net_ids": {"furnace": 122, "blast_furnace": 123},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:copper_leggings"}
+    ],
+    "results": [
+      {"item": "minecraft:copper_nugget"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_leggings"}
+      ]
+    }
+  }
+}

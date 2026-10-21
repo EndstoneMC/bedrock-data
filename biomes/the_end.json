@@ -22,10 +22,7 @@
           "minecraft:overworld_underground_iron_ore_feature"
         ]
       },
-      "has_default_overworld_surface": false,
-      "has_swamp_surface": false,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": true
+      "surface_builder_data": {"has_default_overworld_surface": false, "has_swamp_surface": false, "has_frozen_ocean_surface": false, "has_the_end_surface": true}
     }
   }
 }

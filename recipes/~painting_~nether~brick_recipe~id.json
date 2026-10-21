@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "Painting_NetherBrick_recipeId",
-    "net_ids": {"crafting_table": 3220},
+    "net_ids": {"crafting_table": 3458},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

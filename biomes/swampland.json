@@ -82,18 +82,6 @@
           "minecraft:swamp_surface_swamp_foliage_feature"
         ]
       },
-      "surface_materials": {
-        "top_block": {"name": "minecraft:grass_block", "states": {}},
-        "mid_block": {"name": "minecraft:dirt", "states": {}},
-        "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
-        "foundation_block": {"name": "minecraft:stone", "states": {}},
-        "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
-        "sea_floor_depth": 7
-      },
-      "has_default_overworld_surface": false,
-      "has_swamp_surface": true,
-      "has_frozen_ocean_surface": false,
-      "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [],
         "mutate_transformations": [
@@ -124,7 +112,21 @@
           {"temperature": 0, "weight": 1}
         ]
       },
-      "legacy_world_gen_rules": {"legacy_pre_hills_edge": []}
+      "legacy_world_gen_rules": {"legacy_pre_hills_edge": []},
+      "surface_builder_data": {
+        "surface_materials": {
+          "top_block": {"name": "minecraft:grass_block", "states": {}},
+          "mid_block": {"name": "minecraft:dirt", "states": {}},
+          "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
+          "foundation_block": {"name": "minecraft:stone", "states": {}},
+          "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
+          "sea_floor_depth": 7
+        },
+        "has_default_overworld_surface": false,
+        "has_swamp_surface": true,
+        "has_frozen_ocean_surface": false,
+        "has_the_end_surface": false
+      }
     }
   }
 }

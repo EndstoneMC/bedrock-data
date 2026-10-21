@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_chicken",
+    "net_ids": {"smoker": 1443, "furnace": 1442, "soul_campfire": 1445, "campfire": 1444},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chicken"}
+    ],
+    "results": [
+      {"item": "minecraft:cooked_chicken"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:chicken"}
+      ]
+    }
+  }
+}

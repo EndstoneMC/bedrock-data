@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cyan_banner",
-    "net_ids": {"crafting_table": 221},
+    "net_ids": {"crafting_table": 354},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
