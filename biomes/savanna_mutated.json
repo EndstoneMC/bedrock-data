@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "savanna_mutated",
+    "identifier": "minecraft:savanna_mutated",
     "id": 163,
     "temperature": 2,
     "downfall": 0,

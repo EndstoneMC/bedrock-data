@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "desert_mutated",
+    "identifier": "minecraft:desert_mutated",
     "id": 130,
     "temperature": 2,
     "downfall": 0,

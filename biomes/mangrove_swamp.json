@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "mangrove_swamp",
+    "identifier": "minecraft:mangrove_swamp",
     "id": 191,
     "temperature": 0.8,
     "downfall": 0.9,

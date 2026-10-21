@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:anvil",
-    "net_ids": {"crafting_table": 566},
+    "net_ids": {"crafting_table": 683},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

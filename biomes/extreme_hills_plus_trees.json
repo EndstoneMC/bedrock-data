@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "extreme_hills_plus_trees",
+    "identifier": "minecraft:extreme_hills_plus_trees",
     "id": 34,
     "temperature": 0.2,
     "downfall": 0.3,
@@ -96,11 +96,11 @@
       "overworld_gen_rules": {
         "hills_transformations": [],
         "mutate_transformations": [
-          {"biome_identifier": "extreme_hills_plus_trees_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:extreme_hills_plus_trees_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "stone_beach", "weight": 1}
+          {"biome_identifier": "minecraft:stone_beach", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

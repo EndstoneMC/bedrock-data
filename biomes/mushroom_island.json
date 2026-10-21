@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "mushroom_island",
+    "identifier": "minecraft:mushroom_island",
     "id": 14,
     "temperature": 0.9,
     "downfall": 1,
@@ -91,10 +91,10 @@
         "hills_transformations": [],
         "mutate_transformations": [],
         "river_transformations": [
-          {"biome_identifier": "mushroom_island_shore", "weight": 1}
+          {"biome_identifier": "minecraft:mushroom_island_shore", "weight": 1}
         ],
         "shore_transformations": [
-          {"biome_identifier": "mushroom_island_shore", "weight": 1}
+          {"biome_identifier": "minecraft:mushroom_island_shore", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

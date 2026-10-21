@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_soul_sand_and_wood",
-    "net_ids": {"crafting_table": 1323},
+    "net_ids": {"crafting_table": 1266},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

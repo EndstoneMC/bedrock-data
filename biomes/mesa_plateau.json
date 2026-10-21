@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "mesa_plateau",
+    "identifier": "minecraft:mesa_plateau",
     "id": 39,
     "temperature": 2,
     "downfall": 0,
@@ -99,17 +99,17 @@
       },
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "mesa", "weight": 1}
+          {"biome_identifier": "minecraft:mesa", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "mesa_plateau_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:mesa_plateau_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [],
         "pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "mesa", "weight": 1}
+              {"biome_identifier": "minecraft:mesa", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"any_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"plateau\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mesa\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"}]}]}\n",
             "min_passing_neighbors": 1
@@ -124,7 +124,7 @@
         "legacy_pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "mesa", "weight": 1}
+              {"biome_identifier": "minecraft:mesa", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"any_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"plateau\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mesa\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"}]}]}\n",
             "min_passing_neighbors": 1

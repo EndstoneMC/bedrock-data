@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "stony_peaks",
+    "identifier": "minecraft:stony_peaks",
     "id": 189,
     "temperature": 1,
     "downfall": 0.3,

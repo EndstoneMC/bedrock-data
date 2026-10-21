@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "cherry_grove",
+    "identifier": "minecraft:cherry_grove",
     "id": 192,
     "temperature": 0.3,
     "downfall": 0.8,

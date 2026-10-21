@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "forest_hills",
+    "identifier": "minecraft:forest_hills",
     "id": 18,
     "temperature": 0.7,
     "downfall": 0.8,

@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "jungle_edge",
+    "identifier": "minecraft:jungle_edge",
     "id": 23,
     "temperature": 0.95,
     "downfall": 0.8,
@@ -92,7 +92,7 @@
       "overworld_gen_rules": {
         "hills_transformations": [],
         "mutate_transformations": [
-          {"biome_identifier": "jungle_edge_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:jungle_edge_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [],
@@ -100,7 +100,7 @@
         "post_shore_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "jungle_edge", "weight": 1}
+              {"biome_identifier": "minecraft:jungle_edge", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"jungle\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"ocean\"},{\"any_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"forest\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"cold\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"hills\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mega\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"birch\"}]}]}\n",
             "min_passing_neighbors": 1

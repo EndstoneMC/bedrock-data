@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "the_end",
+    "identifier": "minecraft:the_end",
     "id": 9,
     "temperature": 0.5,
     "downfall": 0.5,

@@ -1,9 +1,9 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "deep_frozen_ocean",
+    "identifier": "minecraft:deep_frozen_ocean",
     "id": 47,
-    "temperature": 0,
+    "temperature": 0.5,
     "downfall": 0.5,
     "foliage_snow": 0,
     "depth": -1.8,
@@ -12,7 +12,7 @@
     "rain": true,
     "tags": ["deep", "frozen", "monster", "ocean", "overworld", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "spawns_polar_bears_on_alternate_blocks"],
     "chunk_gen_data": {
-      "climate": {"temperature": 0, "downfall": 0.5, "red_spore_density": 0, "blue_spore_density": 0, "ash_density": 0, "white_ash_density": 0, "snow_accumulation_min": 0.125, "snow_accumulation_max": 0.25},
+      "climate": {"temperature": 0.5, "downfall": 0.5, "red_spore_density": 0, "blue_spore_density": 0, "ash_density": 0, "white_ash_density": 0, "snow_accumulation_min": 0.125, "snow_accumulation_max": 0.25},
       "consolidated_features": {
         "after_underground_pass": [
           "minecraft:overworld_underground_glow_lichen_feature"
@@ -91,10 +91,10 @@
         "hills_transformations": [],
         "mutate_transformations": [],
         "river_transformations": [
-          {"biome_identifier": "deep_frozen_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:deep_frozen_ocean", "weight": 1}
         ],
         "shore_transformations": [
-          {"biome_identifier": "deep_frozen_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:deep_frozen_ocean", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

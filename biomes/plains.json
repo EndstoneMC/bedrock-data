@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "plains",
+    "identifier": "minecraft:plains",
     "id": 1,
     "temperature": 0.8,
     "downfall": 0.4,
@@ -93,11 +93,11 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "forest_hills", "weight": 1},
-          {"biome_identifier": "forest", "weight": 2}
+          {"biome_identifier": "minecraft:forest_hills", "weight": 1},
+          {"biome_identifier": "minecraft:forest", "weight": 2}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "sunflower_plains", "weight": 1}
+          {"biome_identifier": "minecraft:sunflower_plains", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [],

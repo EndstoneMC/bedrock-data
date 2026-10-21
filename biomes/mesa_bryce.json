@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "mesa_bryce",
+    "identifier": "minecraft:mesa_bryce",
     "id": 165,
     "temperature": 2,
     "downfall": 0,

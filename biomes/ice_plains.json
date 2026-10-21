@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "ice_plains",
+    "identifier": "minecraft:ice_plains",
     "id": 12,
     "temperature": 0,
     "downfall": 0.5,
@@ -89,16 +89,16 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "ice_mountains", "weight": 1}
+          {"biome_identifier": "minecraft:ice_mountains", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "ice_plains_spikes", "weight": 1}
+          {"biome_identifier": "minecraft:ice_plains_spikes", "weight": 1}
         ],
         "river_transformations": [
-          {"biome_identifier": "frozen_river", "weight": 1}
+          {"biome_identifier": "minecraft:frozen_river", "weight": 1}
         ],
         "shore_transformations": [
-          {"biome_identifier": "cold_beach", "weight": 1}
+          {"biome_identifier": "minecraft:cold_beach", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

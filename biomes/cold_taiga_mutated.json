@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "cold_taiga_mutated",
+    "identifier": "minecraft:cold_taiga_mutated",
     "id": 158,
     "temperature": -0.5,
     "downfall": 0.4,

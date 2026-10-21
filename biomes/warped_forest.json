@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "warped_forest",
+    "identifier": "minecraft:warped_forest",
     "id": 180,
     "temperature": 2,
     "downfall": 0,

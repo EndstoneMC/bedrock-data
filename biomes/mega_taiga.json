@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "mega_taiga",
+    "identifier": "minecraft:mega_taiga",
     "id": 32,
     "temperature": 0.3,
     "downfall": 0.8,
@@ -127,17 +127,17 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "mega_taiga_hills", "weight": 1}
+          {"biome_identifier": "minecraft:mega_taiga_hills", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "redwood_taiga_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:redwood_taiga_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [],
         "pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "taiga", "weight": 1}
+              {"biome_identifier": "minecraft:taiga", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"taiga\"}]}\n",
             "min_passing_neighbors": 1
@@ -152,7 +152,7 @@
         "legacy_pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "taiga", "weight": 1}
+              {"biome_identifier": "minecraft:taiga", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"taiga\"}]}\n",
             "min_passing_neighbors": 1

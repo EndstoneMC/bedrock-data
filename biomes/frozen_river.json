@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "frozen_river",
+    "identifier": "minecraft:frozen_river",
     "id": 11,
     "temperature": 0,
     "downfall": 0.5,
@@ -93,7 +93,7 @@
         "mutate_transformations": [],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "cold_beach", "weight": 1}
+          {"biome_identifier": "minecraft:cold_beach", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

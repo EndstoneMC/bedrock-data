@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "birch_forest_mutated",
+    "identifier": "minecraft:birch_forest_mutated",
     "id": 155,
     "temperature": 0.6,
     "downfall": 0.6,

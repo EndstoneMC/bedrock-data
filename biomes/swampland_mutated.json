@@ -1,14 +1,14 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "swampland_mutated",
+    "identifier": "minecraft:swampland_mutated",
     "id": 134,
     "temperature": 0.8,
     "downfall": 0.5,
     "foliage_snow": 0,
     "depth": -0.1,
     "scale": 0.3,
-    "map_water_color": "#4c6559a5",
+    "map_water_color": "#617b64a5",
     "rain": true,
     "tags": ["animal", "monster", "mutated", "swamp", "overworld_generation", "spawns_slimes_on_surface"],
     "chunk_gen_data": {

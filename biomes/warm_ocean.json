@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "warm_ocean",
+    "identifier": "minecraft:warm_ocean",
     "id": 40,
     "temperature": 0.5,
     "downfall": 0.5,
@@ -96,10 +96,10 @@
         "hills_transformations": [],
         "mutate_transformations": [],
         "river_transformations": [
-          {"biome_identifier": "warm_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:warm_ocean", "weight": 1}
         ],
         "shore_transformations": [
-          {"biome_identifier": "warm_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:warm_ocean", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

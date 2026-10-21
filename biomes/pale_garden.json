@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "pale_garden",
+    "identifier": "minecraft:pale_garden",
     "id": 193,
     "temperature": 0.7,
     "downfall": 0.8,

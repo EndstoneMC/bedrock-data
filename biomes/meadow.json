@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "meadow",
+    "identifier": "minecraft:meadow",
     "id": 186,
     "temperature": 0.3,
     "downfall": 0.8,

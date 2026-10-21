@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "taiga",
+    "identifier": "minecraft:taiga",
     "id": 5,
     "temperature": 0.25,
     "downfall": 0.8,
@@ -95,10 +95,10 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "taiga_hills", "weight": 1}
+          {"biome_identifier": "minecraft:taiga_hills", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "taiga_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:taiga_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [],

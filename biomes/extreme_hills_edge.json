@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "extreme_hills_edge",
+    "identifier": "minecraft:extreme_hills_edge",
     "id": 20,
     "temperature": 0.2,
     "downfall": 0.3,
@@ -97,7 +97,7 @@
         "mutate_transformations": [],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "stone_beach", "weight": 1}
+          {"biome_identifier": "minecraft:stone_beach", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "basalt_deltas",
+    "identifier": "minecraft:basalt_deltas",
     "id": 181,
     "temperature": 2,
     "downfall": 0,

@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "desert_hills",
+    "identifier": "minecraft:desert_hills",
     "id": 17,
     "temperature": 2,
     "downfall": 0,

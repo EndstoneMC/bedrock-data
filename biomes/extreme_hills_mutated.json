@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "extreme_hills_mutated",
+    "identifier": "minecraft:extreme_hills_mutated",
     "id": 131,
     "temperature": 0.2,
     "downfall": 0.3,

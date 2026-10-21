@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "deep_cold_ocean",
+    "identifier": "minecraft:deep_cold_ocean",
     "id": 45,
     "temperature": 0.5,
     "downfall": 0.5,
@@ -92,10 +92,10 @@
         "hills_transformations": [],
         "mutate_transformations": [],
         "river_transformations": [
-          {"biome_identifier": "deep_cold_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:deep_cold_ocean", "weight": 1}
         ],
         "shore_transformations": [
-          {"biome_identifier": "deep_cold_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:deep_cold_ocean", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

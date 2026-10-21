@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "extreme_hills",
+    "identifier": "minecraft:extreme_hills",
     "id": 3,
     "temperature": 0.2,
     "downfall": 0.3,
@@ -111,19 +111,19 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "extreme_hills_plus_trees", "weight": 1}
+          {"biome_identifier": "minecraft:extreme_hills_plus_trees", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "extreme_hills_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:extreme_hills_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "stone_beach", "weight": 1}
+          {"biome_identifier": "minecraft:stone_beach", "weight": 1}
         ],
         "pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "extreme_hills_edge", "weight": 1}
+              {"biome_identifier": "minecraft:extreme_hills_edge", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"any_of\":[{\"operator\":3,\"subject\":0,\"test\":\"is_temperature_value\",\"value\":0.2000000029802322},{\"operator\":4,\"subject\":0,\"test\":\"is_temperature_value\",\"value\":1.0}]}]}\n",
             "min_passing_neighbors": 1
@@ -139,7 +139,7 @@
         "legacy_pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "extreme_hills_edge", "weight": 1}
+              {"biome_identifier": "minecraft:extreme_hills_edge", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"any_of\":[{\"operator\":3,\"subject\":0,\"test\":\"is_temperature_value\",\"value\":0.2000000029802322},{\"operator\":4,\"subject\":0,\"test\":\"is_temperature_value\",\"value\":1.0}]}]}\n",
             "min_passing_neighbors": 1

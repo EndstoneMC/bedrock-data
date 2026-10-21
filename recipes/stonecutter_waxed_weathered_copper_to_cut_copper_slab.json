@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_waxed_weathered_copper_to_cut_copper_slab",
-    "net_ids": {"stonecutter": 1074},
+    "net_ids": {"stonecutter": 1121},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 1,

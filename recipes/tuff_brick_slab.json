@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:tuff_brick_slab",
-    "net_ids": {"crafting_table": 417},
+    "net_ids": {"crafting_table": 420},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

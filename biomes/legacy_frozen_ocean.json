@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "legacy_frozen_ocean",
+    "identifier": "minecraft:legacy_frozen_ocean",
     "id": 10,
     "temperature": 0,
     "downfall": 0.5,
@@ -83,10 +83,10 @@
         "hills_transformations": [],
         "mutate_transformations": [],
         "river_transformations": [
-          {"biome_identifier": "legacy_frozen_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:legacy_frozen_ocean", "weight": 1}
         ],
         "shore_transformations": [
-          {"biome_identifier": "legacy_frozen_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:legacy_frozen_ocean", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

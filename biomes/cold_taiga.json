@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "cold_taiga",
+    "identifier": "minecraft:cold_taiga",
     "id": 30,
     "temperature": -0.5,
     "downfall": 0.4,
@@ -95,14 +95,14 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "cold_taiga_hills", "weight": 1}
+          {"biome_identifier": "minecraft:cold_taiga_hills", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "cold_taiga_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:cold_taiga_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "cold_beach", "weight": 1}
+          {"biome_identifier": "minecraft:cold_beach", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

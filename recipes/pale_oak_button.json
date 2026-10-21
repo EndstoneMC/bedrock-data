@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pale_oak_button",
-    "net_ids": {"crafting_table": 27},
+    "net_ids": {"crafting_table": 16},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

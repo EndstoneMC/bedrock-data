@@ -1,14 +1,14 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "swampland",
+    "identifier": "minecraft:swampland",
     "id": 6,
     "temperature": 0.8,
     "downfall": 0.9,
     "foliage_snow": 0,
     "depth": -0.2,
     "scale": 0.1,
-    "map_water_color": "#4c6559a5",
+    "map_water_color": "#617b64a5",
     "rain": true,
     "tags": ["animal", "monster", "overworld", "swamp", "spawns_slimes_on_surface"],
     "chunk_gen_data": {
@@ -96,23 +96,23 @@
       "overworld_gen_rules": {
         "hills_transformations": [],
         "mutate_transformations": [
-          {"biome_identifier": "swampland_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:swampland_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "swampland", "weight": 1}
+          {"biome_identifier": "minecraft:swampland", "weight": 1}
         ],
         "pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "plains", "weight": 1}
+              {"biome_identifier": "minecraft:plains", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"any_of\":[{\"all_of\":[{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"desert\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"hills\"}]},{\"all_of\":[{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"taiga\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"cold\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"hills\"}]},{\"all_of\":[{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"ice_plains\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"}]}]}]}\n",
             "min_passing_neighbors": 1
           },
           {
             "transforms_into": [
-              {"biome_identifier": "jungle_edge", "weight": 1}
+              {"biome_identifier": "minecraft:jungle_edge", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"jungle\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"edge\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"hills\"}]}\n",
             "min_passing_neighbors": 1

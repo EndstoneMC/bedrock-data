@@ -1,6 +1,6 @@
 {
   "format_version": "1.0.0",
-  "game": {"version": "1.21.95.1", "channel": "stable", "protocol": 819},
+  "game": {"version": "1.21.102.1", "channel": "stable", "protocol": 827},
   "source": {"dumper": "EndstoneMC/bedrock-dumper", "commit": "070aa8fc459d3d452850b3c23b8b43c28e7dbfae"},
   "license": "CC-BY-4.0",
   "attribution": "Bedrock Data by EndstoneMC, generated from Minecraft Bedrock Dedicated Server with bedrock-dumper, licensed CC BY 4.0. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.",

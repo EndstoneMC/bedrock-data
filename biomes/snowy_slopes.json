@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "snowy_slopes",
+    "identifier": "minecraft:snowy_slopes",
     "id": 184,
     "temperature": -0.3,
     "downfall": 0.9,
@@ -132,7 +132,7 @@
         "mutate_transformations": [],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "cold_beach", "weight": 1}
+          {"biome_identifier": "minecraft:cold_beach", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

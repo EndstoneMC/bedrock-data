@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:calibrated_sculk_sensor",
-    "net_ids": {"crafting_table": 750},
+    "net_ids": {"crafting_table": 912},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

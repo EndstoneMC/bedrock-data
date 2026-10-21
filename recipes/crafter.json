@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crafter",
-    "net_ids": {"crafting_table": 482},
+    "net_ids": {"crafting_table": 363},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

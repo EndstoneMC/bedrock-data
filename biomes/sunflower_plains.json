@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "sunflower_plains",
+    "identifier": "minecraft:sunflower_plains",
     "id": 129,
     "temperature": 0.8,
     "downfall": 0.4,

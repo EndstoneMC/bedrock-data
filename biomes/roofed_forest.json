@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "roofed_forest",
+    "identifier": "minecraft:roofed_forest",
     "id": 29,
     "temperature": 0.7,
     "downfall": 0.8,
@@ -89,10 +89,10 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "plains", "weight": 1}
+          {"biome_identifier": "minecraft:plains", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "roofed_forest_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:roofed_forest_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [],

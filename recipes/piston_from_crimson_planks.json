@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:piston_from_crimson_planks",
-    "net_ids": {"crafting_table": 1289},
+    "net_ids": {"crafting_table": 1312},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

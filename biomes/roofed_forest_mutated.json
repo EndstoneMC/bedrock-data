@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "roofed_forest_mutated",
+    "identifier": "minecraft:roofed_forest_mutated",
     "id": 157,
     "temperature": 0.7,
     "downfall": 0.8,

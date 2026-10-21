@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "river",
+    "identifier": "minecraft:river",
     "id": 7,
     "temperature": 0.5,
     "downfall": 0.5,
@@ -93,7 +93,7 @@
         "mutate_transformations": [],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "river", "weight": 1}
+          {"biome_identifier": "minecraft:river", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

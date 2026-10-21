@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "mesa_plateau_stone_mutated",
+    "identifier": "minecraft:mesa_plateau_stone_mutated",
     "id": 166,
     "temperature": 2,
     "downfall": 0,

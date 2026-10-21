@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:leather_horse_armor",
-    "net_ids": {"crafting_table": 683},
+    "net_ids": {"crafting_table": 1076},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

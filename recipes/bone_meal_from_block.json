@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bone_meal_from_block",
-    "net_ids": {"crafting_table": 791},
+    "net_ids": {"crafting_table": 813},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

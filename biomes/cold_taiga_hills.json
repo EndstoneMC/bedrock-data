@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "cold_taiga_hills",
+    "identifier": "minecraft:cold_taiga_hills",
     "id": 31,
     "temperature": -0.5,
     "downfall": 0.4,
@@ -98,7 +98,7 @@
         "mutate_transformations": [],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "cold_beach", "weight": 1}
+          {"biome_identifier": "minecraft:cold_beach", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

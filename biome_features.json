@@ -3186,10 +3186,10 @@
         "chance_percent": "100.000000",
         "chance_numerator": 0,
         "chance_denominator": 0,
-        "iterations_type": 61,
-        "iterations": "7.000000"
+        "iterations_type": 73,
+        "iterations": "Math.Random(10, 11)"
       },
-      "feature": "minecraft:mountain_spruce_tree_feature",
+      "feature": "minecraft:optional_mountain_spruce_tree_feature",
       "pass": "surface_pass",
       "can_use_internal_feature": true
     },

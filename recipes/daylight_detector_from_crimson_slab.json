@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:daylight_detector_from_crimson_slab",
-    "net_ids": {"crafting_table": 1274},
+    "net_ids": {"crafting_table": 1272},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

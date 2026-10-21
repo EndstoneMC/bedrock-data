@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "savanna_plateau",
+    "identifier": "minecraft:savanna_plateau",
     "id": 36,
     "temperature": 1,
     "downfall": 0,
@@ -93,7 +93,7 @@
       "overworld_gen_rules": {
         "hills_transformations": [],
         "mutate_transformations": [
-          {"biome_identifier": "savanna_plateau_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:savanna_plateau_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [],

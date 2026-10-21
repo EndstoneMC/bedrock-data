@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "savanna_plateau_mutated",
+    "identifier": "minecraft:savanna_plateau_mutated",
     "id": 164,
     "temperature": 1,
     "downfall": 0.5,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:end_brick_stairs",
-    "net_ids": {"crafting_table": 1070},
+    "net_ids": {"crafting_table": 644},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

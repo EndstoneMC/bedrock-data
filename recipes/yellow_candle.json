@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:yellow_candle",
-    "net_ids": {"crafting_table": 1110},
+    "net_ids": {"crafting_table": 878},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

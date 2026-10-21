@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "redwood_taiga_mutated",
+    "identifier": "minecraft:redwood_taiga_mutated",
     "id": 160,
     "temperature": 0.25,
     "downfall": 0.8,

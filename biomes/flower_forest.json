@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "flower_forest",
+    "identifier": "minecraft:flower_forest",
     "id": 132,
     "temperature": 0.7,
     "downfall": 0.8,

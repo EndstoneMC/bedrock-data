@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "beach",
+    "identifier": "minecraft:beach",
     "id": 16,
     "temperature": 0.8,
     "downfall": 0.4,

@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "deep_dark",
+    "identifier": "minecraft:deep_dark",
     "id": 190,
     "temperature": 0.8,
     "downfall": 0.4,

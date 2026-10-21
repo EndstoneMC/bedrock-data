@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:acacia_boat",
-    "net_ids": {"crafting_table": 243},
+    "net_ids": {"crafting_table": 198},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

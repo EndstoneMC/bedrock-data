@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "mesa_plateau_stone",
+    "identifier": "minecraft:mesa_plateau_stone",
     "id": 38,
     "temperature": 2,
     "downfall": 0,
@@ -100,19 +100,19 @@
       },
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "mesa", "weight": 1}
+          {"biome_identifier": "minecraft:mesa", "weight": 1}
         ],
         "mutate_transformations": [
-          {"biome_identifier": "mesa_plateau_stone_mutated", "weight": 1}
+          {"biome_identifier": "minecraft:mesa_plateau_stone_mutated", "weight": 1}
         ],
         "river_transformations": [],
         "shore_transformations": [
-          {"biome_identifier": "mesa_plateau_stone", "weight": 1}
+          {"biome_identifier": "minecraft:mesa_plateau_stone", "weight": 1}
         ],
         "pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "mesa", "weight": 1}
+              {"biome_identifier": "minecraft:mesa", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"any_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"plateau\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mesa\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"}]}]}\n",
             "min_passing_neighbors": 1
@@ -121,7 +121,7 @@
         "post_shore_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "desert", "weight": 1}
+              {"biome_identifier": "minecraft:desert", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mesa\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"ocean\"}]}\n",
             "min_passing_neighbors": 1
@@ -135,7 +135,7 @@
         "legacy_pre_hills_edge": [
           {
             "transforms_into": [
-              {"biome_identifier": "mesa", "weight": 1}
+              {"biome_identifier": "minecraft:mesa", "weight": 1}
             ],
             "condition_json": "{\"all_of\":[{\"any_of\":[{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"plateau\"},{\"operator\":1,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mesa\"},{\"operator\":0,\"subject\":0,\"test\":\"has_biome_tag\",\"value\":\"mutated\"}]}]}\n",
             "min_passing_neighbors": 1

@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "deep_ocean",
+    "identifier": "minecraft:deep_ocean",
     "id": 24,
     "temperature": 0.5,
     "downfall": 0.5,
@@ -90,15 +90,15 @@
       "has_the_end_surface": false,
       "overworld_gen_rules": {
         "hills_transformations": [
-          {"biome_identifier": "plains", "weight": 1},
-          {"biome_identifier": "forest", "weight": 1}
+          {"biome_identifier": "minecraft:plains", "weight": 1},
+          {"biome_identifier": "minecraft:forest", "weight": 1}
         ],
         "mutate_transformations": [],
         "river_transformations": [
-          {"biome_identifier": "deep_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:deep_ocean", "weight": 1}
         ],
         "shore_transformations": [
-          {"biome_identifier": "deep_ocean", "weight": 1}
+          {"biome_identifier": "minecraft:deep_ocean", "weight": 1}
         ],
         "pre_hills_edge": [],
         "post_shore_edge": [],

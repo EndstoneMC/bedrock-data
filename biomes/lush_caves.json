@@ -1,7 +1,7 @@
 {
   "format_version": "1.0.0",
   "biome": {
-    "identifier": "lush_caves",
+    "identifier": "minecraft:lush_caves",
     "id": 187,
     "temperature": 0.9,
     "downfall": 0,
