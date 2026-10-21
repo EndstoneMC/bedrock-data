@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "ButtonSpruce_recipeId",
-    "net_ids": {"crafting_table": 3176},
+    "net_ids": {"crafting_table": 3206},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

@@ -91,6 +91,8 @@
     "paleoakleaves": 95,
     "eyeblossomopen": 96,
     "eyeblossomclose": 97,
-    "greenflame": 98
+    "greenflame": 98,
+    "pausemobgrowth": 99,
+    "resetmobgrowth": 100
   }
 }

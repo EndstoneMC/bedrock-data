@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_cobblestone_slab_from_stone",
+    "net_ids": {"stonecutter": 22},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:stone", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:cobblestone_slab", "count": 2, "block": {"name": "minecraft:cobblestone_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone", "data": 0}
+      ]
+    }
+  }
+}

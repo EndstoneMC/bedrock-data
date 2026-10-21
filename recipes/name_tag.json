@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:name_tag",
+    "net_ids": {"crafting_table": 24},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A",
+      "B "
+    ],
+    "key": {
+      "A": {"tag": "minecraft:metal_nuggets"},
+      "B": {"item": "minecraft:paper"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:name_tag"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:name_tag"},
+        {"tag": "minecraft:metal_nuggets"},
+        {"item": "minecraft:paper"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_weathered_copper_bars",
-    "net_ids": {"crafting_table": 49},
+    "net_ids": {"crafting_table": 70},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

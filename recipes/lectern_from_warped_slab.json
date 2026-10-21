@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:lectern_from_warped_slab",
-    "net_ids": {"crafting_table": 1394},
+    "net_ids": {"crafting_table": 1381},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

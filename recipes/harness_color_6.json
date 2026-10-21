@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "harness_color_6",
-    "net_ids": {"crafting_table": 2692},
+    "net_ids": {"crafting_table": 2722},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

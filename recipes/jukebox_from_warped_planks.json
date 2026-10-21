@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:jukebox_from_warped_planks",
-    "net_ids": {"crafting_table": 1325},
+    "net_ids": {"crafting_table": 1429},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

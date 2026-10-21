@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:magenta_stained_glass",
-    "net_ids": {"crafting_table": 230},
+    "net_ids": {"crafting_table": 205},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

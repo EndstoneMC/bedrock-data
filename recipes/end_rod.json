@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:end_rod",
-    "net_ids": {"crafting_table": 1149},
+    "net_ids": {"crafting_table": 1021},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

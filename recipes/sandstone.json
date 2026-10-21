@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sandstone",
-    "net_ids": {"crafting_table": 371},
+    "net_ids": {"crafting_table": 423},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

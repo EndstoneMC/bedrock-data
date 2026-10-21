@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chiseled_tuff",
-    "net_ids": {"crafting_table": 442},
+    "net_ids": {"crafting_table": 517},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

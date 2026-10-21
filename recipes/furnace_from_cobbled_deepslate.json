@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_from_cobbled_deepslate",
-    "net_ids": {"crafting_table": 1010},
+    "net_ids": {"crafting_table": 910},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

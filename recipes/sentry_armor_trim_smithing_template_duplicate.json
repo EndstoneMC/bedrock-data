@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sentry_armor_trim_smithing_template_duplicate",
-    "net_ids": {"crafting_table": 1146},
+    "net_ids": {"crafting_table": 751},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

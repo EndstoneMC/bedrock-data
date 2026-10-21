@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dried_kelp_block",
-    "net_ids": {"crafting_table": 891},
+    "net_ids": {"crafting_table": 827},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

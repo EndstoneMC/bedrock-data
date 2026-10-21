@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_diorite",
-    "net_ids": {"crafting_table": 297},
+    "net_ids": {"crafting_table": 334},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

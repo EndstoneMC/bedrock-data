@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:raw_gold_block",
-    "net_ids": {"crafting_table": 1064},
+    "net_ids": {"crafting_table": 723},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

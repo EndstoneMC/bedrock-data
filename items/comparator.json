@@ -38,7 +38,7 @@
         "use_duration": 0
       },
       "item_tags": [],
-      "minecraft:block_placer": {"block": "minecraft:unpowered_comparator", "canUseBlockAsIcon": true, "use_on": []},
+      "minecraft:block_placer": {"alignedPlacement": false, "block": "minecraft:unpowered_comparator", "canUseBlockAsIcon": true, "use_on": []},
       "minecraft:publisher_on_use_on": {"autoSucceedOnClient": false}
     }
   }

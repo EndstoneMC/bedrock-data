@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bamboo_sign",
-    "net_ids": {"crafting_table": 893},
+    "net_ids": {"crafting_table": 795},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

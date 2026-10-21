@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "weapon_arrow_recipe_43",
-    "net_ids": {"crafting_table": 3304},
+    "net_ids": {"crafting_table": 3334},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

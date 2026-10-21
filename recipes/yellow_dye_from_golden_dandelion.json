@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:yellow_dye_from_golden_dandelion",
+    "net_ids": {"crafting_table": 8},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:golden_dandelion", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:yellow_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:golden_dandelion", "data": 0}
+      ]
+    }
+  }
+}

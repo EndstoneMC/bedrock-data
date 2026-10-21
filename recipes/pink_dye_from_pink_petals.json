@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pink_dye_from_pink_petals",
-    "net_ids": {"crafting_table": 698},
+    "net_ids": {"crafting_table": 1213},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

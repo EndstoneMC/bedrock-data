@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:golden_dandelion",
+    "net_ids": {"crafting_table": 17},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_nugget"},
+      "B": {"item": "minecraft:dandelion"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:golden_dandelion", "block": {"name": "minecraft:golden_dandelion", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_nugget"},
+        {"item": "minecraft:dandelion"}
+      ]
+    }
+  }
+}

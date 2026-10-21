@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chiseled_nether_bricks",
-    "net_ids": {"crafting_table": 471},
+    "net_ids": {"crafting_table": 453},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

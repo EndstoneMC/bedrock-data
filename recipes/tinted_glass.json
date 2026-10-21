@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:tinted_glass",
-    "net_ids": {"crafting_table": 1104},
+    "net_ids": {"crafting_table": 813},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

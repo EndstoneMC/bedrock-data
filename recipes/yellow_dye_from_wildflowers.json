@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:yellow_dye_from_wildflowers",
-    "net_ids": {"crafting_table": 71},
+    "net_ids": {"crafting_table": 98},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

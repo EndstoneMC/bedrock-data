@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:black_stained_hardened_clay_from_ink_sac",
-    "net_ids": {"crafting_table": 330},
+    "net_ids": {"crafting_table": 207},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

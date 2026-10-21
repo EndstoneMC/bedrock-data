@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:magenta_stained_hardened_clay",
-    "net_ids": {"crafting_table": 192},
+    "net_ids": {"crafting_table": 210},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -7,7 +7,8 @@
     "has_spawn_egg": true,
     "summonable": true,
     "properties": {
-      "minecraft:climate_variant": {"type": "enum", "values": ["temperate", "warm", "cold"]}
+      "minecraft:climate_variant": {"type": "enum", "values": ["temperate", "warm", "cold"]},
+      "minecraft:sound_variant": {"type": "enum", "values": ["default", "big", "mini"]}
     }
   }
 }

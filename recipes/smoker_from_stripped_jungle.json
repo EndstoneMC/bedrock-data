@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smoker_from_stripped_jungle",
-    "net_ids": {"crafting_table": 1421},
+    "net_ids": {"crafting_table": 1442},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

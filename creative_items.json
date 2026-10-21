@@ -815,6 +815,7 @@
           {"item": "minecraft:crimson_roots", "block": {"name": "minecraft:crimson_roots", "states": {}}, "block_data": 0},
           {"item": "minecraft:warped_roots", "block": {"name": "minecraft:warped_roots", "states": {}}, "block_data": 0},
           {"item": "minecraft:dandelion", "block": {"name": "minecraft:dandelion", "states": {}}, "block_data": 0},
+          {"item": "minecraft:golden_dandelion", "block": {"name": "minecraft:golden_dandelion", "states": {}}, "block_data": 0},
           {"item": "minecraft:poppy", "block": {"name": "minecraft:poppy", "states": {}}, "block_data": 0},
           {"item": "minecraft:blue_orchid", "block": {"name": "minecraft:blue_orchid", "states": {}}, "block_data": 0},
           {"item": "minecraft:allium", "block": {"name": "minecraft:allium", "states": {}}, "block_data": 0},

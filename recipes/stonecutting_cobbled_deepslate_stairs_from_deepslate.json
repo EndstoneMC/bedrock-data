@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutting_cobbled_deepslate_stairs_from_deepslate",
+    "net_ids": {"stonecutter": 3},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:deepslate"}
+    ],
+    "results": [
+      {"item": "minecraft:cobbled_deepslate_stairs", "block": {"name": "minecraft:cobbled_deepslate_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:warped_stairs",
-    "net_ids": {"crafting_table": 847},
+    "net_ids": {"crafting_table": 874},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "shield_banner_recipeId",
-    "net_ids": {"crafting_table": 3311},
+    "net_ids": {"crafting_table": 3341},
     "type": "ShieldRecipe",
     "uuid": "00000000-0000-0000-0000-0000000000c8",
     "priority": 0,

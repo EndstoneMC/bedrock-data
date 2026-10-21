@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab2_rednetherbrick_recipeId",
-    "net_ids": {"crafting_table": 3203},
+    "net_ids": {"crafting_table": 3233},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

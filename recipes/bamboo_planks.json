@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bamboo_planks",
-    "net_ids": {"crafting_table": 1049},
+    "net_ids": {"crafting_table": 1132},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

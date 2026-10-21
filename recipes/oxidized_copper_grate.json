@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:oxidized_copper_grate",
-    "net_ids": {"crafting_table": 490},
+    "net_ids": {"crafting_table": 564},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

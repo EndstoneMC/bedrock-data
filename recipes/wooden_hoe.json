@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:wooden_hoe",
-    "net_ids": {"crafting_table": 889},
+    "net_ids": {"crafting_table": 730},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
