@@ -50,7 +50,7 @@
       },
       "minecraft:tags": {"tags": ["minecraft:is_food"]},
       "minecraft:use_animation": {"value": "eat"},
-      "minecraft:use_modifiers": {"movement_modifier": 0.35, "use_duration": 1.6}
+      "minecraft:use_modifiers": {"emit_vibrations": true, "movement_modifier": 0.35, "use_duration": 1.6}
     }
   }
 }

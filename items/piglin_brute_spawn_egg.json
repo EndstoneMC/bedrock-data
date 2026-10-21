@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:piglin_brute_spawn_egg",
-    "id": 527,
+    "id": 526,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

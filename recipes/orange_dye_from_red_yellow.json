@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:orange_dye_from_red_yellow",
-    "net_ids": {"crafting_table": 1069},
+    "net_ids": {"crafting_table": 1053},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:comparator",
-    "id": 555,
+    "id": 554,
     "version": "none",
     "component_based": true,
     "max_stack_size": 64,

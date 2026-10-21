@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sign_oak",
-    "net_ids": {"crafting_table": 279},
+    "net_ids": {"crafting_table": 267},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:repeater",
-    "id": 445,
+    "id": 444,
     "version": "none",
     "component_based": true,
     "max_stack_size": 64,

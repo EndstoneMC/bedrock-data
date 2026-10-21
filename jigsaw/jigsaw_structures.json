@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "jigsaw_structures": {
+    "minecraft:trail_ruins": {
+      "start_jigsaw_name": "",
+      "biome_filters": {
+        "group": [
+          {
+            "test": {"test": "has_biome_tag", "operator": "==", "value": "has_structure_trail_ruins"}
+          }
+        ]
+      },
+      "step": 3,
+      "terrain_adaptation": 1,
+      "start_pool": "minecraft:trail_ruins/tower",
+      "max_depth": 7,
+      "start_height": {
+        "type": "constant",
+        "value": {"type": 0, "value": -15}
+      },
+      "heightmap_projection": 1,
+      "max_distance_from_center": {"horizontal": 80, "vertical": 80},
+      "pool_aliases": [],
+      "liquid_settings": 0
+    }
+  }
+}

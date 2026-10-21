@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cobbled_deepslate_wall",
-    "net_ids": {"crafting_table": 968},
+    "net_ids": {"crafting_table": 1052},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

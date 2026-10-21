@@ -1,4 +1,4 @@
 {
   "format_version": "1.0.0",
-  "item": {"identifier": "minecraft:double_stone_block_slab4", "id": 792, "version": "none", "component_based": false, "max_stack_size": 64, "max_damage": 0, "damageable": false, "attack_damage": 0, "armor_value": 0, "enchant_value": 0, "toughness_value": 0, "furnace_xp_multiplier": 0, "furnace_burn_duration": 0, "description_id": "item.double_stone_block_slab4", "tags": []}
+  "item": {"identifier": "minecraft:double_stone_block_slab4", "id": 789, "version": "none", "component_based": false, "max_stack_size": 64, "max_damage": 0, "damageable": false, "attack_damage": 0, "armor_value": 0, "enchant_value": 0, "toughness_value": 0, "furnace_xp_multiplier": 0, "furnace_burn_duration": 0, "description_id": "item.double_stone_block_slab4", "tags": []}
 }

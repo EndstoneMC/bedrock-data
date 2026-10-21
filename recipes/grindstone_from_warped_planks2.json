@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:grindstone_from_warped_planks2",
-    "net_ids": {"deprecated": 487},
+    "net_ids": {"deprecated": 440},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

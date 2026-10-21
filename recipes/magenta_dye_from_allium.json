@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:magenta_dye_from_allium",
-    "net_ids": {"crafting_table": 563},
+    "net_ids": {"crafting_table": 558},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:acacia_planks_from_wood",
-    "net_ids": {"crafting_table": 571},
+    "net_ids": {"crafting_table": 583},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

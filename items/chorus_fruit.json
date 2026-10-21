@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:chorus_fruit",
-    "id": 591,
+    "id": 590,
     "version": "legacy",
     "component_based": false,
     "max_stack_size": 64,

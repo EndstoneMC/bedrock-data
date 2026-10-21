@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:frog_spawn_egg",
-    "id": 664,
+    "id": 663,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

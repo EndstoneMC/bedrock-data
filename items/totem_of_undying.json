@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:totem_of_undying",
-    "id": 601,
+    "id": 600,
     "version": "none",
     "component_based": false,
     "max_stack_size": 1,

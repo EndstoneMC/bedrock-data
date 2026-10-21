@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_copper_block_to_copper_grate",
-    "net_ids": {"stonecutter": 538},
+    "net_ids": {"stonecutter": 480},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

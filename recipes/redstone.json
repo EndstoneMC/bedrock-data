@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:redstone",
-    "net_ids": {"crafting_table": 1216},
+    "net_ids": {"crafting_table": 627},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

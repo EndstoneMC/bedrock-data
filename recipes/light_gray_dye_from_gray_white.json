@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:light_gray_dye_from_gray_white",
-    "net_ids": {"crafting_table": 1096},
+    "net_ids": {"crafting_table": 880},
     "type": "ShapelessRecipe",
     "priority": 4,
     "width": 2,

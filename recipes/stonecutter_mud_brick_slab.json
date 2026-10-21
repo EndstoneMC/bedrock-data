@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_mud_brick_slab",
-    "net_ids": {"stonecutter": 851},
+    "net_ids": {"stonecutter": 701},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

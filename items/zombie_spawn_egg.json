@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:zombie_spawn_egg",
-    "id": 474,
+    "id": 473,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mud_bricks",
-    "net_ids": {"crafting_table": 769},
+    "net_ids": {"crafting_table": 699},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

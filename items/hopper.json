@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:hopper",
-    "id": 560,
+    "id": 559,
     "version": "none",
     "component_based": true,
     "max_stack_size": 64,

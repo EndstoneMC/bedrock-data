@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:copper_trapdoor",
-    "net_ids": {"crafting_table": 33},
+    "net_ids": {"crafting_table": 23},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
@@ -14,7 +14,7 @@
     },
     "assume_symmetry": true,
     "results": [
-      {"item": "minecraft:copper_trapdoor", "count": 2, "block": {"name": "minecraft:copper_trapdoor", "states": {"direction": 0, "open_bit": false, "upside_down_bit": false}}, "block_data": 0}
+      {"item": "minecraft:copper_trapdoor", "block": {"name": "minecraft:copper_trapdoor", "states": {"direction": 0, "open_bit": false, "upside_down_bit": false}}, "block_data": 0}
     ],
     "unlock": {"context": "none",
       "ingredients": [

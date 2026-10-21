@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:netherite_upgrade_smithing_template_duplicate",
-    "net_ids": {"crafting_table": 648},
+    "net_ids": {"crafting_table": 763},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

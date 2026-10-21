@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cartography_table_from_mangrove_planks",
-    "net_ids": {"crafting_table": 1289},
+    "net_ids": {"crafting_table": 1282},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

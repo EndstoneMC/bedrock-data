@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_granite_stairs",
-    "net_ids": {"crafting_table": 234},
+    "net_ids": {"crafting_table": 320},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

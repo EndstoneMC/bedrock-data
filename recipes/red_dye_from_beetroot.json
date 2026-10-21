@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:red_dye_from_beetroot",
-    "net_ids": {"crafting_table": 794},
+    "net_ids": {"crafting_table": 956},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

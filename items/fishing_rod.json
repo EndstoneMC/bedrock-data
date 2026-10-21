@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:fishing_rod",
-    "id": 418,
+    "id": 417,
     "version": "none",
     "component_based": true,
     "max_stack_size": 1,
@@ -43,6 +43,7 @@
         "max_durability": 384
       },
       "minecraft:use_modifiers": {
+        "emit_vibrations": true,
         "use_duration": {"$float": 0}
       }
     }

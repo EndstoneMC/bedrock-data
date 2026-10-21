@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dispenser",
-    "net_ids": {"crafting_table": 1137},
+    "net_ids": {"crafting_table": 613},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

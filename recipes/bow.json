@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bow",
-    "net_ids": {"crafting_table": 986},
+    "net_ids": {"crafting_table": 1175},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

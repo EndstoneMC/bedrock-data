@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:spruce_door",
-    "net_ids": {"crafting_table": 268},
+    "net_ids": {"crafting_table": 269},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

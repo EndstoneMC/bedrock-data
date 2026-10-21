@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:light_blue_dye_from_blue_bonemeal",
-    "net_ids": {"crafting_table": 1191},
+    "net_ids": {"crafting_table": 655},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 2,

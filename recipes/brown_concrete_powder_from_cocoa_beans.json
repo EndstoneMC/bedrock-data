@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brown_concrete_powder_from_cocoa_beans",
-    "net_ids": {"crafting_table": 331},
+    "net_ids": {"crafting_table": 261},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 3,

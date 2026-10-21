@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:lingering_potion",
-    "id": 595,
+    "id": 594,
     "version": "none",
     "component_based": false,
     "max_stack_size": 1,

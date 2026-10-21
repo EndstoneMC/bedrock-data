@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:rabbit_stew_from_brown_mushroom",
-    "net_ids": {"crafting_table": 628},
+    "net_ids": {"crafting_table": 1063},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 3,

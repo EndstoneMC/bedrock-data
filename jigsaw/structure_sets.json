@@ -1,0 +1,11 @@
+{
+  "format_version": "1.0.0",
+  "structure_sets": {
+    "minecraft:trail_ruins": {
+      "placement": {"type": 0, "salt": 83469867, "separation": 8, "spacing": 34, "spread_type": 0},
+      "structures": [
+        {"structure": "minecraft:trail_ruins", "weight": 1}
+      ]
+    }
+  }
+}
