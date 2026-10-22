@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:lit_pumpkin",
+    "net_ids": {"crafting_table": 1097},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:carved_pumpkin"},
+      "B": {"item": "minecraft:torch"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:lit_pumpkin", "block": {"name": "minecraft:lit_pumpkin", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:carved_pumpkin"}
+      ]
+    }
+  }
+}

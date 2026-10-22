@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_tuff_to_tuff_slab",
+    "net_ids": {"stonecutter": 384},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:tuff"}
+    ],
+    "results": [
+      {"item": "minecraft:tuff_slab", "count": 2, "block": {"name": "minecraft:tuff_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:tuff"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:granite_stairs",
+    "net_ids": {"crafting_table": 168},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:granite"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:granite_stairs", "count": 4, "block": {"name": "minecraft:granite_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:granite"}
+      ]
+    }
+  }
+}

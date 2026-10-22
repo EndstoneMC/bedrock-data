@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cyan_dye_from_pitcher_plant",
+    "net_ids": {"crafting_table": 298},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:pitcher_plant"}
+    ],
+    "results": [
+      {"item": "minecraft:cyan_dye", "count": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:pitcher_plant"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:sticky_piston",
+    "net_ids": {"crafting_table": 955},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:slime_ball"},
+      "B": {"item": "minecraft:piston"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:sticky_piston", "block": {"name": "minecraft:sticky_piston", "states": {"facing_direction": 1}}, "block_data": 1}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:slime_ball"}
+      ]
+    }
+  }
+}

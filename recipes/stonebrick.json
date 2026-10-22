@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonebrick",
+    "net_ids": {"crafting_table": 324},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stone", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stone_bricks", "count": 4, "block": {"name": "minecraft:stone_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone", "data": 0}
+      ]
+    }
+  }
+}

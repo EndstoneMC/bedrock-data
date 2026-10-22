@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:candle",
+    "net_ids": {"crafting_table": 993},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:string"},
+      "B": {"item": "minecraft:honeycomb"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:candle", "block": {"name": "minecraft:candle", "states": {"candles": 0, "lit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:string"},
+        {"item": "minecraft:honeycomb"}
+      ]
+    }
+  }
+}

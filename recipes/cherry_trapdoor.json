@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cherry_trapdoor",
+    "net_ids": {"crafting_table": 602},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cherry_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cherry_trapdoor", "count": 2, "block": {"name": "minecraft:cherry_trapdoor", "states": {"direction": 0, "open_bit": false, "upside_down_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cherry_planks"}
+      ]
+    }
+  }
+}

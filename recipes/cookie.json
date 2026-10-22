@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cookie",
+    "net_ids": {"crafting_table": 899},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:wheat"},
+      "B": {"item": "minecraft:cocoa_beans", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cookie", "count": 8}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cocoa_beans", "data": 0}
+      ]
+    }
+  }
+}

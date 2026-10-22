@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bowl_from_crimson_planks",
+    "net_ids": {"crafting_table": 1304},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "A A",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:crimson_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bowl", "count": 4}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

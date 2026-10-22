@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:waxed_weathered_copper_bulb",
+    "net_ids": {"crafting_table": 477},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA",
+      " C "
+    ],
+    "key": {
+      "A": {"item": "minecraft:waxed_weathered_copper"},
+      "B": {"item": "minecraft:blaze_rod"},
+      "C": {"item": "minecraft:redstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:waxed_weathered_copper_bulb", "count": 4, "block": {"name": "minecraft:waxed_weathered_copper_bulb", "states": {"lit": false, "powered_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:waxed_weathered_copper"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dark_oak_wood_stripped",
+    "net_ids": {"crafting_table": 509},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_dark_oak_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stripped_dark_oak_wood", "count": 3, "block": {"name": "minecraft:stripped_dark_oak_wood", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_dark_oak_log"}
+      ]
+    }
+  }
+}

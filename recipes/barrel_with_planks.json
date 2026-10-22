@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:barrel_with_planks",
+    "net_ids": {"crafting_table": 770},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "ABA",
+      "A A",
+      "ABA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"},
+      "B": {"tag": "minecraft:wooden_slabs"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:barrel", "block": {"name": "minecraft:barrel", "states": {"facing_direction": 0, "open_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:planks"},
+        {"tag": "minecraft:wooden_slabs"}
+      ]
+    }
+  }
+}

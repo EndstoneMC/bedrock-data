@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:pitcher_pod",
+    "id": 319,
+    "version": "legacy",
+    "component_based": false,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.pitcher_pod",
+    "tags": [],
+    "components": {
+      "minecraft:seed": {"crop_result": "minecraft:pitcher_crop", "plant_at": ["minecraft:farmland"], "plant_at_any_solid_surface": false, "plant_at_face": "up"}
+    }
+  }
+}

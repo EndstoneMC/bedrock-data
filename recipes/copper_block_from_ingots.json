@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_block_from_ingots",
+    "net_ids": {"crafting_table": 732},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_block", "block": {"name": "minecraft:copper_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_ingot"}
+      ]
+    }
+  }
+}

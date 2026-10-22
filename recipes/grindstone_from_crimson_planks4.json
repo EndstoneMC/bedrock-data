@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:grindstone_from_crimson_planks4",
+    "net_ids": {"deprecated": 399},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:grindstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:grindstone", "block": {"name": "minecraft:grindstone", "states": {"attachment": "standing", "direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:brewing_stand",
+    "net_ids": {"crafting_table": 723},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:blaze_rod"},
+      "B": {"tag": "minecraft:stone_crafting_materials"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:brewing_stand"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blaze_rod"}
+      ]
+    }
+  }
+}

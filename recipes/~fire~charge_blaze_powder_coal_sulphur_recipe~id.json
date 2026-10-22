@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:FireCharge_blaze_powder_coal_sulphur_recipeId",
+    "net_ids": {"crafting_table": 1345},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:blaze_powder"},
+      {"item": "minecraft:charcoal"},
+      {"item": "minecraft:gunpowder"}
+    ],
+    "results": [
+      {"item": "minecraft:fire_charge", "count": 3}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

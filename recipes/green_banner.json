@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:green_banner",
+    "net_ids": {"crafting_table": 96},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      " B "
+    ],
+    "key": {
+      "A": {"item": "minecraft:green_wool"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:banner", "data": 2, "user_data": {"Type": 0}}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:green_wool"}
+      ]
+    }
+  }
+}

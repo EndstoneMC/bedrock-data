@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_exposed_copper_to_exposed_cut_copper_slab",
+    "net_ids": {"stonecutter": 815},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:exposed_copper"}
+    ],
+    "results": [
+      {"item": "minecraft:exposed_cut_copper_slab", "count": 8, "block": {"name": "minecraft:exposed_cut_copper_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:exposed_copper"}
+      ]
+    }
+  }
+}

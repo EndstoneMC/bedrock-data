@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:black_carpet",
+    "net_ids": {"crafting_table": 88},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:black_wool"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:black_carpet", "count": 3, "block": {"name": "minecraft:black_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:black_wool"}
+      ]
+    }
+  }
+}

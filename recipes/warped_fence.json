@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:warped_fence",
+    "net_ids": {"crafting_table": 818},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:warped_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:warped_fence", "count": 3, "block": {"name": "minecraft:warped_fence", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:warped_planks"}
+      ]
+    }
+  }
+}

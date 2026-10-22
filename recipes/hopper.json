@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:hopper",
+    "net_ids": {"crafting_table": 1011},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"},
+      "B": {"item": "minecraft:chest"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:hopper"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_ingot"}
+      ]
+    }
+  }
+}

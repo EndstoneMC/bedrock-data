@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cartography_table_locator_map",
+    "net_ids": {"cartography_table": 1137},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:compass"}
+    ],
+    "results": [
+      {"item": "minecraft:empty_map", "data": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:compass"}
+      ]
+    }
+  }
+}

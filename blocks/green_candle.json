@@ -1,0 +1,43 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:green_candle",
+    "states": {"candles": [0, 1, 2, 3], "lit": [false, true]},
+    "default_state": {"candles": 0, "lit": false},
+    "name_hash": "28f2f965ed3c85b7",
+    "destroy_speed": 0.1,
+    "explosion_resistance": 0.1,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#667f33ff",
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.green_candle.name",
+    "block_id": 681,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 24,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {"candles": 0, "lit": false}, "network_id": 1000092441, "data": 0, "light_emission": 0, "collision_shapes": [[0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625]], "outline": [0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625], "visual_shape": [0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625], "ui_shape": [0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625]},
+      {"states": {"candles": 1, "lit": false}, "network_id": -1512887570, "data": 1, "light_emission": 0, "collision_shapes": [[0.3125, 0, 0.4375, 0.6875, 0.375, 0.625]], "outline": [0.3125, 0, 0.4375, 0.6875, 0.375, 0.625], "visual_shape": [0.3125, 0, 0.4375, 0.6875, 0.375, 0.625], "ui_shape": [0.3125, 0, 0.4375, 0.6875, 0.375, 0.625]},
+      {"states": {"candles": 2, "lit": false}, "network_id": -205488777, "data": 2, "light_emission": 0, "collision_shapes": [[0.3125, 0, 0.375, 0.625, 0.375, 0.6875]], "outline": [0.3125, 0, 0.375, 0.625, 0.375, 0.6875], "visual_shape": [0.3125, 0, 0.375, 0.625, 0.375, 0.6875], "ui_shape": [0.3125, 0, 0.375, 0.625, 0.375, 0.6875]},
+      {"states": {"candles": 3, "lit": false}, "network_id": 974088292, "data": 3, "light_emission": 0, "collision_shapes": [[0.3125, 0, 0.3125, 0.6875, 0.375, 0.625]], "outline": [0.3125, 0, 0.3125, 0.6875, 0.375, 0.625], "visual_shape": [0.3125, 0, 0.3125, 0.6875, 0.375, 0.625], "ui_shape": [0.3125, 0, 0.3125, 0.6875, 0.375, 0.625]},
+      {"states": {"candles": 0, "lit": true}, "network_id": -55214130, "data": 4, "light_emission": 3, "collision_shapes": [[0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625]], "outline": [0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625], "visual_shape": [0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625], "ui_shape": [0.4375, 0, 0.4375, 0.5625, 0.375, 0.5625]},
+      {"states": {"candles": 1, "lit": true}, "network_id": -457580999, "data": 5, "light_emission": 6, "collision_shapes": [[0.3125, 0, 0.4375, 0.6875, 0.375, 0.625]], "outline": [0.3125, 0, 0.4375, 0.6875, 0.375, 0.625], "visual_shape": [0.3125, 0, 0.4375, 0.6875, 0.375, 0.625], "ui_shape": [0.3125, 0, 0.4375, 0.6875, 0.375, 0.625]},
+      {"states": {"candles": 2, "lit": true}, "network_id": -1260795348, "data": 6, "light_emission": 9, "collision_shapes": [[0.3125, 0, 0.375, 0.625, 0.375, 0.6875]], "outline": [0.3125, 0, 0.375, 0.625, 0.375, 0.6875], "visual_shape": [0.3125, 0, 0.375, 0.625, 0.375, 0.6875], "ui_shape": [0.3125, 0, 0.375, 0.625, 0.375, 0.6875]},
+      {"states": {"candles": 3, "lit": true}, "network_id": 2029394863, "data": 7, "light_emission": 12, "collision_shapes": [[0.3125, 0, 0.3125, 0.6875, 0.375, 0.625]], "outline": [0.3125, 0, 0.3125, 0.6875, 0.375, 0.625], "visual_shape": [0.3125, 0, 0.3125, 0.6875, 0.375, 0.625], "ui_shape": [0.3125, 0, 0.3125, 0.6875, 0.375, 0.625]}
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:nether_brick",
+    "net_ids": {"crafting_table": 1027},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:netherbrick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:nether_brick", "block": {"name": "minecraft:nether_brick", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:netherbrick"}
+      ]
+    }
+  }
+}

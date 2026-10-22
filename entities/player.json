@@ -1,0 +1,4 @@
+{
+  "format_version": "1.0.0",
+  "entity": {"identifier": "minecraft:player", "rid": 257, "bid": "minecraft:", "has_spawn_egg": false, "summonable": false}
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": "1.0.0",
+  "entity": {
+    "identifier": "minecraft:creaking",
+    "rid": 146,
+    "bid": "",
+    "has_spawn_egg": true,
+    "summonable": true,
+    "properties": {
+      "minecraft:creaking_state": {"type": "enum", "values": ["neutral", "hostile_observed", "hostile_unobserved", "twitching", "crumbling"]},
+      "minecraft:creaking_swaying_ticks": {"type": "int", "min": 0, "max": 6}
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:brown_banner",
+    "net_ids": {"crafting_table": 121},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      " B "
+    ],
+    "key": {
+      "A": {"item": "minecraft:brown_wool"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:banner", "data": 3, "user_data": {"Type": 0}}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:brown_wool"}
+      ]
+    }
+  }
+}

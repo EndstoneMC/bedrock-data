@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:tnt",
+    "net_ids": {"crafting_table": 1143},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "BAB",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gunpowder"},
+      "B": {"item": "minecraft:sand", "descriptor": "complex_alias", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:tnt", "block": {"name": "minecraft:tnt", "states": {"explode_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gunpowder"}
+      ]
+    }
+  }
+}

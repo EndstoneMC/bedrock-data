@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:exposed_copper_grate",
+    "net_ids": {"crafting_table": 402},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "A A",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:exposed_copper"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:exposed_copper_grate", "count": 4, "block": {"name": "minecraft:exposed_copper_grate", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:exposed_copper"}
+      ]
+    }
+  }
+}

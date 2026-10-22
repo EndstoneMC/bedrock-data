@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/biome.schema.json",
+  "title": "biomes/<id>.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "biome": {
+      "type": "object",
+      "required": ["identifier", "id"],
+      "properties": {
+        "identifier": {"type": "string"},
+        "id": {"$ref": "defs.schema.json#/$defs/int32"},
+        "map_water_color": {"$ref": "defs.schema.json#/$defs/color"},
+        "tags": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "chunk_gen_data": {
+          "type": "object",
+          "properties": {
+            "consolidated_features": {
+              "type": "object",
+              "propertyNames": {"enum": ["pregeneration_pass", "first_pass", "before_underground_pass", "underground_pass", "after_underground_pass", "before_surface_pass", "surface_pass", "after_surface_pass", "before_sky_pass", "sky_pass", "after_sky_pass", "final_pass"]},
+              "additionalProperties": {
+                "type": "array",
+                "items": {"type": "string"},
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": ["format_version", "biome"],
+  "additionalProperties": false
+}

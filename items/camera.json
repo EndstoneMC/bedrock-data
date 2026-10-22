@@ -1,0 +1,32 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:camera",
+    "id": 630,
+    "version": "legacy",
+    "component_based": false,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 300,
+    "description_id": "item.camera",
+    "tags": [],
+    "components": {
+      "minecraft:block": "minecraft:camera",
+      "minecraft:camera": {
+        "black_bars_duration": 0.2,
+        "black_bars_screen_ratio": 0.08,
+        "picture_duration": {"$float": 1},
+        "shutter_duration": 0.2,
+        "shutter_screen_ratio": 0.5,
+        "slide_away_duration": 0.2
+      },
+      "minecraft:use_duration": 100000
+    }
+  }
+}

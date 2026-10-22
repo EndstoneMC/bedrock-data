@@ -1,0 +1,73 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:enchanted_golden_apple",
+    "id": 281,
+    "version": "legacy",
+    "component_based": false,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.appleEnchanted",
+    "tags": ["minecraft:is_food"],
+    "components": {
+      "minecraft:foil": true,
+      "minecraft:food": {
+        "can_always_eat": true,
+        "cooldown_time": 0,
+        "cooldown_type": "",
+        "effects": [
+          {
+            "amplifier": 1,
+            "chance": {"$float": 1},
+            "descriptionId": "potion.regeneration",
+            "duration": 30,
+            "id": 10,
+            "name": "regeneration"
+          },
+          {
+            "amplifier": 3,
+            "chance": {"$float": 1},
+            "descriptionId": "potion.absorption",
+            "duration": 120,
+            "id": 22,
+            "name": "absorption"
+          },
+          {
+            "amplifier": 0,
+            "chance": {"$float": 1},
+            "descriptionId": "potion.resistance",
+            "duration": 300,
+            "id": 11,
+            "name": "resistance"
+          },
+          {
+            "amplifier": 0,
+            "chance": {"$float": 1},
+            "descriptionId": "potion.fireResistance",
+            "duration": 300,
+            "id": 12,
+            "name": "fire_resistance"
+          }
+        ],
+        "nutrition": 4,
+        "on_use_action": -1,
+        "on_use_range": [
+          {"$float": 8},
+          {"$float": 8},
+          {"$float": 8}
+        ],
+        "saturation_modifier": 1.2,
+        "using_converts_to": ""
+      },
+      "minecraft:stacked_by_data": true,
+      "minecraft:use_duration": 32
+    }
+  }
+}

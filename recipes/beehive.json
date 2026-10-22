@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:beehive",
+    "net_ids": {"crafting_table": 629},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "AAA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"},
+      "B": {"item": "minecraft:honeycomb"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:beehive", "block": {"name": "minecraft:beehive", "states": {"direction": 0, "honey_level": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:honeycomb"}
+      ]
+    }
+  }
+}

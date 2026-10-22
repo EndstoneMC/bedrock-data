@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:wolf_armor",
+    "net_ids": {"crafting_table": 499},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AAA",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:armadillo_scute"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:wolf_armor"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:armadillo_scute"}
+      ]
+    }
+  }
+}

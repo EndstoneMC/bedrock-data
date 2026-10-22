@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mangrove_fence",
+    "net_ids": {"crafting_table": 1117},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:mangrove_fence", "count": 3, "block": {"name": "minecraft:mangrove_fence", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mangrove_planks"}
+      ]
+    }
+  }
+}

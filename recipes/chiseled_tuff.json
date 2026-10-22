@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:chiseled_tuff",
+    "net_ids": {"crafting_table": 457},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:tuff_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:chiseled_tuff", "block": {"name": "minecraft:chiseled_tuff", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:tuff_slab"}
+      ]
+    }
+  }
+}

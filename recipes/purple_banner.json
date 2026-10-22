@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:purple_banner",
+    "net_ids": {"crafting_table": 76},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      " B "
+    ],
+    "key": {
+      "A": {"item": "minecraft:purple_wool"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:banner", "data": 5, "user_data": {"Type": 0}}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:purple_wool"}
+      ]
+    }
+  }
+}

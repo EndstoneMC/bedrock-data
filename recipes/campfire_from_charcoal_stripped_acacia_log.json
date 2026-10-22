@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:campfire_from_charcoal_stripped_acacia_log",
+    "net_ids": {"crafting_table": 1348},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:charcoal"},
+      "C": {"item": "minecraft:stripped_acacia_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:campfire"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

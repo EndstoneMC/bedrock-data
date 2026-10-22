@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_mud_brick_slab",
+    "net_ids": {"stonecutter": 1086},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:mud_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:mud_brick_slab", "count": 2, "block": {"name": "minecraft:mud_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mud_bricks"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crafting_table_waxed_weathered_cut_copper_slab",
+    "net_ids": {"crafting_table": 640},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:waxed_weathered_cut_copper"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:waxed_weathered_cut_copper_slab", "count": 6, "block": {"name": "minecraft:waxed_weathered_cut_copper_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:waxed_weathered_cut_copper"}
+      ]
+    }
+  }
+}

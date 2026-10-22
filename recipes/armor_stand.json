@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:armor_stand",
+    "net_ids": {"crafting_table": 381},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      " A ",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:smooth_stone_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:armor_stand"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:smooth_stone_slab"}
+      ]
+    }
+  }
+}

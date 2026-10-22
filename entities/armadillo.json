@@ -1,0 +1,13 @@
+{
+  "format_version": "1.0.0",
+  "entity": {
+    "identifier": "minecraft:armadillo",
+    "rid": 142,
+    "bid": "",
+    "has_spawn_egg": true,
+    "summonable": true,
+    "properties": {
+      "minecraft:armadillo_state": {"type": "enum", "values": ["unrolled", "rolled_up", "rolled_up_peeking", "rolled_up_relaxing", "rolled_up_unrolling"]}
+    }
+  }
+}

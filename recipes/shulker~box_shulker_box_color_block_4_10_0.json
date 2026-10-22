@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "shulkerBox_shulker_box_color_block_4_10_0",
+    "net_ids": {"crafting_table": 1904},
+    "type": "UserDataShapelessRecipe",
+    "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:lime_shulker_box", "data": 0},
+      {"item": "minecraft:lapis_lazuli"}
+    ],
+    "results": [
+      {"item": "minecraft:blue_shulker_box", "block": {"name": "minecraft:blue_shulker_box", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:undyed_shulker_box", "data": 0}
+      ]
+    }
+  }
+}

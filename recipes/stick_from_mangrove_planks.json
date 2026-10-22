@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stick_from_mangrove_planks",
+    "net_ids": {"crafting_table": 1217},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stick", "count": 4}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

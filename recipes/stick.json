@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stick",
+    "net_ids": {"crafting_table": 589},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stick", "count": 4}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:planks"}
+      ]
+    }
+  }
+}

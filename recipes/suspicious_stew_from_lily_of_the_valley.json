@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:suspicious_stew_from_lily_of_the_valley",
+    "net_ids": {"crafting_table": 493},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:brown_mushroom"},
+      {"item": "minecraft:red_mushroom"},
+      {"item": "minecraft:bowl"},
+      {"item": "minecraft:lily_of_the_valley"}
+    ],
+    "results": [
+      {"item": "minecraft:suspicious_stew", "data": 4}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

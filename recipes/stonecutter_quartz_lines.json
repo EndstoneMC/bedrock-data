@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_quartz_lines",
+    "net_ids": {"stonecutter": 305},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:quartz_block", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:quartz_pillar", "block": {"name": "minecraft:quartz_pillar", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:quartz_block", "data": 0}
+      ]
+    }
+  }
+}

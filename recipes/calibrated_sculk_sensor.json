@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:calibrated_sculk_sensor",
+    "net_ids": {"crafting_table": 969},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:amethyst_shard"},
+      "B": {"item": "minecraft:sculk_sensor"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:calibrated_sculk_sensor", "block": {"name": "minecraft:calibrated_sculk_sensor", "states": {"minecraft:cardinal_direction": "south", "sculk_sensor_phase": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:amethyst_shard"}
+      ]
+    }
+  }
+}

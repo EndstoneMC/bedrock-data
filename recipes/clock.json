@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:clock",
+    "net_ids": {"crafting_table": 654},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"},
+      "B": {"item": "minecraft:redstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:clock"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:redstone"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:Bookshelf_woodplanks_recipeId",
+    "net_ids": {"crafting_table": 1070},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "AAA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"},
+      "B": {"item": "minecraft:book"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bookshelf", "block": {"name": "minecraft:bookshelf", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:book"}
+      ]
+    }
+  }
+}

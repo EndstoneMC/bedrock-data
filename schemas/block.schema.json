@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/block.schema.json",
+  "title": "blocks/<stem>.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "block": {
+      "type": "object",
+      "properties": {
+        "identifier": {"$ref": "defs.schema.json#/$defs/identifier"},
+        "states": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {"$ref": "defs.schema.json#/$defs/state_value"},
+            "minItems": 1
+          }
+        },
+        "default_state": {"$ref": "defs.schema.json#/$defs/states"},
+        "name_hash": {"$ref": "defs.schema.json#/$defs/u64_hex"},
+        "data": {"$ref": "defs.schema.json#/$defs/int32"},
+        "destroy_speed": {"type": "number"},
+        "explosion_resistance": {"type": "number"},
+        "friction": {"type": "number"},
+        "light_dampening": {"$ref": "defs.schema.json#/$defs/int32"},
+        "light_emission": {"$ref": "defs.schema.json#/$defs/int32"},
+        "flame_odds": {"$ref": "defs.schema.json#/$defs/int32"},
+        "burn_odds": {"$ref": "defs.schema.json#/$defs/int32"},
+        "lava_flammable": {"type": "boolean"},
+        "water_detection_rule": {
+          "type": "object",
+          "properties": {
+            "can_contain_liquid": {"type": "boolean"},
+            "stops_flow_directions": {"$ref": "defs.schema.json#/$defs/int32"},
+            "on_liquid_touches": {"enum": ["broken", "popped", "blocking", "no_reaction"]},
+            "liquid_type": {"enum": ["water"]},
+            "clip_against_collider": {"type": "boolean"}
+          },
+          "required": ["can_contain_liquid", "stops_flow_directions", "on_liquid_touches", "liquid_type"],
+          "additionalProperties": false
+        },
+        "is_solid": {"type": "boolean"},
+        "map_color": {"$ref": "defs.schema.json#/$defs/color"},
+        "connection_rule": {
+          "type": "object",
+          "properties": {
+            "connections_from": {"$ref": "defs.schema.json#/$defs/int32"},
+            "enabled_directions": {"$ref": "defs.schema.json#/$defs/int32"}
+          },
+          "required": ["connections_from", "enabled_directions"],
+          "additionalProperties": false
+        },
+        "connection_id": {"$ref": "defs.schema.json#/$defs/int32"},
+        "full_support_faces": {"$ref": "defs.schema.json#/$defs/int32"},
+        "redstone": {
+          "type": "object",
+          "properties": {
+            "redstone_conductor": {"type": "boolean"},
+            "allows_wire_to_step_down": {"type": "boolean"}
+          },
+          "required": ["redstone_conductor", "allows_wire_to_step_down"],
+          "additionalProperties": false
+        },
+        "redstone_producer": {"type": "object"},
+        "should_connect_to_redstone": {
+          "type": "array",
+          "items": {"type": "boolean"}
+        },
+        "collision_shapes": {
+          "type": "array",
+          "items": {"$ref": "defs.schema.json#/$defs/box"}
+        },
+        "outline": {"$ref": "defs.schema.json#/$defs/box"},
+        "visual_shape": {"$ref": "defs.schema.json#/$defs/box"},
+        "ui_shape": {"$ref": "defs.schema.json#/$defs/box"},
+        "liquid_clip_shape": {"$ref": "defs.schema.json#/$defs/box"},
+        "translation_key": {"type": "string"},
+        "block_id": {"$ref": "defs.schema.json#/$defs/int32"},
+        "thickness": {"type": "number"},
+        "translucency": {"type": "number"},
+        "type_light_emission": {"type": "integer", "minimum": 0, "maximum": 15},
+        "requires_correct_tool_for_drops": {"type": "boolean"},
+        "tint_method": {"type": "string"},
+        "material_type": {"$ref": "defs.schema.json#/$defs/int32"},
+        "signal_source": {"type": "boolean"},
+        "consumer_component": {"type": "boolean"},
+        "tags": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "definition": {"$ref": "defs.schema.json#/$defs/nbt"},
+        "permutations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "states": {"$ref": "defs.schema.json#/$defs/states"},
+              "network_id": {"$ref": "defs.schema.json#/$defs/int32"},
+              "data": {"$ref": "defs.schema.json#/$defs/int32"},
+              "destroy_speed": {"type": "number"},
+              "explosion_resistance": {"type": "number"},
+              "friction": {"type": "number"},
+              "light_dampening": {"$ref": "defs.schema.json#/$defs/int32"},
+              "light_emission": {"$ref": "defs.schema.json#/$defs/int32"},
+              "flame_odds": {"$ref": "defs.schema.json#/$defs/int32"},
+              "burn_odds": {"$ref": "defs.schema.json#/$defs/int32"},
+              "lava_flammable": {"type": "boolean"},
+              "water_detection_rule": {
+                "type": "object",
+                "properties": {
+                  "can_contain_liquid": {"type": "boolean"},
+                  "stops_flow_directions": {"$ref": "defs.schema.json#/$defs/int32"},
+                  "on_liquid_touches": {"enum": ["broken", "popped", "blocking", "no_reaction"]},
+                  "liquid_type": {"enum": ["water"]},
+                  "clip_against_collider": {"type": "boolean"}
+                },
+                "required": ["can_contain_liquid", "stops_flow_directions", "on_liquid_touches", "liquid_type"],
+                "additionalProperties": false
+              },
+              "is_solid": {"type": "boolean"},
+              "map_color": {"$ref": "defs.schema.json#/$defs/color"},
+              "connection_rule": {
+                "type": "object",
+                "properties": {
+                  "connections_from": {"$ref": "defs.schema.json#/$defs/int32"},
+                  "enabled_directions": {"$ref": "defs.schema.json#/$defs/int32"}
+                },
+                "required": ["connections_from", "enabled_directions"],
+                "additionalProperties": false
+              },
+              "connection_id": {"$ref": "defs.schema.json#/$defs/int32"},
+              "full_support_faces": {"$ref": "defs.schema.json#/$defs/int32"},
+              "redstone": {
+                "type": "object",
+                "properties": {
+                  "redstone_conductor": {"type": "boolean"},
+                  "allows_wire_to_step_down": {"type": "boolean"}
+                },
+                "required": ["redstone_conductor", "allows_wire_to_step_down"],
+                "additionalProperties": false
+              },
+              "redstone_producer": {"type": "object"},
+              "should_connect_to_redstone": {
+                "type": "array",
+                "items": {"type": "boolean"}
+              },
+              "collision_shapes": {
+                "type": "array",
+                "items": {"$ref": "defs.schema.json#/$defs/box"}
+              },
+              "outline": {"$ref": "defs.schema.json#/$defs/box"},
+              "visual_shape": {"$ref": "defs.schema.json#/$defs/box"},
+              "ui_shape": {"$ref": "defs.schema.json#/$defs/box"},
+              "liquid_clip_shape": {"$ref": "defs.schema.json#/$defs/box"},
+              "translation_key": {"type": "string"}
+            },
+            "required": ["states", "network_id"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["identifier", "states", "default_state", "name_hash", "thickness", "translucency", "requires_correct_tool_for_drops", "tint_method", "material_type", "signal_source", "consumer_component", "tags", "permutations"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["format_version", "block"],
+  "additionalProperties": false
+}

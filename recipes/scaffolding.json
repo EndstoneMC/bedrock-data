@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:scaffolding",
+    "net_ids": {"crafting_table": 552},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "A A",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:bamboo"},
+      "B": {"item": "minecraft:string"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:scaffolding", "count": 6, "block": {"name": "minecraft:scaffolding", "states": {"stability": 0, "stability_check": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bamboo"}
+      ]
+    }
+  }
+}

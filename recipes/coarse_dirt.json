@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:coarse_dirt",
+    "net_ids": {"crafting_table": 314},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AB",
+      "BA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:dirt", "data": 0},
+      "B": {"item": "minecraft:gravel"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:coarse_dirt", "count": 4, "block": {"name": "minecraft:coarse_dirt", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gravel"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:leather_boots",
+    "net_ids": {"crafting_table": 693},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:leather"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:leather_boots"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:leather"}
+      ]
+    }
+  }
+}

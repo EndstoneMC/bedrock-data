@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mace",
+    "net_ids": {"crafting_table": 354},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:heavy_core"},
+      "B": {"item": "minecraft:breeze_rod"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:mace"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:breeze_rod"},
+        {"item": "minecraft:heavy_core"}
+      ]
+    }
+  }
+}

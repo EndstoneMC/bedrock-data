@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:packed_mud",
+    "net_ids": {"crafting_table": 1007},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:mud"},
+      {"item": "minecraft:wheat"}
+    ],
+    "results": [
+      {"item": "minecraft:packed_mud", "block": {"name": "minecraft:packed_mud", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mud"}
+      ]
+    }
+  }
+}

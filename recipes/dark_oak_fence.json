@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dark_oak_fence",
+    "net_ids": {"crafting_table": 261},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:dark_oak_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dark_oak_fence", "count": 3, "block": {"name": "minecraft:dark_oak_fence", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:dark_oak_planks"}
+      ]
+    }
+  }
+}

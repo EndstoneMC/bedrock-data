@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cartography_table_from_warped_planks",
+    "net_ids": {"crafting_table": 1306},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AA",
+      "BB",
+      "BB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:paper"},
+      "B": {"item": "minecraft:warped_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cartography_table", "block": {"name": "minecraft:cartography_table", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

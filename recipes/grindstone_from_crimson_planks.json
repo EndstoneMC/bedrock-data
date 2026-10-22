@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:grindstone_from_crimson_planks",
+    "net_ids": {"crafting_table": 344},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "ABA",
+      "C C"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:normal_stone_slab"},
+      "C": {"item": "minecraft:crimson_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:grindstone", "block": {"name": "minecraft:grindstone", "states": {"attachment": "standing", "direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "Stick_bamboo_recipeId",
+    "net_ids": {"crafting_table": 2706},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:bamboo", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stick"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bamboo", "data": 0}
+      ]
+    }
+  }
+}

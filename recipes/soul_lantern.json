@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:soul_lantern",
+    "net_ids": {"crafting_table": 734},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_nugget"},
+      "B": {"item": "minecraft:soul_torch"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:soul_lantern", "block": {"name": "minecraft:soul_lantern", "states": {"hanging": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:soul_torch"}
+      ]
+    }
+  }
+}

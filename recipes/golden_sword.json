@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:golden_sword",
+    "net_ids": {"crafting_table": 1095},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:golden_sword"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_ingot"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:acacia_hanging_sign",
+    "net_ids": {"crafting_table": 681},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "BBB",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:chain"},
+      "B": {"item": "minecraft:stripped_acacia_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:acacia_hanging_sign", "count": 6}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_acacia_log"}
+      ]
+    }
+  }
+}

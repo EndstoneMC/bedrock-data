@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:spire_armor_trim_smithing_template_duplicate",
+    "net_ids": {"crafting_table": 694},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ACA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:diamond"},
+      "B": {"item": "minecraft:spire_armor_trim_smithing_template"},
+      "C": {"item": "minecraft:purpur_block", "descriptor": "complex_alias", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:spire_armor_trim_smithing_template", "count": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:spire_armor_trim_smithing_template"}
+      ]
+    }
+  }
+}

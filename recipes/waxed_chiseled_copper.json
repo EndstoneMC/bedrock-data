@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:waxed_chiseled_copper",
+    "net_ids": {"crafting_table": 376},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:waxed_cut_copper_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:waxed_chiseled_copper", "block": {"name": "minecraft:waxed_chiseled_copper", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:waxed_cut_copper_slab"}
+      ]
+    }
+  }
+}

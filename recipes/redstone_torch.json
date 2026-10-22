@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:redstone_torch",
+    "net_ids": {"crafting_table": 789},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:redstone"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:redstone_torch", "block": {"name": "minecraft:redstone_torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:redstone"}
+      ]
+    }
+  }
+}

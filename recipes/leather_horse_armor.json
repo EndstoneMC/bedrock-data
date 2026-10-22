@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:leather_horse_armor",
+    "net_ids": {"crafting_table": 561},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:leather"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:leather_horse_armor"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:leather"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:redstone_block",
+    "net_ids": {"crafting_table": 761},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:redstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:redstone_block", "block": {"name": "minecraft:redstone_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:redstone"}
+      ]
+    }
+  }
+}

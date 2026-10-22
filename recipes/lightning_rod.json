@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:lightning_rod",
+    "net_ids": {"crafting_table": 1162},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A",
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:lightning_rod", "block": {"name": "minecraft:lightning_rod", "states": {"facing_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_ingot"}
+      ]
+    }
+  }
+}

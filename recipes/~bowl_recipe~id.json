@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:Bowl_recipeId",
+    "net_ids": {"crafting_table": 799},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "A A",
+      " A "
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bowl", "count": 4}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:brown_mushroom"},
+        {"item": "minecraft:red_mushroom"},
+        {"item": "minecraft:mushroom_stew"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crimson_hyphae",
+    "net_ids": {"crafting_table": 887},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:crimson_stem"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:crimson_hyphae", "count": 3, "block": {"name": "minecraft:crimson_hyphae", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:crimson_stem"}
+      ]
+    }
+  }
+}

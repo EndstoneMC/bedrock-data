@@ -1,0 +1,42 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:black_stained_glass",
+    "states": {},
+    "default_state": {},
+    "name_hash": "9bccf0a5b010e895",
+    "data": 0,
+    "destroy_speed": 0.3,
+    "explosion_resistance": 0.3,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#191919ff",
+    "full_support_faces": 63,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [[0, 0, 0, 1, 1, 1]],
+    "outline": [0, 0, 0, 1, 1, 1],
+    "visual_shape": [0, 0, 0, 1, 1, 1],
+    "ui_shape": [0, 0, 0, 1, 1, 1],
+    "liquid_clip_shape": [0, 0, 0, 1, 1, 1],
+    "translation_key": "tile.stained_glass.black.name",
+    "block_id": 942,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 11,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {}, "network_id": 165342613}
+    ]
+  }
+}

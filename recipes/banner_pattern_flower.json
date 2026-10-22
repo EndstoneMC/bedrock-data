@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:banner_pattern_flower",
+    "net_ids": {"crafting_table": 489},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:oxeye_daisy"}
+    ],
+    "results": [
+      {"item": "minecraft:flower_banner_pattern"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:oxeye_daisy"}
+      ]
+    }
+  }
+}

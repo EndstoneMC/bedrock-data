@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:magenta_dye_from_lapis_ink_white",
+    "net_ids": {"crafting_table": 970},
+    "type": "ShapelessRecipe",
+    "priority": 7,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:lapis_lazuli", "data": 0},
+      {"item": "minecraft:red_dye", "data": 0},
+      {"item": "minecraft:red_dye", "data": 0},
+      {"item": "minecraft:white_dye", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:magenta_dye", "count": 4}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:lapis_lazuli", "data": 0},
+        {"item": "minecraft:red_dye", "data": 0},
+        {"item": "minecraft:white_dye", "data": 0}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_prismarine_stairs",
+    "net_ids": {"stonecutter": 716},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:prismarine", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:prismarine_stairs", "block": {"name": "minecraft:prismarine_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:prismarine", "data": 0}
+      ]
+    }
+  }
+}

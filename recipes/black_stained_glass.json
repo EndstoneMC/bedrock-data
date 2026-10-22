@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:black_stained_glass",
+    "net_ids": {"crafting_table": 267},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:glass"},
+      "B": {"item": "minecraft:black_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:black_stained_glass", "count": 8, "block": {"name": "minecraft:black_stained_glass", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:glass"}
+      ]
+    }
+  }
+}

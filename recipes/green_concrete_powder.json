@@ -1,0 +1,31 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:green_concrete_powder",
+    "net_ids": {"crafting_table": 91},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 3,
+    "height": 3,
+    "ingredients": [
+      {"item": "minecraft:green_dye"},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:gravel"},
+      {"item": "minecraft:gravel"},
+      {"item": "minecraft:gravel"},
+      {"item": "minecraft:gravel"}
+    ],
+    "results": [
+      {"item": "minecraft:green_concrete_powder", "count": 8, "block": {"name": "minecraft:green_concrete_powder", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gravel"},
+        {"item": "minecraft:sand", "data": 0}
+      ]
+    }
+  }
+}

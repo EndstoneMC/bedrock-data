@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_waxed_copper_to_cut_copper",
+    "net_ids": {"stonecutter": 560},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:waxed_copper"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_cut_copper", "count": 4, "block": {"name": "minecraft:waxed_cut_copper", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:waxed_copper"}
+      ]
+    }
+  }
+}

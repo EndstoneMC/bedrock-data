@@ -1,0 +1,507 @@
+{
+  "format_version": "1.0.0",
+  "biome": {
+    "identifier": "warped_forest",
+    "id": 180,
+    "temperature": 2,
+    "downfall": 0,
+    "foliage_snow": 0,
+    "depth": 0.1,
+    "scale": 0.2,
+    "map_water_color": "#905957a5",
+    "rain": false,
+    "tags": ["nether", "netherwart_forest", "warped_forest", "spawn_endermen"],
+    "chunk_gen_data": {
+      "minecraft:climate": {
+        "ash": {"$float": 0},
+        "blue_spores": 0.25,
+        "downfall": {"$float": 0},
+        "red_spores": {"$float": 0},
+        "snow_accumulation_max": 0.125,
+        "snow_accumulation_min": {"$float": 0},
+        "temperature": {"$float": 2},
+        "white_ash": {"$float": 0}
+      },
+      "minecraft:consolidated_features": {
+        "features": [
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:underwater_magma_underground_feature",
+            "identifier": "minecraft:overworld_underwater_magma_feature",
+            "pass": "after_surface_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "120.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "-64.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "Math.Random(18, 30)",
+              "iterationsType": {"$byte": 33}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:coal_ore_feature",
+            "identifier": "minecraft:overworld_underground_coal_ore_feature",
+            "pass": "underground_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "0.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:iron_ore_feature",
+            "identifier": "minecraft:overworld_underground_iron_ore_feature",
+            "pass": "underground_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "0.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:nether_cave_carver_feature",
+            "identifier": "minecraft:nether_cave_carver_feature",
+            "pass": "pregeneration_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                }
+              ],
+              "evalOrder": false,
+              "iterations": "0.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:_huge_warped_fungus_feature",
+            "identifier": "minecraft:huge_warped_fungus_feature",
+            "pass": "surface_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "120.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "8.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:nether_sprouts_scatter_feature",
+            "identifier": "minecraft:nether_sprouts_feature_rules",
+            "pass": "surface_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "120.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "128.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:legacy:birch_forest_tree_feature",
+            "identifier": "minecraft:netherwart_forest_trees_feature",
+            "pass": "surface_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "1.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:_twisting_vines_cluster_feature",
+            "identifier": "minecraft:twisting_vines_cluster_feature",
+            "pass": "surface_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "120.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "5.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:warped_fungus_scatter_feature",
+            "identifier": "minecraft:warped_fungus_feature",
+            "pass": "surface_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "120.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "33.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "20.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:warped_roots_scatter_feature",
+            "identifier": "minecraft:warped_roots_feature",
+            "pass": "surface_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "120.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "16.000000",
+                  "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "32.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          }
+        ]
+      },
+      "minecraft:multinoise_generation_rules": {
+        "target_altitude": {"$float": 0},
+        "target_humidity": 0.5,
+        "target_temperature": {"$float": 0},
+        "target_weirdness": {"$float": 0},
+        "weight": 0.375
+      },
+      "minecraft:surface_material_adjustments": {
+        "adjustments": [
+          {
+            "adjustedMaterials": {
+              "foundationBlock": {},
+              "midBlock": {},
+              "seaBlock": {},
+              "seaFloorBlock": {"name": "minecraft:netherrack"},
+              "seaFloorDepth": 0,
+              "topBlock": {"name": "minecraft:netherrack"}
+            },
+            "heightMax": "340282346638528859811704183484516925440.000000",
+            "heightMaxType": {"$byte": 61},
+            "heightMin": "-340282346638528859811704183484516925440.000000",
+            "heightMinType": {"$byte": 61},
+            "noiseFreqScale": 0.1,
+            "noiseLowerBound": 0.4,
+            "noiseUpperBound": {"$float": 1}
+          }
+        ]
+      },
+      "minecraft:surface_parameters": {
+        "foundationBlock": {"name": "minecraft:netherrack"},
+        "midBlock": {"name": "minecraft:netherrack"},
+        "seaBlock": {"name": "minecraft:lava"},
+        "seaFloorBlock": {"name": "minecraft:warped_nylium"},
+        "seaFloorDepth": 1,
+        "topBlock": {"name": "minecraft:warped_nylium"}
+      }
+    }
+  }
+}

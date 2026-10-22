@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dark_oak_boat",
+    "net_ids": {"crafting_table": 95},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:dark_oak_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dark_oak_boat"}
+    ],
+    "unlock": {"context": "player_in_water", "ingredients": []}
+  }
+}

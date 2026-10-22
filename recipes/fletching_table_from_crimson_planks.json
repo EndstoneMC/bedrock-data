@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:fletching_table_from_crimson_planks",
+    "net_ids": {"crafting_table": 1276},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AA",
+      "BB",
+      "BB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:flint"},
+      "B": {"item": "minecraft:crimson_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:fletching_table", "block": {"name": "minecraft:fletching_table", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

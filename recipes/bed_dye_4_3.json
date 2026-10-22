@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bed_dye_4_3",
+    "net_ids": {"crafting_table": 2634},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:bed", "data": 12},
+      {"item": "minecraft:lapis_lazuli"}
+    ],
+    "results": [
+      {"item": "minecraft:bed", "data": 11}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

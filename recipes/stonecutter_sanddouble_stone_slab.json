@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_sanddouble_stone_slab",
+    "net_ids": {"stonecutter": 387},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:sandstone", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:sandstone_slab", "count": 2, "block": {"name": "minecraft:sandstone_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sandstone", "data": 0}
+      ]
+    }
+  }
+}

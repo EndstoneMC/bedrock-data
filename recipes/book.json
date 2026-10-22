@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:book",
+    "net_ids": {"crafting_table": 1064},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:paper", "data": 0},
+      {"item": "minecraft:paper", "data": 0},
+      {"item": "minecraft:paper", "data": 0},
+      {"item": "minecraft:leather", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:book"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:paper", "data": 0}
+      ]
+    }
+  }
+}

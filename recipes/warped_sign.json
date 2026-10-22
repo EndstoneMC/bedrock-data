@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:warped_sign",
+    "net_ids": {"crafting_table": 679},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      " B "
+    ],
+    "key": {
+      "A": {"item": "minecraft:warped_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:warped_sign", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:warped_planks"}
+      ]
+    }
+  }
+}

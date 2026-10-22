@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:pumpkin_pie",
+    "net_ids": {"crafting_table": 1013},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:pumpkin"},
+      {"item": "minecraft:sugar"},
+      {"item": "minecraft:egg"}
+    ],
+    "results": [
+      {"item": "minecraft:pumpkin_pie"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:pumpkin"},
+        {"item": "minecraft:carved_pumpkin"}
+      ]
+    }
+  }
+}

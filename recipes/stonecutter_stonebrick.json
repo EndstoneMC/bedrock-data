@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_stonebrick",
+    "net_ids": {"stonecutter": 330},
+    "type": "ShapelessRecipe",
+    "priority": 4,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:stone", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:stone_bricks", "block": {"name": "minecraft:stone_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone", "data": 0}
+      ]
+    }
+  }
+}

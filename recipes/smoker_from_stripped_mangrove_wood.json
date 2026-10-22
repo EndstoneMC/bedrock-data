@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:smoker_from_stripped_mangrove_wood",
+    "net_ids": {"crafting_table": 1234},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_mangrove_wood"},
+      "B": {"item": "minecraft:furnace"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:smoker", "block": {"name": "minecraft:smoker", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

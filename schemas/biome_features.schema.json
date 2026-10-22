@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/biome_features.schema.json",
+  "title": "biome_features.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "biome_features": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "scatter": {"type": "object"},
+          "feature": {"type": "string"},
+          "pass": {"enum": ["pregeneration_pass", "first_pass", "before_underground_pass", "underground_pass", "after_underground_pass", "before_surface_pass", "surface_pass", "after_surface_pass", "before_sky_pass", "sky_pass", "after_sky_pass", "final_pass"]},
+          "can_use_internal_feature": {"type": "boolean"}
+        },
+        "required": ["scatter", "feature", "pass", "can_use_internal_feature"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["format_version", "biome_features"],
+  "additionalProperties": false
+}

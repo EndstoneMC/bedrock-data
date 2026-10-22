@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:shield_from_warped_planks",
+    "net_ids": {"crafting_table": 1334},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "ABA",
+      "AAA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:warped_planks"},
+      "B": {"item": "minecraft:iron_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:shield"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crimson_button",
+    "net_ids": {"crafting_table": 1133},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:crimson_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:crimson_button", "block": {"name": "minecraft:crimson_button", "states": {"button_pressed_bit": false, "facing_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:crimson_planks"}
+      ]
+    }
+  }
+}

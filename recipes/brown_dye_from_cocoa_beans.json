@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:brown_dye_from_cocoa_beans",
+    "net_ids": {"crafting_table": 587},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:cocoa_beans", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:brown_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cocoa_beans", "data": 0}
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace_from_cobbled_deepslate",
+    "net_ids": {"crafting_table": 1033},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cobbled_deepslate"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:furnace", "block": {"name": "minecraft:furnace", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cobbled_deepslate"}
+      ]
+    }
+  }
+}

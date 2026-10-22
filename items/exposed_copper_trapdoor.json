@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:exposed_copper_trapdoor",
+    "id": -793,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.exposed_copper_trapdoor",
+    "tags": [],
+    "components": {"minecraft:block": "minecraft:exposed_copper_trapdoor"}
+  }
+}

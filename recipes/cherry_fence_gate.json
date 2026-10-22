@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cherry_fence_gate",
+    "net_ids": {"crafting_table": 1000},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:cherry_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cherry_fence_gate", "block": {"name": "minecraft:cherry_fence_gate", "states": {"in_wall_bit": false, "minecraft:cardinal_direction": "south", "open_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cherry_planks"}
+      ]
+    }
+  }
+}

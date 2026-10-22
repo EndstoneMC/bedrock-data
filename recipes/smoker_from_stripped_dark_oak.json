@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:smoker_from_stripped_dark_oak",
+    "net_ids": {"crafting_table": 1351},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_dark_oak_log"},
+      "B": {"item": "minecraft:furnace"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:smoker", "block": {"name": "minecraft:smoker", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

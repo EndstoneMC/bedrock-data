@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:soul_campfire_from_soul_sand_and_log2",
+    "net_ids": {"crafting_table": 1322},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      " A ",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:soul_sand"},
+      "C": {"item": "minecraft:log2", "descriptor": "complex_alias", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:soul_campfire"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

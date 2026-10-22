@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:acacia_wooden_slab",
+    "net_ids": {"crafting_table": 195},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:acacia_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:acacia_slab", "count": 6, "block": {"name": "minecraft:acacia_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:acacia_planks"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_sandstone_heiroglyphs",
+    "net_ids": {"stonecutter": 315},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:sandstone", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:chiseled_sandstone", "block": {"name": "minecraft:chiseled_sandstone", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sandstone", "data": 0}
+      ]
+    }
+  }
+}

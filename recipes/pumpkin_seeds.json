@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:pumpkin_seeds",
+    "net_ids": {"crafting_table": 890},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:pumpkin"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:pumpkin_seeds", "count": 4}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:pumpkin"}
+      ]
+    }
+  }
+}

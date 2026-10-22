@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:Chest_recipeId",
+    "net_ids": {"crafting_table": 1185},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:chest", "block": {"name": "minecraft:chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2}
+    ],
+    "unlock": {"context": "player_has_many_items", "ingredients": []}
+  }
+}

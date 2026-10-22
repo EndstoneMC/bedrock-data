@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:gold_block",
+    "net_ids": {"crafting_table": 791},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:gold_block", "block": {"name": "minecraft:gold_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_ingot"}
+      ]
+    }
+  }
+}

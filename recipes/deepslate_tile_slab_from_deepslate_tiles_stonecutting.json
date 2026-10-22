@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:deepslate_tile_slab_from_deepslate_tiles_stonecutting",
+    "net_ids": {"stonecutter": 1184},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:deepslate_tiles", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:deepslate_tile_slab", "count": 2, "block": {"name": "minecraft:deepslate_tile_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_tiles", "data": 0}
+      ]
+    }
+  }
+}

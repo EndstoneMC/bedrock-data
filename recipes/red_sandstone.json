@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:red_sandstone",
+    "net_ids": {"crafting_table": 319},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:red_sand"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:red_sandstone", "block": {"name": "minecraft:red_sandstone", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:red_sand"}
+      ]
+    }
+  }
+}

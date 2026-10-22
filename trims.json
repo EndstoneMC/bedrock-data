@@ -1,0 +1,36 @@
+{
+  "format_version": "1.0.0",
+  "patterns": {
+    "dune": {"item_name": "minecraft:dune_armor_trim_smithing_template"},
+    "vex": {"item_name": "minecraft:vex_armor_trim_smithing_template"},
+    "snout": {"item_name": "minecraft:snout_armor_trim_smithing_template"},
+    "eye": {"item_name": "minecraft:eye_armor_trim_smithing_template"},
+    "wild": {"item_name": "minecraft:wild_armor_trim_smithing_template"},
+    "coast": {"item_name": "minecraft:coast_armor_trim_smithing_template"},
+    "sentry": {"item_name": "minecraft:sentry_armor_trim_smithing_template"},
+    "rib": {"item_name": "minecraft:rib_armor_trim_smithing_template"},
+    "tide": {"item_name": "minecraft:tide_armor_trim_smithing_template"},
+    "wayfinder": {"item_name": "minecraft:wayfinder_armor_trim_smithing_template"},
+    "ward": {"item_name": "minecraft:ward_armor_trim_smithing_template"},
+    "bolt": {"item_name": "minecraft:bolt_armor_trim_smithing_template"},
+    "shaper": {"item_name": "minecraft:shaper_armor_trim_smithing_template"},
+    "silence": {"item_name": "minecraft:silence_armor_trim_smithing_template"},
+    "flow": {"item_name": "minecraft:flow_armor_trim_smithing_template"},
+    "host": {"item_name": "minecraft:host_armor_trim_smithing_template"},
+    "spire": {"item_name": "minecraft:spire_armor_trim_smithing_template"},
+    "raiser": {"item_name": "minecraft:raiser_armor_trim_smithing_template"}
+  },
+  "materials": {
+    "quartz": {"color": "§h", "item_name": "minecraft:quartz"},
+    "iron": {"color": "§i", "item_name": "minecraft:iron_ingot"},
+    "netherite": {"color": "§j", "item_name": "minecraft:netherite_ingot"},
+    "redstone": {"color": "§m", "item_name": "minecraft:redstone"},
+    "copper": {"color": "§n", "item_name": "minecraft:copper_ingot"},
+    "gold": {"color": "§p", "item_name": "minecraft:gold_ingot"},
+    "emerald": {"color": "§q", "item_name": "minecraft:emerald"},
+    "diamond": {"color": "§s", "item_name": "minecraft:diamond"},
+    "lapis": {"color": "§t", "item_name": "minecraft:lapis_lazuli"},
+    "amethyst": {"color": "§u", "item_name": "minecraft:amethyst_shard"},
+    "resin": {"color": "§v", "item_name": "minecraft:resin_brick"}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:repeater",
+    "net_ids": {"crafting_table": 583},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:redstone_torch"},
+      "B": {"item": "minecraft:redstone"},
+      "C": {"item": "minecraft:stone", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:repeater"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:redstone_torch"}
+      ]
+    }
+  }
+}

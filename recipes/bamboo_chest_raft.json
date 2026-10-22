@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bamboo_chest_raft",
+    "net_ids": {"crafting_table": 591},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chest"},
+      {"item": "minecraft:bamboo_raft", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:bamboo_chest_raft"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bamboo_raft", "data": 0}
+      ]
+    }
+  }
+}

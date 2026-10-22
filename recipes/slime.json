@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:slime",
+    "net_ids": {"crafting_table": 733},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:slime_ball"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:slime", "block": {"name": "minecraft:slime", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:slime_ball"}
+      ]
+    }
+  }
+}

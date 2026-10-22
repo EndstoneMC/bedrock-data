@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:ender_chest",
+    "net_ids": {"crafting_table": 1149},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:obsidian"},
+      "B": {"item": "minecraft:ender_eye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:ender_chest", "block": {"name": "minecraft:ender_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:ender_eye"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:sign_birch",
+    "net_ids": {"crafting_table": 64},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      " B "
+    ],
+    "key": {
+      "A": {"item": "minecraft:birch_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:birch_sign", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:birch_planks"}
+      ]
+    }
+  }
+}

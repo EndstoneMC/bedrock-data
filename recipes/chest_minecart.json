@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:chest_minecart",
+    "net_ids": {"crafting_table": 686},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chest"},
+      {"item": "minecraft:minecart"}
+    ],
+    "results": [
+      {"item": "minecraft:chest_minecart"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:minecart"}
+      ]
+    }
+  }
+}

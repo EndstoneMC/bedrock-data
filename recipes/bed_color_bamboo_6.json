@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bed_color_bamboo_6",
+    "net_ids": {"crafting_table": 2396},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:pink_wool", "data": 0},
+      "B": {"item": "minecraft:bamboo_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bed", "data": 6}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:pink_wool", "data": 0}
+      ]
+    }
+  }
+}

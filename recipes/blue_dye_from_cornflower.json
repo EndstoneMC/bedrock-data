@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:blue_dye_from_cornflower",
+    "net_ids": {"crafting_table": 497},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:cornflower"}
+    ],
+    "results": [
+      {"item": "minecraft:blue_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cornflower"}
+      ]
+    }
+  }
+}

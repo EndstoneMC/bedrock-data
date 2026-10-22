@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:sandstone_stairs_from_chiseled",
+    "net_ids": {"crafting_table": 29},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:chiseled_sandstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:sandstone_stairs", "count": 4, "block": {"name": "minecraft:sandstone_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:chiseled_sandstone"}
+      ]
+    }
+  }
+}

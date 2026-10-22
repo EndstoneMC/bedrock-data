@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:glass_bottle",
+    "net_ids": {"crafting_table": 1109},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:glass"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:glass_bottle", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:glass"}
+      ]
+    }
+  }
+}

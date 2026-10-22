@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:respawn_anchor",
+    "net_ids": {"crafting_table": 1012},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:crying_obsidian"},
+      "B": {"item": "minecraft:glowstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:respawn_anchor", "block": {"name": "minecraft:respawn_anchor", "states": {"respawn_anchor_charge": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:crying_obsidian"}
+      ]
+    }
+  }
+}

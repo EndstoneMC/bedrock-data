@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:magma",
+    "net_ids": {"crafting_table": 650},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:magma_cream"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:magma", "block": {"name": "minecraft:magma", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:magma_cream"}
+      ]
+    }
+  }
+}

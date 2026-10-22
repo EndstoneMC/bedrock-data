@@ -1,0 +1,47 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:wolf_armor",
+    "id": 741,
+    "version": "none",
+    "component_based": true,
+    "max_stack_size": 1,
+    "max_damage": 64,
+    "damageable": true,
+    "attack_damage": 0,
+    "armor_value": 11,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.wolf_armor",
+    "tags": [],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 3,
+        "creative_group": "",
+        "damage": 0,
+        "enchantable_slot": "none",
+        "enchantable_value": 0,
+        "foil": false,
+        "frame_count": 1,
+        "hand_equipped": false,
+        "liquid_clipped": false,
+        "max_stack_size": 1,
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 0
+      },
+      "item_tags": [],
+      "minecraft:durability": {
+        "damage_chance": {"max": 100, "min": 100},
+        "max_durability": 64
+      },
+      "minecraft:dyeable": {"default_color": [255, 255, 255]}
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "StoneSlab4_recipeId",
+    "net_ids": {"crafting_table": 2725},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stone", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:normal_stone_slab", "count": 6, "block": {"name": "minecraft:normal_stone_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone", "data": 0}
+      ]
+    }
+  }
+}

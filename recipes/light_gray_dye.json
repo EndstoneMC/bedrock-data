@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:light_gray_dye",
+    "net_ids": {"crafting_table": 1116},
+    "type": "ShapelessRecipe",
+    "priority": 3,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:black_dye", "data": 0},
+      {"item": "minecraft:white_dye", "data": 0},
+      {"item": "minecraft:white_dye", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:light_gray_dye", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:black_dye", "data": 0},
+        {"item": "minecraft:white_dye", "data": 0}
+      ]
+    }
+  }
+}

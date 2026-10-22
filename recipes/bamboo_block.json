@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bamboo_block",
+    "net_ids": {"crafting_table": 702},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:bamboo"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bamboo_block", "block": {"name": "minecraft:bamboo_block", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bamboo"}
+      ]
+    }
+  }
+}

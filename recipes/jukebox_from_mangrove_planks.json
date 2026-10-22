@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:jukebox_from_mangrove_planks",
+    "net_ids": {"crafting_table": 1205},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"},
+      "B": {"item": "minecraft:diamond"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:jukebox", "block": {"name": "minecraft:jukebox", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

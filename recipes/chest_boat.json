@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:chest_boat",
+    "net_ids": {"crafting_table": 782},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chest"},
+      {"item": "minecraft:oak_boat", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:oak_chest_boat"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:oak_boat", "data": 0}
+      ]
+    }
+  }
+}

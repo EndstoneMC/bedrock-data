@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/camera_aim_assist.schema.json",
+  "title": "camera_aim_assist.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "presets": {
+      "type": "object",
+      "additionalProperties": {"type": "object"}
+    },
+    "categories": {
+      "type": "object",
+      "additionalProperties": {"type": "object"}
+    }
+  },
+  "required": ["format_version", "presets", "categories"],
+  "additionalProperties": false
+}

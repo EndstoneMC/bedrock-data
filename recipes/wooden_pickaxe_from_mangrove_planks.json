@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:wooden_pickaxe_from_mangrove_planks",
+    "net_ids": {"crafting_table": 1222},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      " B ",
+      " B "
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:wooden_pickaxe"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

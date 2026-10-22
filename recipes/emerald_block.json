@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:emerald_block",
+    "net_ids": {"crafting_table": 847},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:emerald"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:emerald_block", "block": {"name": "minecraft:emerald_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:emerald"}
+      ]
+    }
+  }
+}

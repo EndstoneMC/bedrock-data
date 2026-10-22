@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:smithing_armor_trim",
+    "net_ids": {"smithing_table": 977},
+    "type": "SmithingTrimRecipe",
+    "uuid": "8e1dc2a4-ee40-4e2d-a3ed-674c566d3d3d",
+    "priority": 0,
+    "width": 3,
+    "height": 1,
+    "ingredients": [
+      {"tag": "minecraft:trim_templates"},
+      {"tag": "minecraft:trimmable_armors"},
+      {"tag": "minecraft:trim_materials"}
+    ],
+    "results": [],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

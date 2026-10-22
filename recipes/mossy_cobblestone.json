@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mossy_cobblestone",
+    "net_ids": {"crafting_table": 584},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:cobblestone"},
+      {"item": "minecraft:vine"}
+    ],
+    "results": [
+      {"item": "minecraft:mossy_cobblestone", "block": {"name": "minecraft:mossy_cobblestone", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:vine"}
+      ]
+    }
+  }
+}

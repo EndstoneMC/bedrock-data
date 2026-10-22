@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/entity.schema.json",
+  "title": "entities/<id>.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "entity": {
+      "type": "object",
+      "properties": {
+        "identifier": {"$ref": "defs.schema.json#/$defs/identifier"},
+        "rid": {"$ref": "defs.schema.json#/$defs/int32"},
+        "bid": {"type": "string"},
+        "has_spawn_egg": {"type": "boolean"},
+        "summonable": {"type": "boolean"},
+        "properties": {
+          "type": "object",
+          "additionalProperties": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "type": {"const": "bool"}
+                },
+                "required": ["type"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {"enum": ["int", "float"]},
+                  "min": {"type": "number"},
+                  "max": {"type": "number"}
+                },
+                "required": ["type", "min", "max"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {"const": "enum"},
+                  "values": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "minItems": 1
+                  }
+                },
+                "required": ["type", "values"],
+                "additionalProperties": false
+              }
+            ]
+          }
+        }
+      },
+      "required": ["identifier", "rid", "bid", "has_spawn_egg", "summonable"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["format_version", "entity"],
+  "additionalProperties": false
+}

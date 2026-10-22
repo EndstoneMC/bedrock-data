@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "wool_dye_wool_2_4",
+    "net_ids": {"crafting_table": 1624},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:green_dye"},
+      {"item": "minecraft:blue_wool", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:green_wool", "block": {"name": "minecraft:green_wool", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blue_wool", "data": 0}
+      ]
+    }
+  }
+}

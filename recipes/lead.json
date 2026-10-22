@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:lead",
+    "net_ids": {"crafting_table": 1161},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA ",
+      "AB ",
+      "  A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:string"},
+      "B": {"item": "minecraft:slime_ball"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:lead", "count": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:slime_ball"}
+      ]
+    }
+  }
+}

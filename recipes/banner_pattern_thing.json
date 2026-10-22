@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:banner_pattern_thing",
+    "net_ids": {"crafting_table": 1005},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:enchanted_golden_apple"}
+    ],
+    "results": [
+      {"item": "minecraft:mojang_banner_pattern"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:enchanted_golden_apple"}
+      ]
+    }
+  }
+}

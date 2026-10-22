@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:soul_torch",
+    "net_ids": {"crafting_table": 778},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "A",
+      "B",
+      "C"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:coals"},
+      "B": {"item": "minecraft:stick"},
+      "C": {"tag": "minecraft:soul_fire_base_blocks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:soul_torch", "count": 4, "block": {"name": "minecraft:soul_torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:soul_fire_base_blocks"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_waxed_exposed_copper_to_waxed_exposed_copper_grate",
+    "net_ids": {"stonecutter": 471},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:waxed_exposed_copper"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_exposed_copper_grate", "count": 4, "block": {"name": "minecraft:waxed_exposed_copper_grate", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:waxed_exposed_copper"}
+      ]
+    }
+  }
+}

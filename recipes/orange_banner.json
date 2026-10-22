@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:orange_banner",
+    "net_ids": {"crafting_table": 223},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      " B "
+    ],
+    "key": {
+      "A": {"item": "minecraft:orange_wool"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:banner", "data": 14, "user_data": {"Type": 0}}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:orange_wool"}
+      ]
+    }
+  }
+}

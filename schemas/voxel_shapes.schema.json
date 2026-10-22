@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/voxel_shapes.schema.json",
+  "title": "voxel_shapes.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "voxel_shapes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer", "minimum": 0},
+          "names": {
+            "type": "array",
+            "items": {"$ref": "defs.schema.json#/$defs/identifier"},
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "cells": {
+            "type": "object",
+            "properties": {
+              "x_size": {"$ref": "defs.schema.json#/$defs/int32"},
+              "y_size": {"$ref": "defs.schema.json#/$defs/int32"},
+              "z_size": {"$ref": "defs.schema.json#/$defs/int32"},
+              "storage": {
+                "type": "array",
+                "items": {"type": "integer"}
+              }
+            },
+            "required": ["x_size", "y_size", "z_size", "storage"],
+            "additionalProperties": false
+          },
+          "x_coords": {
+            "type": "array",
+            "items": {"type": "number"}
+          },
+          "y_coords": {
+            "type": "array",
+            "items": {"type": "number"}
+          },
+          "z_coords": {
+            "type": "array",
+            "items": {"type": "number"}
+          }
+        },
+        "required": ["id", "cells", "x_coords", "y_coords", "z_coords"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["format_version", "voxel_shapes"],
+  "additionalProperties": false
+}

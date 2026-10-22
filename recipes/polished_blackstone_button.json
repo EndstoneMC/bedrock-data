@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_blackstone_button",
+    "net_ids": {"crafting_table": 607},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:polished_blackstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_blackstone_button", "block": {"name": "minecraft:polished_blackstone_button", "states": {"button_pressed_bit": false, "facing_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_blackstone"}
+      ]
+    }
+  }
+}

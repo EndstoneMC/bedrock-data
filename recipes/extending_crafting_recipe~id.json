@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "extending_crafting_recipeId",
+    "net_ids": {"crafting_table": 2856},
+    "type": "MapExtendingRecipe",
+    "uuid": "d392b075-4ba1-40ae-8789-af868d56f6ce",
+    "priority": 0,
+    "width": 0,
+    "height": 0,
+    "ingredients": [],
+    "results": [],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

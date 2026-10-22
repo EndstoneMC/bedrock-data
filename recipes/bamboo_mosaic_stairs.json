@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bamboo_mosaic_stairs",
+    "net_ids": {"crafting_table": 1067},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:bamboo_mosaic"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bamboo_mosaic_stairs", "count": 4, "block": {"name": "minecraft:bamboo_mosaic_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bamboo_mosaic"}
+      ]
+    }
+  }
+}

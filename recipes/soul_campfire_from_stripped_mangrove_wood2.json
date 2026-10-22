@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:soul_campfire_from_stripped_mangrove_wood2",
+    "net_ids": {"crafting_table": 1215},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      " A ",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:soul_sand"},
+      "C": {"item": "minecraft:stripped_mangrove_wood"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:soul_campfire"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

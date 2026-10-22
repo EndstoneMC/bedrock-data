@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "paper_sulphur_charge_16_recipeId",
+    "net_ids": {"crafting_table": 2774},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:gunpowder"},
+      {"item": "minecraft:firework_star", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:firework_rocket", "count": 3, "user_data": {"Fireworks": {"Explosions": [{"FireworkColor": {"$byte_array": [0]}, "FireworkFade": {"$byte_array": []}, "FireworkFlicker": false, "FireworkTrail": false, "FireworkType": false}], "Flight": true}}}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

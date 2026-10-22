@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:lantern",
+    "net_ids": {"crafting_table": 923},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_nugget"},
+      "B": {"item": "minecraft:torch"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:lantern", "block": {"name": "minecraft:lantern", "states": {"hanging": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_nugget"},
+        {"item": "minecraft:iron_ingot"}
+      ]
+    }
+  }
+}

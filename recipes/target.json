@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:target",
+    "net_ids": {"crafting_table": 637},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:redstone"},
+      "B": {"item": "minecraft:hay_block"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:target", "block": {"name": "minecraft:target", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:redstone"},
+        {"item": "minecraft:hay_block"}
+      ]
+    }
+  }
+}

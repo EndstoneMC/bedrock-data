@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:sandstone_wall",
+    "net_ids": {"crafting_table": 288},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:sandstone", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:sandstone_wall", "count": 6, "block": {"name": "minecraft:sandstone_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:sandstone", "data": 0}
+      ]
+    }
+  }
+}

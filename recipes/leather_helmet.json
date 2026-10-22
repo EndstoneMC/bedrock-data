@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:leather_helmet",
+    "net_ids": {"crafting_table": 935},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:leather"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:leather_helmet"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:leather"}
+      ]
+    }
+  }
+}

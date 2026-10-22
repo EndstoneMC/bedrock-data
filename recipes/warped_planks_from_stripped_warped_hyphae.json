@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:warped_planks_from_stripped_warped_hyphae",
+    "net_ids": {"crafting_table": 1090},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_warped_hyphae"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:warped_planks", "count": 4, "block": {"name": "minecraft:warped_planks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_warped_hyphae"}
+      ]
+    }
+  }
+}

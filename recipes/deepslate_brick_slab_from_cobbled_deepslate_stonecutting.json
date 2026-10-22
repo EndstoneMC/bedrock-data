@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:deepslate_brick_slab_from_cobbled_deepslate_stonecutting",
+    "net_ids": {"stonecutter": 614},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:cobbled_deepslate", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:deepslate_brick_slab", "count": 2, "block": {"name": "minecraft:deepslate_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cobbled_deepslate", "data": 0}
+      ]
+    }
+  }
+}

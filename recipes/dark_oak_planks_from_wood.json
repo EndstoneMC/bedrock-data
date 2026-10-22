@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dark_oak_planks_from_wood",
+    "net_ids": {"crafting_table": 524},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:dark_oak_wood"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dark_oak_planks", "count": 4, "block": {"name": "minecraft:dark_oak_planks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:dark_oak_wood"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bamboo_raft",
+    "net_ids": {"crafting_table": 617},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:bamboo_planks", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bamboo_raft"}
+    ],
+    "unlock": {"context": "player_in_water", "ingredients": []}
+  }
+}

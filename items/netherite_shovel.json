@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:netherite_shovel",
+    "id": 641,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 2031,
+    "damageable": true,
+    "attack_damage": 5,
+    "armor_value": 0,
+    "enchant_value": 15,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.netherite_shovel",
+    "tags": ["minecraft:digger", "minecraft:is_shovel", "minecraft:is_tool", "minecraft:netherite_tier"],
+    "components": {"minecraft:max_damage": 2031, "minecraft:max_stack_size": 1}
+  }
+}

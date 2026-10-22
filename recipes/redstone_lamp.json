@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:redstone_lamp",
+    "net_ids": {"crafting_table": 774},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:redstone"},
+      "B": {"item": "minecraft:glowstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:redstone_lamp", "block": {"name": "minecraft:redstone_lamp", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:glowstone"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:banner_pattern_bricks",
+    "net_ids": {"crafting_table": 844},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:brick_block"}
+    ],
+    "results": [
+      {"item": "minecraft:field_masoned_banner_pattern"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:brick_block"}
+      ]
+    }
+  }
+}

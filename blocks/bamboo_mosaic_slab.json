@@ -1,0 +1,36 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:bamboo_mosaic_slab",
+    "states": {"minecraft:vertical_half": ["bottom", "top"]},
+    "default_state": {"minecraft:vertical_half": "bottom"},
+    "name_hash": "37120a7f1644d5d6",
+    "destroy_speed": 2,
+    "explosion_resistance": 3,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 5,
+    "burn_odds": 20,
+    "lava_flammable": true,
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#e5e533ff",
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "translation_key": "tile.bamboo_mosaic_slab.name",
+    "block_id": 779,
+    "thickness": 0,
+    "translucency": 0,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 2,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": ["minecraft:is_axe_item_destructible"],
+    "permutations": [
+      {"states": {"minecraft:vertical_half": "bottom"}, "network_id": 1394399714, "data": 0, "full_support_faces": 1, "collision_shapes": [[0, 0, 0, 1, 0.5, 1]], "outline": [0, 0, 0, 1, 0.5, 1], "visual_shape": [0, 0, 0, 1, 0.5, 1], "ui_shape": [0, 0, 0, 1, 0.5, 1], "liquid_clip_shape": [0, 0.5, 0, 1, 1, 1]},
+      {"states": {"minecraft:vertical_half": "top"}, "network_id": -346556189, "data": 1, "full_support_faces": 2, "redstone": {"redstone_conductor": false, "allows_wire_to_step_down": false}, "collision_shapes": [[0, 0.5, 0, 1, 1, 1]], "outline": [0, 0.5, 0, 1, 1, 1], "visual_shape": [0, 0.5, 0, 1, 1, 1], "ui_shape": [0, 0.5, 0, 1, 1, 1], "liquid_clip_shape": [0, 0, 0, 1, 0.5, 1]}
+    ]
+  }
+}

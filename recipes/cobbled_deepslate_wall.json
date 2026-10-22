@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cobbled_deepslate_wall",
+    "net_ids": {"crafting_table": 884},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cobbled_deepslate"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cobbled_deepslate_wall", "count": 6, "block": {"name": "minecraft:cobbled_deepslate_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cobbled_deepslate"}
+      ]
+    }
+  }
+}

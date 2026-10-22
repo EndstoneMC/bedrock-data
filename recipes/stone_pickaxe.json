@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stone_pickaxe",
+    "net_ids": {"crafting_table": 720},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "AAA",
+      " B ",
+      " B "
+    ],
+    "key": {
+      "A": {"tag": "minecraft:stone_tool_materials"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stone_pickaxe"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:stone_tool_materials"}
+      ]
+    }
+  }
+}

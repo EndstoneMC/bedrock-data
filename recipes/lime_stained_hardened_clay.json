@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:lime_stained_hardened_clay",
+    "net_ids": {"crafting_table": 84},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:hardened_clay"},
+      "B": {"item": "minecraft:lime_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:lime_terracotta", "count": 8, "block": {"name": "minecraft:lime_terracotta", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:hardened_clay"}
+      ]
+    }
+  }
+}

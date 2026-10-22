@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dried_kelp_block",
+    "net_ids": {"crafting_table": 795},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:dried_kelp"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dried_kelp_block", "block": {"name": "minecraft:dried_kelp_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:dried_kelp"}
+      ]
+    }
+  }
+}

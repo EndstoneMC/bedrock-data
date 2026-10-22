@@ -1,0 +1,31 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:white_concrete_powder_from_bonemeal",
+    "net_ids": {"crafting_table": 70},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 3,
+    "height": 3,
+    "ingredients": [
+      {"item": "minecraft:bone_meal"},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:sand", "data": 0},
+      {"item": "minecraft:gravel"},
+      {"item": "minecraft:gravel"},
+      {"item": "minecraft:gravel"},
+      {"item": "minecraft:gravel"}
+    ],
+    "results": [
+      {"item": "minecraft:white_concrete_powder", "count": 8, "block": {"name": "minecraft:white_concrete_powder", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gravel"},
+        {"item": "minecraft:sand", "data": 0}
+      ]
+    }
+  }
+}

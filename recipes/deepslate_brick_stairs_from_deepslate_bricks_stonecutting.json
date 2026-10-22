@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:deepslate_brick_stairs_from_deepslate_bricks_stonecutting",
+    "net_ids": {"stonecutter": 864},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:deepslate_bricks", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:deepslate_brick_stairs", "block": {"name": "minecraft:deepslate_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_bricks", "data": 0}
+      ]
+    }
+  }
+}

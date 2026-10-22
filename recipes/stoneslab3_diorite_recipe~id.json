@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "stoneslab3_diorite_recipeId",
+    "net_ids": {"crafting_table": 2749},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:diorite", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:diorite_slab", "count": 6, "block": {"name": "minecraft:diorite_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:diorite", "data": 0}
+      ]
+    }
+  }
+}

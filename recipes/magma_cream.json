@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:magma_cream",
+    "net_ids": {"crafting_table": 994},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:blaze_powder"},
+      {"item": "minecraft:slime_ball"}
+    ],
+    "results": [
+      {"item": "minecraft:magma_cream"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blaze_powder"}
+      ]
+    }
+  }
+}

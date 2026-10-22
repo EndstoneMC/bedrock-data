@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:end_rod",
+    "net_ids": {"crafting_table": 718},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:blaze_rod"},
+      "B": {"item": "minecraft:popped_chorus_fruit"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:end_rod", "count": 4, "block": {"name": "minecraft:end_rod", "states": {"facing_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:popped_chorus_fruit"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:bow",
+    "id": 324,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 384,
+    "damageable": true,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 1,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 200,
+    "description_id": "item.bow",
+    "tags": [],
+    "components": {"minecraft:max_damage": 384, "minecraft:max_stack_size": 1, "minecraft:use_duration": 72000}
+  }
+}

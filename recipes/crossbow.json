@@ -1,0 +1,31 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crossbow",
+    "net_ids": {"crafting_table": 639},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "CDC",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:iron_ingot"},
+      "C": {"item": "minecraft:string"},
+      "D": {"item": "minecraft:tripwire_hook"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:crossbow"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:tripwire_hook"},
+        {"item": "minecraft:string"},
+        {"item": "minecraft:iron_ingot"}
+      ]
+    }
+  }
+}

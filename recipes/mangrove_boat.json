@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mangrove_boat",
+    "net_ids": {"crafting_table": 1077},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:mangrove_boat"}
+    ],
+    "unlock": {"context": "player_in_water", "ingredients": []}
+  }
+}

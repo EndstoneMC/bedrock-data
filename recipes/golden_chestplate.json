@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:golden_chestplate",
+    "net_ids": {"crafting_table": 1073},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:golden_chestplate"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_ingot"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bundle_dye_1_7",
+    "net_ids": {"crafting_table": 2344},
+    "type": "UserDataShapelessRecipe",
+    "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:light_gray_bundle"},
+      {"item": "minecraft:red_dye"}
+    ],
+    "results": [
+      {"item": "minecraft:red_bundle"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:red_dye"}
+      ]
+    }
+  }
+}

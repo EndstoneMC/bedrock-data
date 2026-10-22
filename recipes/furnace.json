@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:furnace",
+    "net_ids": {"crafting_table": 625},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "AAA",
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:stone_crafting_materials"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:furnace", "block": {"name": "minecraft:furnace", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:stone_crafting_materials"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dripstone_block",
+    "net_ids": {"crafting_table": 1192},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:pointed_dripstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dripstone_block", "block": {"name": "minecraft:dripstone_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:pointed_dripstone"}
+      ]
+    }
+  }
+}

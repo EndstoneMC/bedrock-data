@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:deepslate_brick_wall_from_deepslate_bricks_stonecutting",
+    "net_ids": {"stonecutter": 882},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:deepslate_bricks", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:deepslate_brick_wall", "block": {"name": "minecraft:deepslate_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_bricks", "data": 0}
+      ]
+    }
+  }
+}

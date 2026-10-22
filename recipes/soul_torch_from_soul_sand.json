@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:soul_torch_from_soul_sand",
+    "net_ids": {"crafting_table": 1288},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B",
+      "C"
+    ],
+    "key": {
+      "A": {"item": "minecraft:coal", "descriptor": "complex_alias", "data": 0},
+      "B": {"item": "minecraft:stick"},
+      "C": {"item": "minecraft:soul_sand"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:soul_torch", "count": 4, "block": {"name": "minecraft:soul_torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

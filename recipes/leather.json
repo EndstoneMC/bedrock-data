@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:leather",
+    "net_ids": {"crafting_table": 549},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:rabbit_hide"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:leather"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:rabbit_hide"}
+      ]
+    }
+  }
+}

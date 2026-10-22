@@ -1,0 +1,29 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:netherite_ingot",
+    "net_ids": {"crafting_table": 737},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 3,
+    "height": 3,
+    "ingredients": [
+      {"item": "minecraft:netherite_scrap"},
+      {"item": "minecraft:netherite_scrap"},
+      {"item": "minecraft:netherite_scrap"},
+      {"item": "minecraft:netherite_scrap"},
+      {"item": "minecraft:gold_ingot"},
+      {"item": "minecraft:gold_ingot"},
+      {"item": "minecraft:gold_ingot"},
+      {"item": "minecraft:gold_ingot"}
+    ],
+    "results": [
+      {"item": "minecraft:netherite_ingot"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:netherite_scrap"}
+      ]
+    }
+  }
+}

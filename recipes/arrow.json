@@ -1,0 +1,29 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:arrow",
+    "net_ids": {"crafting_table": 1145},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B",
+      "C"
+    ],
+    "key": {
+      "A": {"item": "minecraft:flint"},
+      "B": {"item": "minecraft:stick"},
+      "C": {"item": "minecraft:feather"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:arrow", "count": 4}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:flint"},
+        {"item": "minecraft:feather"}
+      ]
+    }
+  }
+}

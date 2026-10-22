@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:warped_hanging_sign",
+    "net_ids": {"crafting_table": 981},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "BBB",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:chain"},
+      "B": {"item": "minecraft:stripped_warped_stem"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:warped_hanging_sign", "count": 6}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_warped_stem"}
+      ]
+    }
+  }
+}

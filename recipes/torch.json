@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:torch",
+    "net_ids": {"crafting_table": 990},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:coals"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:torch", "count": 4, "block": {"name": "minecraft:torch", "states": {"torch_facing_direction": "unknown"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone_pickaxe"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:brown_carpet",
+    "net_ids": {"crafting_table": 106},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:brown_wool"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:brown_carpet", "count": 3, "block": {"name": "minecraft:brown_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:brown_wool"}
+      ]
+    }
+  }
+}

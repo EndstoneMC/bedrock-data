@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_mud_brick_stairs",
+    "net_ids": {"stonecutter": 849},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:mud_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:mud_brick_stairs", "block": {"name": "minecraft:mud_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mud_bricks"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:prismarine",
+    "net_ids": {"crafting_table": 883},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:prismarine_shard"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:prismarine", "block": {"name": "minecraft:prismarine", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:prismarine_shard"}
+      ]
+    }
+  }
+}

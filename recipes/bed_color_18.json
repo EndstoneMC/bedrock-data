@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bed_color_18",
+    "net_ids": {"crafting_table": 2371},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:blue_wool", "data": 0},
+      "B": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bed", "data": 11}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blue_wool", "data": 0},
+        {"item": "minecraft:blue_dye"}
+      ]
+    }
+  }
+}

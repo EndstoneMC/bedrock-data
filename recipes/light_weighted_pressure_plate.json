@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:light_weighted_pressure_plate",
+    "net_ids": {"crafting_table": 763},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:light_weighted_pressure_plate", "block": {"name": "minecraft:light_weighted_pressure_plate", "states": {"redstone_signal": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_ingot"}
+      ]
+    }
+  }
+}

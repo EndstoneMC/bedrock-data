@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dark_prismarine_from_ink_sac",
+    "net_ids": {"crafting_table": 250},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:prismarine_shard"},
+      "B": {"item": "minecraft:ink_sac"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dark_prismarine", "block": {"name": "minecraft:dark_prismarine", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:prismarine_shard"}
+      ]
+    }
+  }
+}

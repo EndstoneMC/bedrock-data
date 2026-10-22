@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/camera_presets.schema.json",
+  "title": "camera_presets.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "camera_presets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["identifier"],
+        "properties": {
+          "identifier": {"$ref": "defs.schema.json#/$defs/identifier"}
+        }
+      }
+    }
+  },
+  "required": ["format_version", "camera_presets"],
+  "additionalProperties": false
+}

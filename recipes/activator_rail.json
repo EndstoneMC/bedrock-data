@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:activator_rail",
+    "net_ids": {"crafting_table": 886},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ACA",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"},
+      "B": {"item": "minecraft:stick"},
+      "C": {"item": "minecraft:redstone_torch"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:activator_rail", "count": 6, "block": {"name": "minecraft:activator_rail", "states": {"rail_data_bit": false, "rail_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:rail"}
+      ]
+    }
+  }
+}

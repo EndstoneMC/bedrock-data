@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_endbrick_slab2",
+    "net_ids": {"stonecutter": 341},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:end_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:end_stone_brick_slab", "count": 2, "block": {"name": "minecraft:end_stone_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:end_bricks"}
+      ]
+    }
+  }
+}

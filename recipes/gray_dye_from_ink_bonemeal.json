@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:gray_dye_from_ink_bonemeal",
+    "net_ids": {"crafting_table": 644},
+    "type": "ShapelessRecipe",
+    "priority": 3,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:ink_sac", "data": 0},
+      {"item": "minecraft:bone_meal", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:gray_dye", "count": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:ink_sac", "data": 0},
+        {"item": "minecraft:bone_meal", "data": 0}
+      ]
+    }
+  }
+}

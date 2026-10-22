@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:shulker_box",
+    "net_ids": {"crafting_table": 836},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "B",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:shulker_shell"},
+      "B": {"item": "minecraft:chest"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:undyed_shulker_box", "block": {"name": "minecraft:undyed_shulker_box", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:shulker_shell"}
+      ]
+    }
+  }
+}

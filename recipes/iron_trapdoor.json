@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:iron_trapdoor",
+    "net_ids": {"crafting_table": 642},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:iron_trapdoor", "block": {"name": "minecraft:iron_trapdoor", "states": {"direction": 0, "open_bit": false, "upside_down_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_ingot"}
+      ]
+    }
+  }
+}

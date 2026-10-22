@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:deepslate_tile_slab",
+    "net_ids": {"crafting_table": 735},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:deepslate_tiles"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:deepslate_tile_slab", "count": 6, "block": {"name": "minecraft:deepslate_tile_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_tiles"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:netherite_boots",
+    "id": 649,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 481,
+    "damageable": true,
+    "attack_damage": 0,
+    "armor_value": 3,
+    "enchant_value": 15,
+    "toughness_value": 3,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.netherite_boots",
+    "tags": ["minecraft:is_armor", "minecraft:netherite_tier", "minecraft:trimmable_armors"],
+    "components": {"minecraft:max_damage": 481, "minecraft:max_stack_size": 1}
+  }
+}

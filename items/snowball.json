@@ -1,0 +1,54 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:snowball",
+    "id": 399,
+    "version": "none",
+    "component_based": true,
+    "max_stack_size": 16,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.snowball",
+    "tags": [],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 3,
+        "creative_group": "",
+        "damage": 0,
+        "enchantable_slot": "none",
+        "enchantable_value": 0,
+        "foil": false,
+        "frame_count": 1,
+        "hand_equipped": false,
+        "liquid_clipped": false,
+        "max_stack_size": 16,
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 0
+      },
+      "item_tags": [],
+      "minecraft:projectile": {
+        "minimum_critical_power": {"$float": -1},
+        "projectile_entity": "minecraft:snowball<>"
+      },
+      "minecraft:throwable": {
+        "do_swing_animation": true,
+        "launch_power_scale": {"$float": 1},
+        "max_draw_duration": {"$float": 0},
+        "max_launch_power": {"$float": 1},
+        "min_draw_duration": {"$float": 0},
+        "scale_power_by_draw_duration": false
+      }
+    }
+  }
+}

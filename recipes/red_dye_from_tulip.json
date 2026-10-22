@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:red_dye_from_tulip",
+    "net_ids": {"crafting_table": 505},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:red_tulip"}
+    ],
+    "results": [
+      {"item": "minecraft:red_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:red_tulip"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:fermented_spider_eye",
+    "net_ids": {"crafting_table": 766},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:spider_eye"},
+      {"item": "minecraft:brown_mushroom"},
+      {"item": "minecraft:sugar"}
+    ],
+    "results": [
+      {"item": "minecraft:fermented_spider_eye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:spider_eye"}
+      ]
+    }
+  }
+}

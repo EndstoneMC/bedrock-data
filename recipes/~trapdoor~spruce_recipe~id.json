@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "TrapdoorSpruce_recipeId",
+    "net_ids": {"crafting_table": 2724},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:spruce_planks", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:spruce_trapdoor", "count": 2, "block": {"name": "minecraft:spruce_trapdoor", "states": {"direction": 0, "open_bit": false, "upside_down_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:spruce_planks", "data": 0}
+      ]
+    }
+  }
+}

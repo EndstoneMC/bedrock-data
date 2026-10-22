@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_tuff_to_polished_tuff_stairs",
+    "net_ids": {"stonecutter": 410},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:tuff"}
+    ],
+    "results": [
+      {"item": "minecraft:polished_tuff_stairs", "block": {"name": "minecraft:polished_tuff_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:tuff"}
+      ]
+    }
+  }
+}

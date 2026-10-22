@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:spruce_door",
+    "net_ids": {"crafting_table": 190},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:spruce_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:spruce_door", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:spruce_planks"}
+      ]
+    }
+  }
+}

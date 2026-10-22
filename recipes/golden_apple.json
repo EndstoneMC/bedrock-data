@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:golden_apple",
+    "net_ids": {"crafting_table": 699},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"},
+      "B": {"item": "minecraft:apple"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:golden_apple"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_ingot"}
+      ]
+    }
+  }
+}

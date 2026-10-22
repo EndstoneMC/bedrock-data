@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:orange_carpet_from_white",
+    "net_ids": {"crafting_table": 244},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:white_carpet"},
+      "B": {"item": "minecraft:orange_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:orange_carpet", "count": 8, "block": {"name": "minecraft:orange_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:white_carpet"},
+        {"item": "minecraft:orange_dye"}
+      ]
+    }
+  }
+}

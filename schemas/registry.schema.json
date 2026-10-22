@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/registry.schema.json",
+  "title": "trims.json, jigsaw/*.json",
+  "type": "object",
+  "required": ["format_version"],
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"}
+  },
+  "minProperties": 2,
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": {"type": "object"}
+  }
+}

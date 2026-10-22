@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:resin_clump_from_resin_block",
+    "net_ids": {"crafting_table": 20},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:resin_block"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:resin_clump", "count": 9, "block": {"name": "minecraft:resin_clump", "states": {"multi_face_direction_bits": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:resin_block"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:chiseled_bookshelf",
+    "net_ids": {"crafting_table": 1032},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "AAA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"},
+      "B": {"tag": "minecraft:wooden_slabs"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:chiseled_bookshelf", "block": {"name": "minecraft:chiseled_bookshelf", "states": {"books_stored": 0, "direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:book"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:waxing_copper_bulb",
+    "net_ids": {"crafting_table": 422},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:copper_bulb"},
+      {"item": "minecraft:honeycomb"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_copper_bulb", "block": {"name": "minecraft:waxed_copper_bulb", "states": {"lit": false, "powered_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_bulb"}
+      ]
+    }
+  }
+}

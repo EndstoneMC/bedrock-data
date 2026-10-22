@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_prismarine_brick_slab",
+    "net_ids": {"stonecutter": 74},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:prismarine_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:prismarine_brick_slab", "count": 2, "block": {"name": "minecraft:prismarine_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:prismarine_bricks"}
+      ]
+    }
+  }
+}

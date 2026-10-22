@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:resin_bricks",
+    "net_ids": {"crafting_table": 42},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:resin_brick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:resin_bricks", "block": {"name": "minecraft:resin_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:resin_brick"}
+      ]
+    }
+  }
+}

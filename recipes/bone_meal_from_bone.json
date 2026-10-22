@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bone_meal_from_bone",
+    "net_ids": {"crafting_table": 741},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:bone"}
+    ],
+    "results": [
+      {"item": "minecraft:bone_meal", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bone"}
+      ]
+    }
+  }
+}

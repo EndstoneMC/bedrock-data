@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:red_dye_from_rose_bush",
+    "net_ids": {"crafting_table": 201},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:rose_bush"}
+    ],
+    "results": [
+      {"item": "minecraft:red_dye", "count": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:rose_bush"}
+      ]
+    }
+  }
+}

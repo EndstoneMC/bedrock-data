@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "jungle_stairs_jungle_recipeId",
+    "net_ids": {"crafting_table": 2758},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:jungle_planks", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:jungle_stairs", "count": 4, "block": {"name": "minecraft:jungle_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:jungle_planks", "data": 0}
+      ]
+    }
+  }
+}

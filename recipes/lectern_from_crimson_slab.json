@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:lectern_from_crimson_slab",
+    "net_ids": {"crafting_table": 1283},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      " B ",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:crimson_slab"},
+      "B": {"item": "minecraft:bookshelf"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:lectern", "block": {"name": "minecraft:lectern", "states": {"minecraft:cardinal_direction": "south", "powered_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:WorkBench_recipeId_from_oak",
+    "net_ids": {"crafting_table": 498},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:oak_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:crafting_table", "block": {"name": "minecraft:crafting_table", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "always_unlocked", "ingredients": []}
+  }
+}

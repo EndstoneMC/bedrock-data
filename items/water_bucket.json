@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:water_bucket",
+    "id": 387,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.water_bucket",
+    "tags": [],
+    "components": {"minecraft:stacked_by_data": true, "minecraft:use_duration": 32}
+  }
+}

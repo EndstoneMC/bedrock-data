@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "paper_sulphur_recipeId",
+    "net_ids": {"crafting_table": 2766},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:gunpowder"}
+    ],
+    "results": [
+      {"item": "minecraft:firework_rocket", "count": 3, "user_data": {"Fireworks": {"Explosions": [], "Flight": true}}}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gunpowder"}
+      ]
+    }
+  }
+}

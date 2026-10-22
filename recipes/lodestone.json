@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:lodestone",
+    "net_ids": {"crafting_table": 325},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:chiseled_stone_bricks"},
+      "B": {"item": "minecraft:netherite_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:lodestone", "block": {"name": "minecraft:lodestone", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:netherite_ingot"}
+      ]
+    }
+  }
+}

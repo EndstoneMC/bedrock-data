@@ -1,0 +1,58 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:green_bundle",
+    "id": 261,
+    "version": "data_driven",
+    "component_based": true,
+    "max_stack_size": 1,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.green_bundle",
+    "tags": [],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 3,
+        "creative_group": "",
+        "damage": 0,
+        "enchantable_slot": "none",
+        "enchantable_value": 0,
+        "foil": false,
+        "frame_count": 1,
+        "hand_equipped": false,
+        "liquid_clipped": false,
+        "max_stack_size": 1,
+        "minecraft:icon": {
+          "textures": {"default": "bundle_green"}
+        },
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 0
+      },
+      "item_tags": [],
+      "minecraft:bundle_interaction": {"num_viewable_slots": 12},
+      "minecraft:max_stack_size": {"value": true},
+      "minecraft:storage_item": {
+        "allow_nested_storage_items": true,
+        "allowed_items": [],
+        "banned_items": [
+          {"name": "minecraft:shulker_box"},
+          {"name": "minecraft:undyed_shulker_box"}
+        ],
+        "max_slots": 64
+      },
+      "minecraft:storage_weight_limit": {"max_weight_limit": 64},
+      "minecraft:storage_weight_modifier": {"weight_in_storage_item": 4}
+    }
+  }
+}

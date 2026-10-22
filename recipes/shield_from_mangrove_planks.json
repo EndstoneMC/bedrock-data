@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:shield_from_mangrove_planks",
+    "net_ids": {"crafting_table": 1207},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "ABA",
+      "AAA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"},
+      "B": {"item": "minecraft:iron_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:shield"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

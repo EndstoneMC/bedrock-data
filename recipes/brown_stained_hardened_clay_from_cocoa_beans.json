@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:brown_stained_hardened_clay_from_cocoa_beans",
+    "net_ids": {"crafting_table": 225},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:hardened_clay"},
+      "B": {"item": "minecraft:cocoa_beans"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:brown_terracotta", "count": 8, "block": {"name": "minecraft:brown_terracotta", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:hardened_clay"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:spyglass",
+    "net_ids": {"crafting_table": 808},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A",
+      "B",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:amethyst_shard"},
+      "B": {"item": "minecraft:copper_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:spyglass"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:amethyst_shard"}
+      ]
+    }
+  }
+}

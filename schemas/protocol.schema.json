@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/protocol.schema.json",
+  "title": "protocol/<kind>/<name>.json, as protocol-docs publishes it",
+  "$defs": {
+    "packet": {
+      "type": "object",
+      "properties": {
+        "id": {"$ref": "defs.schema.json#/$defs/int32"},
+        "name": {"type": "string"},
+        "notes": {"type": "string"},
+        "fields": {"type": "array"}
+      },
+      "required": ["id", "name"],
+      "additionalProperties": true
+    },
+    "type": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"}
+      },
+      "required": ["name"],
+      "additionalProperties": true
+    },
+    "enum": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {"type": "string"},
+              "value": {"type": "integer"}
+            },
+            "required": ["name", "value"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["name", "values"],
+      "additionalProperties": true
+    }
+  }
+}

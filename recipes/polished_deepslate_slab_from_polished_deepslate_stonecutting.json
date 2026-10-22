@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_deepslate_slab_from_polished_deepslate_stonecutting",
+    "net_ids": {"stonecutter": 1121},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:polished_deepslate", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:polished_deepslate_slab", "count": 2, "block": {"name": "minecraft:polished_deepslate_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_deepslate"}
+      ]
+    }
+  }
+}

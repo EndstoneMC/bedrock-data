@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_chiseled_from_polished_blackstone",
+    "net_ids": {"stonecutter": 806},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:polished_blackstone"}
+    ],
+    "results": [
+      {"item": "minecraft:chiseled_polished_blackstone", "block": {"name": "minecraft:chiseled_polished_blackstone", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_blackstone"}
+      ]
+    }
+  }
+}

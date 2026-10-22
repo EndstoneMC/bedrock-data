@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_resin_brick_wall",
+    "net_ids": {"stonecutter": 41},
+    "type": "ShapelessRecipe",
+    "priority": 3,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:resin_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:resin_brick_wall", "block": {"name": "minecraft:resin_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:resin_bricks"}
+      ]
+    }
+  }
+}

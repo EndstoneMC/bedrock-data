@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "lines_purpur_recipeId",
+    "net_ids": {"crafting_table": 2765},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:purpur_slab", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:purpur_pillar", "block": {"name": "minecraft:purpur_pillar", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:purpur_slab", "data": 0}
+      ]
+    }
+  }
+}

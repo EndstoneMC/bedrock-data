@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:soul_campfire_from_soul_sand_and_stripped_oak_log",
+    "net_ids": {"crafting_table": 1328},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      " A ",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:soul_sand"},
+      "C": {"item": "minecraft:stripped_oak_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:soul_campfire"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

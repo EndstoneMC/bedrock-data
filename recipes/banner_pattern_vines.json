@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:banner_pattern_vines",
+    "net_ids": {"crafting_table": 982},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:vine"}
+    ],
+    "results": [
+      {"item": "minecraft:bordure_indented_banner_pattern"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:vine"}
+      ]
+    }
+  }
+}

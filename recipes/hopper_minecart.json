@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:hopper_minecart",
+    "net_ids": {"crafting_table": 559},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:hopper"},
+      {"item": "minecraft:minecart"}
+    ],
+    "results": [
+      {"item": "minecraft:hopper_minecart"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:minecart"}
+      ]
+    }
+  }
+}

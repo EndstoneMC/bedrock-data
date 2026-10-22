@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:locator_map",
+    "net_ids": {"crafting_table": 853},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:paper"},
+      "B": {"item": "minecraft:compass"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:empty_map", "data": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:compass"}
+      ]
+    }
+  }
+}

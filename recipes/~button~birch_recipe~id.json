@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "ButtonBirch_recipeId",
+    "net_ids": {"crafting_table": 2711},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:birch_planks", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:birch_button", "block": {"name": "minecraft:birch_button", "states": {"button_pressed_bit": false, "facing_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:birch_planks", "data": 0}
+      ]
+    }
+  }
+}

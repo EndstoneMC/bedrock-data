@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:waxed_weathered_chiseled_copper_from_honeycomb",
+    "net_ids": {"crafting_table": 359},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:weathered_chiseled_copper"},
+      {"item": "minecraft:honeycomb"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_weathered_chiseled_copper", "block": {"name": "minecraft:waxed_weathered_chiseled_copper", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:weathered_chiseled_copper"}
+      ]
+    }
+  }
+}

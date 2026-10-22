@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:iron_bars",
+    "net_ids": {"crafting_table": 1191},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:iron_bars", "count": 16, "block": {"name": "minecraft:iron_bars", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_ingot"}
+      ]
+    }
+  }
+}

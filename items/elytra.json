@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:elytra",
+    "id": 597,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 432,
+    "damageable": true,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.elytra",
+    "tags": ["minecraft:is_armor"],
+    "components": {"minecraft:max_damage": 432, "minecraft:max_stack_size": 1}
+  }
+}

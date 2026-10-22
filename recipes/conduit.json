@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:conduit",
+    "net_ids": {"crafting_table": 756},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:nautilus_shell"},
+      "B": {"item": "minecraft:heart_of_the_sea"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:conduit", "block": {"name": "minecraft:conduit", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:nautilus_shell"},
+        {"item": "minecraft:heart_of_the_sea"}
+      ]
+    }
+  }
+}

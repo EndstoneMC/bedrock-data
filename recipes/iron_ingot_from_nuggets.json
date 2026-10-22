@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:iron_ingot_from_nuggets",
+    "net_ids": {"crafting_table": 813},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_nugget"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:iron_ingot"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_nugget"}
+      ]
+    }
+  }
+}

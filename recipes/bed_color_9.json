@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bed_color_9",
+    "net_ids": {"crafting_table": 2380},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:pink_wool", "data": 0},
+      "B": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bed", "data": 6}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:pink_wool", "data": 0},
+        {"item": "minecraft:pink_dye"}
+      ]
+    }
+  }
+}

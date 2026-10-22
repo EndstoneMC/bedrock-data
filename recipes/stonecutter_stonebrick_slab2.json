@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_stonebrick_slab2",
+    "net_ids": {"stonecutter": 28},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:stone_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:stone_brick_slab", "count": 2, "block": {"name": "minecraft:stone_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone_bricks"}
+      ]
+    }
+  }
+}

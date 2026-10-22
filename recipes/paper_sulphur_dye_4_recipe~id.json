@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "paper_sulphur_dye_4_recipeId",
+    "net_ids": {"crafting_table": 2797},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:gunpowder"},
+      {"item": "minecraft:lapis_lazuli"}
+    ],
+    "results": [
+      {"item": "minecraft:firework_star", "data": 4, "user_data": {"FireworksItem": {"FireworkColor": {"$byte_array": [4]}, "FireworkFade": {"$byte_array": []}, "FireworkFlicker": false, "FireworkTrail": false, "FireworkType": false}, "customColor": -12827478}}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

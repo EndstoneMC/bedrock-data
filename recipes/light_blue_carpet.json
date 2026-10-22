@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:light_blue_carpet",
+    "net_ids": {"crafting_table": 253},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:light_blue_wool"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:light_blue_carpet", "count": 3, "block": {"name": "minecraft:light_blue_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:light_blue_wool"}
+      ]
+    }
+  }
+}

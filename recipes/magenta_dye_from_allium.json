@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:magenta_dye_from_allium",
+    "net_ids": {"crafting_table": 491},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:allium"}
+    ],
+    "results": [
+      {"item": "minecraft:magenta_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:allium"}
+      ]
+    }
+  }
+}

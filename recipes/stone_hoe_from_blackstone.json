@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stone_hoe_from_blackstone",
+    "net_ids": {"crafting_table": 1246},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AA",
+      " B",
+      " B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:blackstone"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stone_hoe"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:string_to_wool",
+    "net_ids": {"crafting_table": 232},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:string"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:white_wool", "block": {"name": "minecraft:white_wool", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:string"}
+      ]
+    }
+  }
+}

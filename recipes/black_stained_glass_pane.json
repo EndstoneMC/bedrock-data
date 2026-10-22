@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:black_stained_glass_pane",
+    "net_ids": {"crafting_table": 545},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:black_stained_glass"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:black_stained_glass_pane", "count": 16, "block": {"name": "minecraft:black_stained_glass_pane", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:black_stained_glass"}
+      ]
+    }
+  }
+}

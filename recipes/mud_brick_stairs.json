@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mud_brick_stairs",
+    "net_ids": {"crafting_table": 1087},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mud_bricks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:mud_brick_stairs", "count": 4, "block": {"name": "minecraft:mud_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mud_bricks"}
+      ]
+    }
+  }
+}

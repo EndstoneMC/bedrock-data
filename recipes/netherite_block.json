@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:netherite_block",
+    "net_ids": {"crafting_table": 707},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:netherite_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:netherite_block", "block": {"name": "minecraft:netherite_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:netherite_ingot"}
+      ]
+    }
+  }
+}

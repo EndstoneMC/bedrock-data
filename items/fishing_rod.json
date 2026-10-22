@@ -1,0 +1,49 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:fishing_rod",
+    "id": 418,
+    "version": "none",
+    "component_based": true,
+    "max_stack_size": 1,
+    "max_damage": 384,
+    "damageable": true,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 1,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 300,
+    "description_id": "item.fishing_rod",
+    "tags": [],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 3,
+        "creative_group": "",
+        "damage": 0,
+        "enchantable_slot": "none",
+        "enchantable_value": 0,
+        "foil": false,
+        "frame_count": 2,
+        "hand_equipped": false,
+        "liquid_clipped": false,
+        "max_stack_size": 1,
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 0
+      },
+      "item_tags": [],
+      "minecraft:durability": {
+        "damage_chance": {"max": 100, "min": 100},
+        "max_durability": 384
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": {"$float": 0}
+      }
+    }
+  }
+}

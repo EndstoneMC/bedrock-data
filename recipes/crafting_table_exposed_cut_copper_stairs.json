@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crafting_table_exposed_cut_copper_stairs",
+    "net_ids": {"crafting_table": 802},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:exposed_cut_copper"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:exposed_cut_copper_stairs", "count": 4, "block": {"name": "minecraft:exposed_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:exposed_cut_copper"}
+      ]
+    }
+  }
+}

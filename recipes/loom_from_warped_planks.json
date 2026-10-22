@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:loom_from_warped_planks",
+    "net_ids": {"crafting_table": 1278},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AA",
+      "BB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:string"},
+      "B": {"item": "minecraft:warped_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:loom", "block": {"name": "minecraft:loom", "states": {"direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

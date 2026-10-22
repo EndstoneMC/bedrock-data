@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:wooden_sword_from_warped_planks",
+    "net_ids": {"crafting_table": 1282},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "A",
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:warped_planks"},
+      "B": {"item": "minecraft:stick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:wooden_sword"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

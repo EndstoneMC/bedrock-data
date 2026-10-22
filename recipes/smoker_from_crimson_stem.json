@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:smoker_from_crimson_stem",
+    "net_ids": {"crafting_table": 1269},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      " A ",
+      "ABA",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:crimson_stem"},
+      "B": {"item": "minecraft:furnace"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:smoker", "block": {"name": "minecraft:smoker", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

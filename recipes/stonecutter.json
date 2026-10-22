@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter",
+    "net_ids": {"crafting_table": 913},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"},
+      "B": {"item": "minecraft:stone", "descriptor": "complex_alias", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stonecutter_block", "block": {"name": "minecraft:stonecutter_block", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone", "descriptor": "complex_alias", "data": 0}
+      ]
+    }
+  }
+}

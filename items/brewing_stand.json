@@ -1,0 +1,44 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:brewing_stand",
+    "id": 458,
+    "version": "none",
+    "component_based": true,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.brewing_stand",
+    "tags": [],
+    "components": {
+      "item_properties": {
+        "allow_off_hand": false,
+        "can_destroy_in_creative": true,
+        "creative_category": 4,
+        "creative_group": "",
+        "damage": 0,
+        "enchantable_slot": "none",
+        "enchantable_value": 0,
+        "foil": false,
+        "frame_count": 1,
+        "hand_equipped": false,
+        "liquid_clipped": false,
+        "max_stack_size": 64,
+        "mining_speed": {"$float": 1},
+        "should_despawn": true,
+        "stacked_by_data": false,
+        "use_animation": 0,
+        "use_duration": 0
+      },
+      "item_tags": [],
+      "minecraft:block_placer": {"block": "minecraft:brewing_stand", "canUseBlockAsIcon": true, "use_on": []},
+      "minecraft:publisher_on_use_on": {"autoSucceedOnClient": false}
+    }
+  }
+}

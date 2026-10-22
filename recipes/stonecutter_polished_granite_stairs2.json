@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_polished_granite_stairs2",
+    "net_ids": {"stonecutter": 53},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:polished_granite"}
+    ],
+    "results": [
+      {"item": "minecraft:polished_granite_stairs", "block": {"name": "minecraft:polished_granite_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_granite"}
+      ]
+    }
+  }
+}

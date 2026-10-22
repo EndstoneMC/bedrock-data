@@ -1,0 +1,43 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:element_82",
+    "states": {},
+    "default_state": {},
+    "name_hash": "e9d471ea71392ef9",
+    "data": 0,
+    "destroy_speed": 0,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 15,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "is_solid": true,
+    "map_color": "#b2aa8cff",
+    "full_support_faces": 63,
+    "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [[0, 0, 0, 1, 1, 1]],
+    "outline": [0, 0, 0, 1, 1, 1],
+    "visual_shape": [0, 0, 0, 1, 1, 1],
+    "ui_shape": [0, 0, 0, 1, 1, 1],
+    "liquid_clip_shape": [0, 0, 0, 1, 1, 1],
+    "translation_key": "tile.element.pb.name",
+    "block_id": 348,
+    "thickness": 0,
+    "translucency": 0,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 1,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {}, "network_id": 648098082}
+    ]
+  }
+}

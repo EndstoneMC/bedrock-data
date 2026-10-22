@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:polished_andesite_double_slab",
+    "id": -919,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.polished_andesite_double_slab",
+    "tags": [],
+    "components": {"minecraft:block": "minecraft:polished_andesite_double_slab", "minecraft:stacked_by_data": true}
+  }
+}

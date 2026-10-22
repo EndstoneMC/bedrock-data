@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_stonebrick_stairs",
+    "net_ids": {"stonecutter": 697},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:stone", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:stone_brick_stairs", "block": {"name": "minecraft:stone_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stone", "data": 0}
+      ]
+    }
+  }
+}

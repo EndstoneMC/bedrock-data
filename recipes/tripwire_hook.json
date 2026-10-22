@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:tripwire_hook",
+    "net_ids": {"crafting_table": 793},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "A",
+      "B",
+      "C"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"},
+      "B": {"item": "minecraft:stick"},
+      "C": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:tripwire_hook", "count": 2, "block": {"name": "minecraft:tripwire_hook", "states": {"attached_bit": false, "direction": 0, "powered_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:string"}
+      ]
+    }
+  }
+}

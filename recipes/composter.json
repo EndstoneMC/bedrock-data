@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:composter",
+    "net_ids": {"crafting_table": 676},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "A A",
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:wooden_slabs"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:composter", "block": {"name": "minecraft:composter", "states": {"composter_fill_level": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"tag": "minecraft:wooden_slabs"}
+      ]
+    }
+  }
+}

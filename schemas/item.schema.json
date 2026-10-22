@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/item.schema.json",
+  "title": "items/<stem>.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "item": {
+      "type": "object",
+      "properties": {
+        "identifier": {"$ref": "defs.schema.json#/$defs/identifier"},
+        "id": {"$ref": "defs.schema.json#/$defs/int32"},
+        "version": {"enum": ["legacy", "data_driven", "none"]},
+        "component_based": {"type": "boolean"},
+        "max_stack_size": {"$ref": "defs.schema.json#/$defs/int32"},
+        "max_damage": {"$ref": "defs.schema.json#/$defs/int32"},
+        "damageable": {"type": "boolean"},
+        "attack_damage": {"$ref": "defs.schema.json#/$defs/int32"},
+        "armor_value": {"$ref": "defs.schema.json#/$defs/int32"},
+        "enchant_value": {"$ref": "defs.schema.json#/$defs/int32"},
+        "toughness_value": {"$ref": "defs.schema.json#/$defs/int32"},
+        "furnace_xp_multiplier": {"type": "number"},
+        "furnace_burn_duration": {"$ref": "defs.schema.json#/$defs/int32"},
+        "description_id": {"type": "string"},
+        "tags": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "components": {"$ref": "defs.schema.json#/$defs/nbt"}
+      },
+      "required": ["identifier", "id", "version", "component_based", "max_stack_size", "max_damage", "damageable", "attack_damage", "armor_value", "enchant_value", "toughness_value", "furnace_xp_multiplier", "tags"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["format_version", "item"],
+  "additionalProperties": false
+}

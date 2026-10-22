@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:chiseled_nether_bricks",
+    "net_ids": {"crafting_table": 436},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:nether_brick_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:chiseled_nether_bricks", "block": {"name": "minecraft:chiseled_nether_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:nether_brick_slab"}
+      ]
+    }
+  }
+}

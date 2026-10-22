@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:diamond_block",
+    "net_ids": {"crafting_table": 1107},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:diamond"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:diamond_block", "block": {"name": "minecraft:diamond_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:diamond"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_smooth_red_sanddouble_stone_slab",
+    "net_ids": {"stonecutter": 322},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:smooth_red_sandstone"}
+    ],
+    "results": [
+      {"item": "minecraft:smooth_red_sandstone_slab", "count": 2, "block": {"name": "minecraft:smooth_red_sandstone_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:smooth_red_sandstone"}
+      ]
+    }
+  }
+}

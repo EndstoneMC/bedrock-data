@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:netherite_hoe",
+    "id": 644,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 2031,
+    "damageable": true,
+    "attack_damage": 6,
+    "armor_value": 0,
+    "enchant_value": 15,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.netherite_hoe",
+    "tags": ["minecraft:digger", "minecraft:is_hoe", "minecraft:is_tool", "minecraft:netherite_tier"],
+    "components": {"minecraft:max_damage": 2031, "minecraft:max_stack_size": 1}
+  }
+}

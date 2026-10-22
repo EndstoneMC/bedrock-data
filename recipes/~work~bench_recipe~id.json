@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:WorkBench_recipeId",
+    "net_ids": {"crafting_table": 1111},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:crafting_table", "block": {"name": "minecraft:crafting_table", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "always_unlocked", "ingredients": []}
+  }
+}

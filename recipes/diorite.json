@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:diorite",
+    "net_ids": {"crafting_table": 200},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AB",
+      "BA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cobblestone"},
+      "B": {"item": "minecraft:quartz"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:diorite", "count": 2, "block": {"name": "minecraft:diorite", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:quartz"}
+      ]
+    }
+  }
+}

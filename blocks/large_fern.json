@@ -1,0 +1,39 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:large_fern",
+    "states": {"upper_block_bit": [false, true]},
+    "default_state": {"upper_block_bit": false},
+    "name_hash": "b5c7bcd01ddb1327",
+    "destroy_speed": 0,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 60,
+    "burn_odds": 100,
+    "lava_flammable": true,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "popped", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#007c00ff",
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.double_plant.fern.name",
+    "block_id": 1120,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "grass",
+    "material_type": 8,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": ["plant"],
+    "permutations": [
+      {"states": {"upper_block_bit": false}, "network_id": -1206782254, "data": 0, "outline": [0.15, 0, 0.15, 0.54999995, 1, 0.54999995], "visual_shape": [0.3, 0, 0.3, 0.7, 1, 0.7], "ui_shape": [0.3, 0, 0.3, 0.7, 1, 0.7]},
+      {"states": {"upper_block_bit": true}, "network_id": -151475683, "data": 1, "outline": [0.25, 0, 0.19, 0.65, 0.6, 0.59], "visual_shape": [0.3, 0, 0.3, 0.7, 0.6, 0.7], "ui_shape": [0.3, 0, 0.3, 0.7, 0.6, 0.7]}
+    ]
+  }
+}

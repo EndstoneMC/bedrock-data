@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:golden_boots",
+    "net_ids": {"crafting_table": 979},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:golden_boots"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_ingot"}
+      ]
+    }
+  }
+}

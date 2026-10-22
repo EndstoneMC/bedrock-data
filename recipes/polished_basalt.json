@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_basalt",
+    "net_ids": {"crafting_table": 904},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:basalt"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_basalt", "count": 4, "block": {"name": "minecraft:polished_basalt", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:basalt"}
+      ]
+    }
+  }
+}

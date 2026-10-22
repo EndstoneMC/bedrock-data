@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:map",
+    "net_ids": {"crafting_table": 830},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:paper"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:empty_map"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:paper"}
+      ]
+    }
+  }
+}

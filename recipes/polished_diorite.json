@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_diorite",
+    "net_ids": {"crafting_table": 82},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:diorite"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_diorite", "count": 4, "block": {"name": "minecraft:polished_diorite", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:diorite"}
+      ]
+    }
+  }
+}

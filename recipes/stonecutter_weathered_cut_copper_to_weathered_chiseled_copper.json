@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_weathered_cut_copper_to_weathered_chiseled_copper",
+    "net_ids": {"stonecutter": 437},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:weathered_cut_copper"}
+    ],
+    "results": [
+      {"item": "minecraft:weathered_chiseled_copper", "block": {"name": "minecraft:weathered_chiseled_copper", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:weathered_cut_copper"}
+      ]
+    }
+  }
+}

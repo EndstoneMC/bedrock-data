@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:campfire_from_charcoal",
+    "net_ids": {"crafting_table": 1356},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:charcoal"},
+      "C": {"item": "minecraft:log", "descriptor": "complex_alias", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:campfire"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

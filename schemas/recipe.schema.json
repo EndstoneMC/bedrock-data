@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/recipe.schema.json",
+  "title": "recipes/<id>.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "recipe": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "identifier": {"type": "string"},
+            "net_ids": {
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {"$ref": "defs.schema.json#/$defs/int32"}
+            },
+            "type": {"type": "string"},
+            "uuid": {"type": "string", "format": "uuid"},
+            "priority": {"$ref": "defs.schema.json#/$defs/int32"},
+            "pattern": {
+              "type": "array",
+              "items": {"type": "string", "pattern": "^[A-Z ]{1,3}$"},
+              "minItems": 1,
+              "maxItems": 3
+            },
+            "key": {
+              "type": "object",
+              "propertyNames": {"pattern": "^[A-Z]$"},
+              "additionalProperties": {"$ref": "defs.schema.json#/$defs/ingredient"}
+            },
+            "assume_symmetry": {"type": "boolean"},
+            "results": {
+              "type": "array",
+              "items": {"$ref": "defs.schema.json#/$defs/item_stack"}
+            },
+            "unlock": {
+              "type": "object",
+              "properties": {
+                "context": {"enum": ["none", "always_unlocked", "player_in_water", "player_has_many_items"]},
+                "ingredients": {
+                  "type": "array",
+                  "items": {"$ref": "defs.schema.json#/$defs/ingredient"}
+                }
+              },
+              "required": ["context", "ingredients"],
+              "additionalProperties": false
+            }
+          },
+          "required": ["identifier", "net_ids", "type", "priority", "pattern", "key", "assume_symmetry", "results", "unlock"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "identifier": {"type": "string"},
+            "net_ids": {
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {"$ref": "defs.schema.json#/$defs/int32"}
+            },
+            "type": {"type": "string"},
+            "uuid": {"type": "string", "format": "uuid"},
+            "priority": {"$ref": "defs.schema.json#/$defs/int32"},
+            "width": {"$ref": "defs.schema.json#/$defs/int32"},
+            "height": {"$ref": "defs.schema.json#/$defs/int32"},
+            "ingredients": {
+              "type": "array",
+              "items": {"$ref": "defs.schema.json#/$defs/ingredient"}
+            },
+            "results": {
+              "type": "array",
+              "items": {"$ref": "defs.schema.json#/$defs/item_stack"}
+            },
+            "unlock": {
+              "type": "object",
+              "properties": {
+                "context": {"enum": ["none", "always_unlocked", "player_in_water", "player_has_many_items"]},
+                "ingredients": {
+                  "type": "array",
+                  "items": {"$ref": "defs.schema.json#/$defs/ingredient"}
+                }
+              },
+              "required": ["context", "ingredients"],
+              "additionalProperties": false
+            }
+          },
+          "required": ["identifier", "net_ids", "type", "priority", "width", "height", "ingredients", "results", "unlock"],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "required": ["format_version", "recipe"],
+  "additionalProperties": false
+}

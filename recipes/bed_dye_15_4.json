@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bed_dye_15_4",
+    "net_ids": {"crafting_table": 2470},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:bed", "data": 11},
+      {"item": "minecraft:bone_meal"}
+    ],
+    "results": [
+      {"item": "minecraft:bed"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

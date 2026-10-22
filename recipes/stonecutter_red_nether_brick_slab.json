@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_red_nether_brick_slab",
+    "net_ids": {"stonecutter": 102},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:red_nether_brick"}
+    ],
+    "results": [
+      {"item": "minecraft:red_nether_brick_slab", "count": 2, "block": {"name": "minecraft:red_nether_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:red_nether_brick"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mangrove_planks_from_stripped_log",
+    "net_ids": {"crafting_table": 839},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_mangrove_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:mangrove_planks", "count": 4, "block": {"name": "minecraft:mangrove_planks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_mangrove_log"}
+      ]
+    }
+  }
+}

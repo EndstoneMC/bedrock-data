@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mud_bricks",
+    "net_ids": {"crafting_table": 1131},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:packed_mud"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:mud_bricks", "count": 4, "block": {"name": "minecraft:mud_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:packed_mud"}
+      ]
+    }
+  }
+}

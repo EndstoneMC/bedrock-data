@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_tuff_bricks_to_chiseled_tuff_bricks",
+    "net_ids": {"stonecutter": 364},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:tuff_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:chiseled_tuff_bricks", "block": {"name": "minecraft:chiseled_tuff_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:tuff_bricks"}
+      ]
+    }
+  }
+}

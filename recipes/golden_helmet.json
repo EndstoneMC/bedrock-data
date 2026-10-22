@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:golden_helmet",
+    "net_ids": {"crafting_table": 897},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:golden_helmet"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:gold_ingot"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:suspicious_stew_from_cornflower",
+    "net_ids": {"crafting_table": 507},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:brown_mushroom"},
+      {"item": "minecraft:red_mushroom"},
+      {"item": "minecraft:bowl"},
+      {"item": "minecraft:cornflower"}
+    ],
+    "results": [
+      {"item": "minecraft:suspicious_stew", "data": 1}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

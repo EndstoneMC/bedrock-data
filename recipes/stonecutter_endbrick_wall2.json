@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_endbrick_wall2",
+    "net_ids": {"stonecutter": 284},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:end_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:end_stone_brick_wall", "block": {"name": "minecraft:end_stone_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:end_bricks"}
+      ]
+    }
+  }
+}

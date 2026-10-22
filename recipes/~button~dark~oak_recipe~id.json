@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "ButtonDarkOak_recipeId",
+    "net_ids": {"crafting_table": 2713},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:dark_oak_planks", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dark_oak_button", "block": {"name": "minecraft:dark_oak_button", "states": {"button_pressed_bit": false, "facing_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:dark_oak_planks", "data": 0}
+      ]
+    }
+  }
+}

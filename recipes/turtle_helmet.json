@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:turtle_helmet",
+    "net_ids": {"crafting_table": 949},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "A A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:turtle_scute"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:turtle_helmet"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:turtle_scute"}
+      ]
+    }
+  }
+}

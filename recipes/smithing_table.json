@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:smithing_table",
+    "net_ids": {"crafting_table": 837},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "AA",
+      "BB",
+      "BB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"},
+      "B": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:smithing_table", "block": {"name": "minecraft:smithing_table", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_ingot"}
+      ]
+    }
+  }
+}

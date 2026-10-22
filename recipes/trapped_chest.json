@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:trapped_chest",
+    "net_ids": {"crafting_table": 765},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chest"},
+      {"item": "minecraft:tripwire_hook"}
+    ],
+    "results": [
+      {"item": "minecraft:trapped_chest", "block": {"name": "minecraft:trapped_chest", "states": {"minecraft:cardinal_direction": "north"}}, "block_data": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:tripwire_hook"}
+      ]
+    }
+  }
+}

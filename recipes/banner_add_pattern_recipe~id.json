@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "banner_add_pattern_recipeId",
+    "net_ids": {"crafting_table": 2851},
+    "type": "BannerAddPatternRecipe",
+    "uuid": "d81aaeaf-e172-4440-9225-868df030d27b",
+    "priority": 0,
+    "width": 0,
+    "height": 0,
+    "ingredients": [],
+    "results": [],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

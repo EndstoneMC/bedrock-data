@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:exposed_chiseled_copper",
+    "net_ids": {"crafting_table": 482},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:exposed_cut_copper_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:exposed_chiseled_copper", "block": {"name": "minecraft:exposed_chiseled_copper", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:exposed_cut_copper_slab"}
+      ]
+    }
+  }
+}

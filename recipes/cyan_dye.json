@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cyan_dye",
+    "net_ids": {"crafting_table": 1110},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:blue_dye", "data": 0},
+      {"item": "minecraft:green_dye", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:cyan_dye", "count": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blue_dye", "data": 0},
+        {"item": "minecraft:green_dye", "data": 0}
+      ]
+    }
+  }
+}

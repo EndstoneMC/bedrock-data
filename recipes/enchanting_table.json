@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:enchanting_table",
+    "net_ids": {"crafting_table": 1016},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "BCB",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:book"},
+      "B": {"item": "minecraft:diamond"},
+      "C": {"item": "minecraft:obsidian"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:enchanting_table", "block": {"name": "minecraft:enchanting_table", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:obsidian"}
+      ]
+    }
+  }
+}

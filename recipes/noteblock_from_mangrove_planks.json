@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:noteblock_from_mangrove_planks",
+    "net_ids": {"crafting_table": 1229},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"},
+      "B": {"item": "minecraft:redstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:noteblock", "block": {"name": "minecraft:noteblock", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

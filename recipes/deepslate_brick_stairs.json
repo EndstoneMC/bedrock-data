@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:deepslate_brick_stairs",
+    "net_ids": {"crafting_table": 885},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A  ",
+      "AA ",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:deepslate_bricks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:deepslate_brick_stairs", "count": 4, "block": {"name": "minecraft:deepslate_brick_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:deepslate_bricks"}
+      ]
+    }
+  }
+}

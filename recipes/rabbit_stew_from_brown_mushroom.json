@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:rabbit_stew_from_brown_mushroom",
+    "net_ids": {"crafting_table": 690},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 3,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:bowl"},
+      {"item": "minecraft:baked_potato"},
+      {"item": "minecraft:carrot"},
+      {"item": "minecraft:brown_mushroom"},
+      {"item": "minecraft:cooked_rabbit"}
+    ],
+    "results": [
+      {"item": "minecraft:rabbit_stew"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cooked_rabbit"}
+      ]
+    }
+  }
+}

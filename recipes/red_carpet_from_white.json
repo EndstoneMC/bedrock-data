@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:red_carpet_from_white",
+    "net_ids": {"crafting_table": 163},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:white_carpet"},
+      "B": {"item": "minecraft:red_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:red_carpet", "count": 8, "block": {"name": "minecraft:red_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:white_carpet"},
+        {"item": "minecraft:red_dye"}
+      ]
+    }
+  }
+}

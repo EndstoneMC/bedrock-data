@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:orange_dye_from_orange_tulip",
+    "net_ids": {"crafting_table": 506},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:orange_tulip"}
+    ],
+    "results": [
+      {"item": "minecraft:orange_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:orange_tulip"}
+      ]
+    }
+  }
+}

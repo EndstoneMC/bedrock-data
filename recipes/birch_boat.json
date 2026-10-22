@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:birch_boat",
+    "net_ids": {"crafting_table": 79},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:birch_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:birch_boat"}
+    ],
+    "unlock": {"context": "player_in_water", "ingredients": []}
+  }
+}

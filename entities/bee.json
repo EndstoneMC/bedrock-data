@@ -1,0 +1,13 @@
+{
+  "format_version": "1.0.0",
+  "entity": {
+    "identifier": "minecraft:bee",
+    "rid": 122,
+    "bid": "",
+    "has_spawn_egg": true,
+    "summonable": true,
+    "properties": {
+      "minecraft:has_nectar": {"type": "bool"}
+    }
+  }
+}

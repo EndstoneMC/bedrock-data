@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:anvil",
+    "net_ids": {"crafting_table": 1078},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      " B ",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_block"},
+      "B": {"item": "minecraft:iron_ingot"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:anvil", "block": {"name": "minecraft:anvil", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_block"}
+      ]
+    }
+  }
+}

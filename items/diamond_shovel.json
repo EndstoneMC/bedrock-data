@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:diamond_shovel",
+    "id": 341,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 1561,
+    "damageable": true,
+    "attack_damage": 4,
+    "armor_value": 0,
+    "enchant_value": 10,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.diamond_shovel",
+    "tags": ["minecraft:digger", "minecraft:is_shovel", "minecraft:is_tool", "minecraft:diamond_tier", "minecraft:transformable_items"],
+    "components": {"minecraft:max_damage": 1561, "minecraft:max_stack_size": 1}
+  }
+}

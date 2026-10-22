@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:acacia_boat",
+    "net_ids": {"crafting_table": 241},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:acacia_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:acacia_boat"}
+    ],
+    "unlock": {"context": "player_in_water", "ingredients": []}
+  }
+}

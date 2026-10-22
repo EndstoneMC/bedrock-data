@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:DaylightDetector_recipeId",
+    "net_ids": {"crafting_table": 796},
+    "type": "ShapedRecipe",
+    "priority": -1,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:glass"},
+      "B": {"item": "minecraft:quartz"},
+      "C": {"tag": "minecraft:wooden_slabs"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:daylight_detector", "block": {"name": "minecraft:daylight_detector", "states": {"redstone_signal": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:quartz"}
+      ]
+    }
+  }
+}

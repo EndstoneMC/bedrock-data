@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stripped_warped_hyphae",
+    "net_ids": {"crafting_table": 630},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_warped_stem"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:stripped_warped_hyphae", "count": 3, "block": {"name": "minecraft:stripped_warped_hyphae", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_warped_stem"}
+      ]
+    }
+  }
+}

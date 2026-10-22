@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:acacia_chest_boat",
+    "net_ids": {"crafting_table": 987},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:chest"},
+      {"item": "minecraft:acacia_boat", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:acacia_chest_boat"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:acacia_boat", "data": 0}
+      ]
+    }
+  }
+}

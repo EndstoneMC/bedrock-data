@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "upgrading_cartography_recipeId",
+    "net_ids": {"cartography_table": 2860},
+    "type": "MapUpgradingRecipe",
+    "uuid": "98c84b38-1085-46bd-b1ce-dd38c159e6cc",
+    "priority": 0,
+    "width": 0,
+    "height": 0,
+    "ingredients": [],
+    "results": [],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_tuff_to_tuff_bricks",
+    "net_ids": {"stonecutter": 435},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:tuff"}
+    ],
+    "results": [
+      {"item": "minecraft:tuff_bricks", "block": {"name": "minecraft:tuff_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:tuff"}
+      ]
+    }
+  }
+}

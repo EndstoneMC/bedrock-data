@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:soul_campfire_from_crimson_stem2",
+    "net_ids": {"crafting_table": 1281},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      " A ",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:soul_sand"},
+      "C": {"item": "minecraft:crimson_stem"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:soul_campfire"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

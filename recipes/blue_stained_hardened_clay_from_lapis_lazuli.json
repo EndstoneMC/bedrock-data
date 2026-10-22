@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:blue_stained_hardened_clay_from_lapis_lazuli",
+    "net_ids": {"crafting_table": 224},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:hardened_clay"},
+      "B": {"item": "minecraft:lapis_lazuli"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:blue_terracotta", "count": 8, "block": {"name": "minecraft:blue_terracotta", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:hardened_clay"}
+      ]
+    }
+  }
+}

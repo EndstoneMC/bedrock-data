@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_purpur_lines",
+    "net_ids": {"stonecutter": 92},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:purpur_block", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:purpur_pillar", "block": {"name": "minecraft:purpur_pillar", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:purpur_block", "data": 0}
+      ]
+    }
+  }
+}

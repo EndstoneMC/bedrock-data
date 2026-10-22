@@ -1,0 +1,37 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:bread",
+    "id": 283,
+    "version": "legacy",
+    "component_based": false,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.bread",
+    "tags": ["minecraft:is_food"],
+    "components": {
+      "minecraft:food": {
+        "can_always_eat": false,
+        "cooldown_time": 0,
+        "cooldown_type": "",
+        "nutrition": 5,
+        "on_use_action": -1,
+        "on_use_range": [
+          {"$float": 8},
+          {"$float": 8},
+          {"$float": 8}
+        ],
+        "saturation_modifier": 0.6,
+        "using_converts_to": ""
+      },
+      "minecraft:use_duration": 32
+    }
+  }
+}

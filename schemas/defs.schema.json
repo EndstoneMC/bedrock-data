@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/defs.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "format_version": {"type": "string", "pattern": "^1\\.\\d+\\.\\d+$", "description": "Spec version (SemVer); this schema set covers major 1."},
+    "identifier": {"type": "string", "pattern": "^[A-Za-z0-9_.\\-]+:[^\\s]+$"},
+    "int32": {"type": "integer", "minimum": -2147483648, "maximum": 2147483647},
+    "u64_hex": {"type": "string", "pattern": "^[0-9a-f]{16}$", "description": "64-bit unsigned value, 16 lowercase hex digits."},
+    "i64_dec": {"type": "string", "pattern": "^-?(0|[1-9]\\d{0,18})$", "description": "64-bit signed value as a decimal string."},
+    "color": {"type": "string", "pattern": "^#[0-9a-f]{8}$", "description": "#rrggbbaa"},
+    "state_value": {"type": ["boolean", "integer", "string"]},
+    "states": {
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/state_value"}
+    },
+    "block_ref": {
+      "type": "object",
+      "properties": {
+        "name": {"$ref": "#/$defs/identifier"},
+        "states": {"$ref": "#/$defs/states"}
+      },
+      "required": ["name", "states"],
+      "additionalProperties": false
+    },
+    "box": {
+      "type": "array",
+      "items": {"type": "number"},
+      "minItems": 6,
+      "maxItems": 6,
+      "description": "[min_x, min_y, min_z, max_x, max_y, max_z] in blocks"
+    },
+    "nbt": {
+      "description": "Typed NBT: $-wrapped scalars and arrays, compounds as objects.",
+      "anyOf": [
+        {"type": ["boolean", "integer", "string"]},
+        {
+          "type": "number",
+          "not": {"type": "integer"}
+        },
+        {
+          "type": "array",
+          "items": {"$ref": "#/$defs/nbt"}
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$byte": {
+              "type": "integer",
+              "minimum": -128,
+              "maximum": 127,
+              "not": {"enum": [0, 1]}
+            }
+          },
+          "required": ["$byte"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$short": {"type": "integer", "minimum": -32768, "maximum": 32767}
+          },
+          "required": ["$short"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$long": {"$ref": "#/$defs/i64_dec"}
+          },
+          "required": ["$long"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$float": {"type": "integer"}
+          },
+          "required": ["$float"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$double": {"type": "number"}
+          },
+          "required": ["$double"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$byte_array": {
+              "type": "array",
+              "items": {"type": "integer", "minimum": -128, "maximum": 127}
+            }
+          },
+          "required": ["$byte_array"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$int_array": {
+              "type": "array",
+              "items": {"$ref": "#/$defs/int32"}
+            }
+          },
+          "required": ["$int_array"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "propertyNames": {
+            "not": {"pattern": "^\\$"}
+          },
+          "additionalProperties": {"$ref": "#/$defs/nbt"}
+        }
+      ]
+    },
+    "ingredient": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "item": {"type": "string"},
+            "descriptor": {"const": "complex_alias"},
+            "data": {"$ref": "#/$defs/int32"},
+            "count": {"$ref": "#/$defs/int32"}
+          },
+          "required": ["item"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tag": {"type": "string"},
+            "data": {"$ref": "#/$defs/int32"},
+            "count": {"$ref": "#/$defs/int32"}
+          },
+          "required": ["tag"],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "item_stack": {
+      "type": "object",
+      "properties": {
+        "item": {"type": "string"},
+        "count": {"$ref": "#/$defs/int32"},
+        "data": {"$ref": "#/$defs/int32"},
+        "block": {"$ref": "#/$defs/block_ref"},
+        "block_data": {"$ref": "#/$defs/int32"},
+        "user_data": {"$ref": "#/$defs/nbt"}
+      },
+      "required": ["item"],
+      "additionalProperties": false
+    }
+  }
+}

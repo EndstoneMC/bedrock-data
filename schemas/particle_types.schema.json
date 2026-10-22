@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/particle_types.schema.json",
+  "title": "particle_types.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "particle_types": {
+      "type": "object",
+      "additionalProperties": {"$ref": "defs.schema.json#/$defs/int32"}
+    }
+  },
+  "required": ["format_version", "particle_types"],
+  "additionalProperties": false
+}

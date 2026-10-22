@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dispenser",
+    "net_ids": {"crafting_table": 556},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "ACA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cobblestone"},
+      "B": {"item": "minecraft:bow"},
+      "C": {"item": "minecraft:redstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dispenser", "block": {"name": "minecraft:dispenser", "states": {"facing_direction": 3, "triggered_bit": false}}, "block_data": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bow"}
+      ]
+    }
+  }
+}

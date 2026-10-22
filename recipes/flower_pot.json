@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:flower_pot",
+    "net_ids": {"crafting_table": 1004},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:brick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:flower_pot"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:brick"}
+      ]
+    }
+  }
+}

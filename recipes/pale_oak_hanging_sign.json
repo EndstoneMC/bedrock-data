@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:pale_oak_hanging_sign",
+    "net_ids": {"crafting_table": 2},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "BBB",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:chain"},
+      "B": {"item": "minecraft:stripped_pale_oak_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:pale_oak_hanging_sign", "count": 6}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_pale_oak_log"}
+      ]
+    }
+  }
+}

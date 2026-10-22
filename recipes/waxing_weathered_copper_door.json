@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:waxing_weathered_copper_door",
+    "net_ids": {"crafting_table": 386},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:weathered_copper_door"},
+      {"item": "minecraft:honeycomb"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_weathered_copper_door"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:weathered_copper_door"}
+      ]
+    }
+  }
+}

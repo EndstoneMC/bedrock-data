@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:golden_hoe",
+    "id": 358,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 32,
+    "damageable": true,
+    "attack_damage": 2,
+    "armor_value": 0,
+    "enchant_value": 22,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.golden_hoe",
+    "tags": ["minecraft:digger", "minecraft:is_hoe", "minecraft:is_tool", "minecraft:golden_tier"],
+    "components": {"minecraft:max_damage": 32, "minecraft:max_stack_size": 1}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "decorated_pot_recipeId",
+    "net_ids": {"crafting_table": 2863},
+    "type": "DecoratedPotRecipe",
+    "uuid": "685a742a-c42e-4a4e-88ea-5eb83fc98e5b",
+    "priority": 0,
+    "width": 0,
+    "height": 0,
+    "ingredients": [],
+    "results": [],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

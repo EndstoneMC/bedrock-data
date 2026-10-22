@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:banner_pattern_creeper",
+    "net_ids": {"crafting_table": 1128},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:paper"},
+      {"item": "minecraft:creeper_head", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:creeper_banner_pattern"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:creeper_head", "data": 0}
+      ]
+    }
+  }
+}

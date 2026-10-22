@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:record_5",
+    "net_ids": {"crafting_table": 1112},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:disc_fragment_5"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:music_disc_5"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:disc_fragment_5"}
+      ]
+    }
+  }
+}

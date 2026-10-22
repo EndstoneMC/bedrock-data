@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_quartz_stairs",
+    "net_ids": {"stonecutter": 1152},
+    "type": "ShapelessRecipe",
+    "priority": 3,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:quartz_block", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:quartz_stairs", "block": {"name": "minecraft:quartz_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:quartz_block", "data": 0}
+      ]
+    }
+  }
+}

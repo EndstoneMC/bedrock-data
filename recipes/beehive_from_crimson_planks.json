@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:beehive_from_crimson_planks",
+    "net_ids": {"crafting_table": 1289},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:crimson_planks"},
+      "B": {"item": "minecraft:honeycomb"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:beehive", "block": {"name": "minecraft:beehive", "states": {"direction": 0, "honey_level": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

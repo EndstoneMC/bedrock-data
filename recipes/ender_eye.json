@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:ender_eye",
+    "net_ids": {"crafting_table": 843},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:ender_pearl"},
+      {"item": "minecraft:blaze_powder"}
+    ],
+    "results": [
+      {"item": "minecraft:ender_eye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blaze_powder"}
+      ]
+    }
+  }
+}

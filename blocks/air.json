@@ -1,0 +1,42 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:air",
+    "states": {},
+    "default_state": {},
+    "name_hash": "bd584baf00003448",
+    "data": 0,
+    "destroy_speed": -1,
+    "explosion_resistance": 0,
+    "friction": 0.9,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "no_reaction", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#00000000",
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [],
+    "outline": [0, 0, 0, 0, 0, 0],
+    "visual_shape": [0, 0, 0, 0, 0, 0],
+    "ui_shape": [0, 0, 0, 0, 0, 0],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.air.name",
+    "block_id": 0,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 0,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {}, "network_id": -604749536}
+    ]
+  }
+}

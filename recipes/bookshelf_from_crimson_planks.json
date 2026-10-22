@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bookshelf_from_crimson_planks",
+    "net_ids": {"crafting_table": 1271},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:crimson_planks"},
+      "B": {"item": "minecraft:book"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bookshelf", "block": {"name": "minecraft:bookshelf", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

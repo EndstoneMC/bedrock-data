@@ -1,0 +1,68 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "weapon_arrow_recipe_25",
+    "net_ids": {"crafting_table": 2827},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:arrow", "data": 0},
+      "B": {"item": "minecraft:lingering_potion", "data": 25}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:arrow", "data": 26, "count": 8}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:lingering_potion", "data": 5},
+        {"item": "minecraft:lingering_potion", "data": 6},
+        {"item": "minecraft:lingering_potion", "data": 7},
+        {"item": "minecraft:lingering_potion", "data": 8},
+        {"item": "minecraft:lingering_potion", "data": 9},
+        {"item": "minecraft:lingering_potion", "data": 10},
+        {"item": "minecraft:lingering_potion", "data": 11},
+        {"item": "minecraft:lingering_potion", "data": 12},
+        {"item": "minecraft:lingering_potion", "data": 13},
+        {"item": "minecraft:lingering_potion", "data": 14},
+        {"item": "minecraft:lingering_potion", "data": 15},
+        {"item": "minecraft:lingering_potion", "data": 16},
+        {"item": "minecraft:lingering_potion", "data": 17},
+        {"item": "minecraft:lingering_potion", "data": 18},
+        {"item": "minecraft:lingering_potion", "data": 19},
+        {"item": "minecraft:lingering_potion", "data": 20},
+        {"item": "minecraft:lingering_potion", "data": 21},
+        {"item": "minecraft:lingering_potion", "data": 22},
+        {"item": "minecraft:lingering_potion", "data": 23},
+        {"item": "minecraft:lingering_potion", "data": 24},
+        {"item": "minecraft:lingering_potion", "data": 25},
+        {"item": "minecraft:lingering_potion", "data": 26},
+        {"item": "minecraft:lingering_potion", "data": 27},
+        {"item": "minecraft:lingering_potion", "data": 28},
+        {"item": "minecraft:lingering_potion", "data": 29},
+        {"item": "minecraft:lingering_potion", "data": 30},
+        {"item": "minecraft:lingering_potion", "data": 31},
+        {"item": "minecraft:lingering_potion", "data": 32},
+        {"item": "minecraft:lingering_potion", "data": 33},
+        {"item": "minecraft:lingering_potion", "data": 34},
+        {"item": "minecraft:lingering_potion", "data": 35},
+        {"item": "minecraft:lingering_potion", "data": 36},
+        {"item": "minecraft:lingering_potion", "data": 37},
+        {"item": "minecraft:lingering_potion", "data": 38},
+        {"item": "minecraft:lingering_potion", "data": 39},
+        {"item": "minecraft:lingering_potion", "data": 40},
+        {"item": "minecraft:lingering_potion", "data": 41},
+        {"item": "minecraft:lingering_potion", "data": 42},
+        {"item": "minecraft:lingering_potion", "data": 43},
+        {"item": "minecraft:lingering_potion", "data": 44},
+        {"item": "minecraft:lingering_potion", "data": 45},
+        {"item": "minecraft:lingering_potion", "data": 46}
+      ]
+    }
+  }
+}

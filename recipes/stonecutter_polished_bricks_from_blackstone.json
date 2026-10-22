@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_polished_bricks_from_blackstone",
+    "net_ids": {"stonecutter": 823},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:blackstone"}
+    ],
+    "results": [
+      {"item": "minecraft:polished_blackstone_bricks", "block": {"name": "minecraft:polished_blackstone_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blackstone"}
+      ]
+    }
+  }
+}

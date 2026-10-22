@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:nether_brick_fence",
+    "net_ids": {"crafting_table": 876},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:nether_brick"},
+      "B": {"item": "minecraft:netherbrick"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:nether_brick_fence", "count": 6, "block": {"name": "minecraft:nether_brick_fence", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:nether_brick"}
+      ]
+    }
+  }
+}

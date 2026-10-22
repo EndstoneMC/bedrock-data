@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:melon_block",
+    "net_ids": {"crafting_table": 996},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:melon_slice"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:melon_block", "block": {"name": "minecraft:melon_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:melon_slice"}
+      ]
+    }
+  }
+}

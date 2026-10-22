@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:bamboo_slab",
+    "id": -513,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 64,
+    "max_damage": 0,
+    "damageable": false,
+    "attack_damage": 0,
+    "armor_value": 0,
+    "enchant_value": 0,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 300,
+    "description_id": "item.bamboo_slab",
+    "tags": ["minecraft:wooden_slabs"],
+    "components": {"minecraft:block": "minecraft:bamboo_slab", "minecraft:stacked_by_data": true}
+  }
+}

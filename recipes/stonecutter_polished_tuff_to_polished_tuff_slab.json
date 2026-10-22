@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_polished_tuff_to_polished_tuff_slab",
+    "net_ids": {"stonecutter": 414},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:polished_tuff"}
+    ],
+    "results": [
+      {"item": "minecraft:polished_tuff_slab", "count": 2, "block": {"name": "minecraft:polished_tuff_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_tuff"}
+      ]
+    }
+  }
+}

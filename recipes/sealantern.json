@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:sealantern",
+    "net_ids": {"crafting_table": 677},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "ABA",
+      "BBB",
+      "ABA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:prismarine_shard"},
+      "B": {"item": "minecraft:prismarine_crystals"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:sea_lantern", "block": {"name": "minecraft:sea_lantern", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:prismarine_crystals"}
+      ]
+    }
+  }
+}

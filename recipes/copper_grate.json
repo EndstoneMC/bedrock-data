@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:copper_grate",
+    "net_ids": {"crafting_table": 356},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " A ",
+      "A A",
+      " A "
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_block"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:copper_grate", "count": 4, "block": {"name": "minecraft:copper_grate", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_block"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "extending_cartography_recipeId",
+    "net_ids": {"cartography_table": 2857},
+    "type": "MapExtendingRecipe",
+    "uuid": "8b36268c-1829-483c-a0f1-993b7156a8f2",
+    "priority": 0,
+    "width": 0,
+    "height": 0,
+    "ingredients": [],
+    "results": [],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:mangrove_wood",
+    "net_ids": {"crafting_table": 767},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:mangrove_wood", "count": 3, "block": {"name": "minecraft:mangrove_wood", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mangrove_log"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cyan_stained_glass_pane",
+    "net_ids": {"crafting_table": 540},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cyan_stained_glass"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cyan_stained_glass_pane", "count": 16, "block": {"name": "minecraft:cyan_stained_glass_pane", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cyan_stained_glass"}
+      ]
+    }
+  }
+}

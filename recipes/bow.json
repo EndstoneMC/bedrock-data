@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bow",
+    "net_ids": {"crafting_table": 950},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      " AB",
+      "A B",
+      " AB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:string"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bow"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:string"}
+      ]
+    }
+  }
+}

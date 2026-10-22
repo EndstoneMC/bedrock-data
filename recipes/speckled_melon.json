@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:speckled_melon",
+    "net_ids": {"crafting_table": 772},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:gold_nugget"},
+      "B": {"item": "minecraft:melon_slice"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:glistering_melon_slice"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:melon_slice"}
+      ]
+    }
+  }
+}

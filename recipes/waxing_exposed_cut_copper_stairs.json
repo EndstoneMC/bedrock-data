@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:waxing_exposed_cut_copper_stairs",
+    "net_ids": {"crafting_table": 1043},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:exposed_cut_copper_stairs"},
+      {"item": "minecraft:honeycomb"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_exposed_cut_copper_stairs", "block": {"name": "minecraft:waxed_exposed_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:exposed_cut_copper_stairs"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:campfire_from_crimson_stem",
+    "net_ids": {"crafting_table": 1273},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      " A ",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:coal", "descriptor": "complex_alias", "data": 0},
+      "C": {"item": "minecraft:crimson_stem"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:campfire"}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

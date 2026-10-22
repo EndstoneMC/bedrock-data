@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bundle",
+    "net_ids": {"crafting_table": 182},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "A",
+      "B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:string"},
+      "B": {"item": "minecraft:leather"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bundle"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:leather"},
+        {"item": "minecraft:string"}
+      ]
+    }
+  }
+}

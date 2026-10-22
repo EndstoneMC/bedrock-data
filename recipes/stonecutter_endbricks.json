@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_endbricks",
+    "net_ids": {"stonecutter": 863},
+    "type": "ShapelessRecipe",
+    "priority": 3,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:end_stone", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:end_bricks", "block": {"name": "minecraft:end_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:end_stone", "data": 0}
+      ]
+    }
+  }
+}

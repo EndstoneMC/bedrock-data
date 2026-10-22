@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:snow_layer",
+    "net_ids": {"crafting_table": 832},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:snow"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:snow_layer", "count": 6, "block": {"name": "minecraft:snow_layer", "states": {"covered_bit": false, "height": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:snow"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/brewing_mixes.schema.json",
+  "title": "brewing_mixes.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "brewing_mixes": {
+      "type": "object",
+      "properties": {
+        "potion_mixes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "from": {
+                "type": "object",
+                "properties": {
+                  "item": {"$ref": "defs.schema.json#/$defs/identifier"},
+                  "data": {"$ref": "defs.schema.json#/$defs/int32"}
+                },
+                "required": ["item", "data"],
+                "additionalProperties": false
+              },
+              "ingredient": {
+                "type": "object",
+                "properties": {
+                  "item": {"$ref": "defs.schema.json#/$defs/identifier"},
+                  "data": {"$ref": "defs.schema.json#/$defs/int32"}
+                },
+                "required": ["item", "data"],
+                "additionalProperties": false
+              },
+              "to": {
+                "type": "object",
+                "properties": {
+                  "item": {"$ref": "defs.schema.json#/$defs/identifier"},
+                  "data": {"$ref": "defs.schema.json#/$defs/int32"}
+                },
+                "required": ["item", "data"],
+                "additionalProperties": false
+              }
+            },
+            "required": ["from", "ingredient", "to"],
+            "additionalProperties": false
+          }
+        },
+        "container_mixes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "from": {"$ref": "defs.schema.json#/$defs/identifier"},
+              "ingredient": {"$ref": "defs.schema.json#/$defs/identifier"},
+              "to": {"$ref": "defs.schema.json#/$defs/identifier"}
+            },
+            "required": ["from", "ingredient", "to"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["potion_mixes", "container_mixes"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["format_version", "brewing_mixes"],
+  "additionalProperties": false
+}

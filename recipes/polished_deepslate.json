@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_deepslate",
+    "net_ids": {"crafting_table": 947},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cobbled_deepslate"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_deepslate", "count": 4, "block": {"name": "minecraft:polished_deepslate", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cobbled_deepslate"}
+      ]
+    }
+  }
+}

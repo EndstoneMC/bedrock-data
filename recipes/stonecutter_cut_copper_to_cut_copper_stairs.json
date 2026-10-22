@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_cut_copper_to_cut_copper_stairs",
+    "net_ids": {"stonecutter": 582},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:cut_copper"}
+    ],
+    "results": [
+      {"item": "minecraft:cut_copper_stairs", "block": {"name": "minecraft:cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cut_copper"}
+      ]
+    }
+  }
+}

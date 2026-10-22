@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cherry_door",
+    "net_ids": {"crafting_table": 1026},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cherry_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cherry_door", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cherry_planks"}
+      ]
+    }
+  }
+}

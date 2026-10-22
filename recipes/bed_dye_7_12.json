@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bed_dye_7_12",
+    "net_ids": {"crafting_table": 2597},
+    "type": "ShapelessRecipe",
+    "priority": 50,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:bed", "data": 3},
+      {"item": "minecraft:light_gray_dye"}
+    ],
+    "results": [
+      {"item": "minecraft:bed", "data": 8}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

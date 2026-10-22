@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_polished_basalt_from_basalt",
+    "net_ids": {"stonecutter": 1072},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:basalt"}
+    ],
+    "results": [
+      {"item": "minecraft:polished_basalt", "block": {"name": "minecraft:polished_basalt", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:basalt"}
+      ]
+    }
+  }
+}

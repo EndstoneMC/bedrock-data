@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:blast_furnace",
+    "net_ids": {"crafting_table": 963},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"},
+      "B": {"item": "minecraft:furnace"},
+      "C": {"item": "minecraft:smooth_stone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:blast_furnace", "block": {"name": "minecraft:blast_furnace", "states": {"minecraft:cardinal_direction": "south"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:smooth_stone"}
+      ]
+    }
+  }
+}

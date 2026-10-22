@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:resin_block",
+    "net_ids": {"crafting_table": 6},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:resin_clump"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:resin_block", "block": {"name": "minecraft:resin_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:resin_clump"}
+      ]
+    }
+  }
+}

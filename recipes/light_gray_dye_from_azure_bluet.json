@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:light_gray_dye_from_azure_bluet",
+    "net_ids": {"crafting_table": 492},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:azure_bluet"}
+    ],
+    "results": [
+      {"item": "minecraft:light_gray_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:azure_bluet"}
+      ]
+    }
+  }
+}

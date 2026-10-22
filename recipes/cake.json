@@ -1,0 +1,30 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cake",
+    "net_ids": {"crafting_table": 792},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "BCB",
+      "DDD"
+    ],
+    "key": {
+      "A": {"item": "minecraft:milk_bucket", "data": 0},
+      "B": {"item": "minecraft:sugar"},
+      "C": {"item": "minecraft:egg"},
+      "D": {"item": "minecraft:wheat"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cake"},
+      {"item": "minecraft:bucket", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:egg"}
+      ]
+    }
+  }
+}

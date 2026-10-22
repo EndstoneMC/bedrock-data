@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:cherry_wood_from_log",
+    "net_ids": {"crafting_table": 1045},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cherry_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cherry_wood", "count": 3, "block": {"name": "minecraft:cherry_wood", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:cherry_log"}
+      ]
+    }
+  }
+}

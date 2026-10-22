@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/manifest.schema.json",
+  "title": "manifest.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "game": {
+      "type": "object",
+      "properties": {
+        "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+\\.\\d+$"},
+        "channel": {"enum": ["stable", "preview"]},
+        "protocol": {"type": "integer"}
+      },
+      "required": ["version", "channel", "protocol"],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "dumper": {"type": "string"},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{7,40}$"}
+      },
+      "required": ["dumper", "commit"],
+      "additionalProperties": false
+    },
+    "license": {"const": "CC-BY-4.0"},
+    "attribution": {"type": "string"},
+    "palette": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["hashed", "sequential"]},
+        "block_state_version": {"$ref": "defs.schema.json#/$defs/int32"}
+      },
+      "required": ["type", "block_state_version"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["format_version", "game", "source", "license", "attribution", "palette"],
+  "additionalProperties": false
+}

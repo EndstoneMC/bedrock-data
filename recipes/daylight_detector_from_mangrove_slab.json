@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:daylight_detector_from_mangrove_slab",
+    "net_ids": {"crafting_table": 1226},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "BBB",
+      "CCC"
+    ],
+    "key": {
+      "A": {"item": "minecraft:glass"},
+      "B": {"item": "minecraft:quartz"},
+      "C": {"item": "minecraft:mangrove_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:daylight_detector", "block": {"name": "minecraft:daylight_detector", "states": {"redstone_signal": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

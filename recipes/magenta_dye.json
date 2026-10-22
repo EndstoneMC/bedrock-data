@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:magenta_dye",
+    "net_ids": {"crafting_table": 1113},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 2,
+    "height": 2,
+    "ingredients": [
+      {"item": "minecraft:blue_dye", "data": 0},
+      {"item": "minecraft:red_dye", "data": 0},
+      {"item": "minecraft:pink_dye", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:magenta_dye", "count": 3}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:blue_dye", "data": 0},
+        {"item": "minecraft:red_dye", "data": 0},
+        {"item": "minecraft:pink_dye", "data": 0}
+      ]
+    }
+  }
+}

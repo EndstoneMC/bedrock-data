@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:hay_block",
+    "net_ids": {"crafting_table": 563},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:wheat"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:hay_block", "block": {"name": "minecraft:hay_block", "states": {"deprecated": 0, "pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:wheat"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:piston_from_mangrove_planks",
+    "net_ids": {"crafting_table": 1201},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AAA",
+      "BCB",
+      "BDB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"},
+      "B": {"item": "minecraft:cobblestone"},
+      "C": {"item": "minecraft:iron_ingot"},
+      "D": {"item": "minecraft:redstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:piston", "block": {"name": "minecraft:piston", "states": {"facing_direction": 1}}, "block_data": 1}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

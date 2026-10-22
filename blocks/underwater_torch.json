@@ -1,0 +1,43 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:underwater_torch",
+    "states": {"torch_facing_direction": ["unknown", "west", "east", "north", "south", "top"]},
+    "default_state": {"torch_facing_direction": "unknown"},
+    "name_hash": "36ba6419d58108f8",
+    "destroy_speed": 0,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 14,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "popped", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#00000000",
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.underwater_torch.name",
+    "block_id": 239,
+    "thickness": 0,
+    "translucency": 1,
+    "type_light_emission": 14,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 24,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {"torch_facing_direction": "unknown"}, "network_id": -478255523, "data": 0, "outline": [0.4, 0, 0.4, 0.6, 0.6, 0.6], "visual_shape": [0.4, 0, 0.4, 0.6, 0.6, 0.6], "ui_shape": [0.4, 0, 0.4, 0.6, 0.6, 0.6]},
+      {"states": {"torch_facing_direction": "west"}, "network_id": -1299593599, "data": 1, "outline": [0, 0.2, 0.35, 0.3, 0.8, 0.65], "visual_shape": [0, 0.2, 0.35, 0.3, 0.8, 0.65], "ui_shape": [0, 0.2, 0.35, 0.3, 0.8, 0.65]},
+      {"states": {"torch_facing_direction": "east"}, "network_id": 410179955, "data": 2, "outline": [0.7, 0.2, 0.35, 1, 0.8, 0.65], "visual_shape": [0.7, 0.2, 0.35, 1, 0.8, 0.65], "ui_shape": [0.7, 0.2, 0.35, 1, 0.8, 0.65]},
+      {"states": {"torch_facing_direction": "north"}, "network_id": -500209878, "data": 3, "outline": [0.35, 0.2, 0, 0.65, 0.8, 0.3], "visual_shape": [0.35, 0.2, 0, 0.65, 0.8, 0.3], "ui_shape": [0.35, 0.2, 0, 0.65, 0.8, 0.3]},
+      {"states": {"torch_facing_direction": "south"}, "network_id": 1938573548, "data": 4, "outline": [0.35, 0.2, 0.7, 0.65, 0.8, 1], "visual_shape": [0.35, 0.2, 0.7, 0.65, 0.8, 1], "ui_shape": [0.35, 0.2, 0.7, 0.65, 0.8, 1]},
+      {"states": {"torch_facing_direction": "top"}, "network_id": -1456143564, "data": 5, "outline": [0.4, 0, 0.4, 0.6, 0.6, 0.6], "visual_shape": [0.4, 0, 0.4, 0.6, 0.6, 0.6], "ui_shape": [0.4, 0, 0.4, 0.6, 0.6, 0.6]}
+    ]
+  }
+}

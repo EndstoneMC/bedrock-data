@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://endstone.dev/bedrock-data/schemas/1/creative_items.schema.json",
+  "title": "creative_items.json",
+  "type": "object",
+  "properties": {
+    "format_version": {"$ref": "defs.schema.json#/$defs/format_version"},
+    "creative_items": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[a-z_]+$"},
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {"type": "string"},
+            "icon": {
+              "type": "object",
+              "properties": {
+                "item": {"type": "string"},
+                "data": {"$ref": "defs.schema.json#/$defs/int32"},
+                "count": {"$ref": "defs.schema.json#/$defs/int32"},
+                "block": {"$ref": "defs.schema.json#/$defs/block_ref"},
+                "block_data": {"$ref": "defs.schema.json#/$defs/int32"},
+                "user_data": {"$ref": "defs.schema.json#/$defs/nbt"}
+              },
+              "required": ["item"],
+              "additionalProperties": false
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "item": {"type": "string"},
+                  "data": {"$ref": "defs.schema.json#/$defs/int32"},
+                  "count": {"$ref": "defs.schema.json#/$defs/int32"},
+                  "block": {"$ref": "defs.schema.json#/$defs/block_ref"},
+                  "block_data": {"$ref": "defs.schema.json#/$defs/int32"},
+                  "user_data": {"$ref": "defs.schema.json#/$defs/nbt"}
+                },
+                "required": ["item"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": ["name", "items"],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "required": ["format_version", "creative_items"],
+  "additionalProperties": false
+}

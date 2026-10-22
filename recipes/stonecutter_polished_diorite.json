@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_polished_diorite",
+    "net_ids": {"stonecutter": 104},
+    "type": "ShapelessRecipe",
+    "priority": 3,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:diorite"}
+    ],
+    "results": [
+      {"item": "minecraft:polished_diorite", "block": {"name": "minecraft:polished_diorite", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:diorite"}
+      ]
+    }
+  }
+}

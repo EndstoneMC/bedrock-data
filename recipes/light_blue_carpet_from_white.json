@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:light_blue_carpet_from_white",
+    "net_ids": {"crafting_table": 119},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:white_carpet"},
+      "B": {"item": "minecraft:light_blue_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:light_blue_carpet", "count": 8, "block": {"name": "minecraft:light_blue_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:white_carpet"},
+        {"item": "minecraft:light_blue_dye"}
+      ]
+    }
+  }
+}

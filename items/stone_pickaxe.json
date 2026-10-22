@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "item": {
+    "identifier": "minecraft:stone_pickaxe",
+    "id": 338,
+    "version": "none",
+    "component_based": false,
+    "max_stack_size": 1,
+    "max_damage": 131,
+    "damageable": true,
+    "attack_damage": 3,
+    "armor_value": 0,
+    "enchant_value": 5,
+    "toughness_value": 0,
+    "furnace_xp_multiplier": 0,
+    "furnace_burn_duration": 0,
+    "description_id": "item.stone_pickaxe",
+    "tags": ["minecraft:digger", "minecraft:is_pickaxe", "minecraft:is_tool", "minecraft:stone_tier"],
+    "components": {"minecraft:max_damage": 131, "minecraft:max_stack_size": 1}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:detector_rail",
+    "net_ids": {"crafting_table": 779},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "ABA",
+      "ACA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_ingot"},
+      "B": {"item": "minecraft:stone_pressure_plate"},
+      "C": {"item": "minecraft:redstone"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:detector_rail", "count": 6, "block": {"name": "minecraft:detector_rail", "states": {"rail_data_bit": false, "rail_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:rail"}
+      ]
+    }
+  }
+}

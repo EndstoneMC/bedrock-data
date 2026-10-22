@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crafting_table_from_mangrove_planks",
+    "net_ids": {"crafting_table": 1227},
+    "type": "ShapedRecipe",
+    "priority": 2,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:mangrove_planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:crafting_table", "block": {"name": "minecraft:crafting_table", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none", "ingredients": []}
+  }
+}

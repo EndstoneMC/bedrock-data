@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:muddy_mangrove_roots",
+    "net_ids": {"crafting_table": 819},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:mangrove_roots"},
+      {"item": "minecraft:mud"}
+    ],
+    "results": [
+      {"item": "minecraft:muddy_mangrove_roots", "block": {"name": "minecraft:muddy_mangrove_roots", "states": {"pillar_axis": "y"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:mangrove_roots"}
+      ]
+    }
+  }
+}

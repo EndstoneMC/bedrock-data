@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:waxing_oxidized_cut_copper_slab",
+    "net_ids": {"crafting_table": 893},
+    "type": "ShapelessRecipe",
+    "priority": 1,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:oxidized_cut_copper_slab"},
+      {"item": "minecraft:honeycomb"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_oxidized_cut_copper_slab", "block": {"name": "minecraft:waxed_oxidized_cut_copper_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:oxidized_cut_copper_slab"}
+      ]
+    }
+  }
+}

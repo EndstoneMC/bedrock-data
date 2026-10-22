@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:raw_gold_block",
+    "net_ids": {"crafting_table": 934},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:raw_gold"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:raw_gold_block", "block": {"name": "minecraft:raw_gold_block", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:raw_gold"}
+      ]
+    }
+  }
+}

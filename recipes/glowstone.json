@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:glowstone",
+    "net_ids": {"crafting_table": 616},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:glowstone_dust"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:glowstone", "block": {"name": "minecraft:glowstone", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:glowstone_dust"}
+      ]
+    }
+  }
+}

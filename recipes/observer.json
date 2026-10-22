@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:observer",
+    "net_ids": {"crafting_table": 680},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "BBC",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:cobblestone"},
+      "B": {"item": "minecraft:redstone"},
+      "C": {"item": "minecraft:quartz"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:observer", "block": {"name": "minecraft:observer", "states": {"minecraft:facing_direction": "down", "powered_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:quartz"}
+      ]
+    }
+  }
+}

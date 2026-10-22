@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_deepslate_wall_from_polished_deepslate_stonecut",
+    "net_ids": {"stonecutter": 1163},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:polished_deepslate", "data": 0}
+    ],
+    "results": [
+      {"item": "minecraft:polished_deepslate_wall", "block": {"name": "minecraft:polished_deepslate_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_deepslate"}
+      ]
+    }
+  }
+}

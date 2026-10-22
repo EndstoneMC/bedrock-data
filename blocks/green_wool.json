@@ -1,0 +1,43 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:green_wool",
+    "states": {},
+    "default_state": {},
+    "name_hash": "491c7260514998b7",
+    "data": 0,
+    "destroy_speed": 0.8,
+    "explosion_resistance": 0.8,
+    "friction": 0.6,
+    "light_dampening": 15,
+    "light_emission": 0,
+    "flame_odds": 30,
+    "burn_odds": 60,
+    "lava_flammable": true,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "is_solid": true,
+    "map_color": "#667f33ff",
+    "full_support_faces": 63,
+    "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [[0, 0, 0, 1, 1, 1]],
+    "outline": [0, 0, 0, 1, 1, 1],
+    "visual_shape": [0, 0, 0, 1, 1, 1],
+    "ui_shape": [0, 0, 0, 1, 1, 1],
+    "liquid_clip_shape": [0, 0, 0, 1, 1, 1],
+    "translation_key": "tile.wool.green.name",
+    "block_id": 815,
+    "thickness": 0,
+    "translucency": 0.8,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 23,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {}, "network_id": -258297172}
+    ]
+  }
+}

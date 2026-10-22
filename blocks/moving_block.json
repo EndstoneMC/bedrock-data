@@ -1,0 +1,42 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:moving_block",
+    "states": {},
+    "default_state": {},
+    "name_hash": "8da577d669fcf5c0",
+    "data": 0,
+    "destroy_speed": -1,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#707070ff",
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [],
+    "outline": [0, 0, 0, 0, 0, 0],
+    "visual_shape": [0, 0, 0, 0, 0, 0],
+    "ui_shape": [0, 0, 0, 0, 0, 0],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.moving_block.name",
+    "block_id": 250,
+    "thickness": 0,
+    "translucency": 0,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": true,
+    "tint_method": "none",
+    "material_type": 23,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {}, "network_id": -643868163}
+    ]
+  }
+}

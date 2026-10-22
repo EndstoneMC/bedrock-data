@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:diamond_chestplate",
+    "net_ids": {"crafting_table": 1040},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A A",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:diamond"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:diamond_chestplate"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:diamond"}
+      ]
+    }
+  }
+}

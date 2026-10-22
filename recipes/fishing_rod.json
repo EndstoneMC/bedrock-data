@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:fishing_rod",
+    "net_ids": {"crafting_table": 764},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "  A",
+      " AB",
+      "A B"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stick"},
+      "B": {"item": "minecraft:string"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:fishing_rod"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:string"}
+      ]
+    }
+  }
+}

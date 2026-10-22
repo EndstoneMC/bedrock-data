@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_waxed_oxidized_copper_to_cut_copper_stairs",
+    "net_ids": {"stonecutter": 1138},
+    "type": "ShapelessRecipe",
+    "priority": 2,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:waxed_oxidized_copper"}
+    ],
+    "results": [
+      {"item": "minecraft:waxed_oxidized_cut_copper_stairs", "count": 4, "block": {"name": "minecraft:waxed_oxidized_cut_copper_stairs", "states": {"upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:waxed_oxidized_copper"}
+      ]
+    }
+  }
+}

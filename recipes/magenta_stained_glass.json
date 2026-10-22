@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:magenta_stained_glass",
+    "net_ids": {"crafting_table": 123},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:glass"},
+      "B": {"item": "minecraft:magenta_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:magenta_stained_glass", "count": 8, "block": {"name": "minecraft:magenta_stained_glass", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:glass"}
+      ]
+    }
+  }
+}

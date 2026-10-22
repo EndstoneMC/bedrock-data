@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:crafting_table_cut_copper",
+    "net_ids": {"crafting_table": 786},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:copper_block"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:cut_copper", "count": 4, "block": {"name": "minecraft:cut_copper", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:copper_block"}
+      ]
+    }
+  }
+}

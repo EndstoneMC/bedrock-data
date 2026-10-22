@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "stoneslab2_purpur_recipeId",
+    "net_ids": {"crafting_table": 2736},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:purpur_block", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:purpur_slab", "count": 6, "block": {"name": "minecraft:purpur_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:purpur_block", "data": 0}
+      ]
+    }
+  }
+}

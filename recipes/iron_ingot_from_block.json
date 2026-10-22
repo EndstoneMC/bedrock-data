@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:iron_ingot_from_block",
+    "net_ids": {"crafting_table": 954},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:iron_block"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:iron_ingot", "count": 9}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:iron_block"}
+      ]
+    }
+  }
+}

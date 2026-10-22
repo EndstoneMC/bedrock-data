@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:yellow_stained_glass",
+    "net_ids": {"crafting_table": 265},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:glass"},
+      "B": {"item": "minecraft:yellow_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:yellow_stained_glass", "count": 8, "block": {"name": "minecraft:yellow_stained_glass", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:glass"}
+      ]
+    }
+  }
+}

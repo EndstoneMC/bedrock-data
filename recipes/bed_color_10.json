@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "bed_color_10",
+    "net_ids": {"crafting_table": 2379},
+    "type": "ShapedRecipe",
+    "priority": 1,
+    "pattern": [
+      "AAA",
+      "BBB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:lime_wool", "data": 0},
+      "B": {"tag": "minecraft:planks"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bed", "data": 5}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:lime_wool", "data": 0},
+        {"item": "minecraft:lime_dye"}
+      ]
+    }
+  }
+}

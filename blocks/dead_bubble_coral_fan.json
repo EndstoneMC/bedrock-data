@@ -1,0 +1,42 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:dead_bubble_coral_fan",
+    "states": {"coral_fan_direction": [0, 1]},
+    "default_state": {"coral_fan_direction": 0},
+    "name_hash": "0e52e90cd20a4413",
+    "destroy_speed": 0,
+    "explosion_resistance": 0,
+    "friction": 0.6,
+    "light_dampening": 0,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "popped", "liquid_type": "water"},
+    "is_solid": false,
+    "map_color": "#4c4c4cff",
+    "full_support_faces": 0,
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [],
+    "outline": [0.109999985, 0, 0.109999985, 0.71000004, 0.4, 0.71000004],
+    "visual_shape": [0.19999999, 0, 0.19999999, 0.8, 0.4, 0.8],
+    "ui_shape": [0.19999999, 0, 0.19999999, 0.8, 0.4, 0.8],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.coral_fan_dead.purple_fan.name",
+    "block_id": 1100,
+    "thickness": 0,
+    "translucency": 0.8,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": false,
+    "tint_method": "none",
+    "material_type": 23,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": [],
+    "permutations": [
+      {"states": {"coral_fan_direction": 0}, "network_id": 297061818, "data": 0},
+      {"states": {"coral_fan_direction": 1}, "network_id": 235586995, "data": 1}
+    ]
+  }
+}

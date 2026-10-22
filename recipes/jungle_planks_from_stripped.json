@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:jungle_planks_from_stripped",
+    "net_ids": {"crafting_table": 145},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:stripped_jungle_log"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:jungle_planks", "count": 4, "block": {"name": "minecraft:jungle_planks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:stripped_jungle_log"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:brown_carpet_from_white",
+    "net_ids": {"crafting_table": 242},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:white_carpet"},
+      "B": {"item": "minecraft:brown_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:brown_carpet", "count": 8, "block": {"name": "minecraft:brown_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:white_carpet"},
+        {"item": "minecraft:brown_dye"}
+      ]
+    }
+  }
+}

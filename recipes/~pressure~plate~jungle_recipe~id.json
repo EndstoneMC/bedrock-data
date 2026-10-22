@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "PressurePlateJungle_recipeId",
+    "net_ids": {"crafting_table": 2716},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:jungle_planks", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:jungle_pressure_plate", "block": {"name": "minecraft:jungle_pressure_plate", "states": {"redstone_signal": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:jungle_planks", "data": 0}
+      ]
+    }
+  }
+}

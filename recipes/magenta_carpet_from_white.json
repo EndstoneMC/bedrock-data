@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:magenta_carpet_from_white",
+    "net_ids": {"crafting_table": 135},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:white_carpet"},
+      "B": {"item": "minecraft:magenta_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:magenta_carpet", "count": 8, "block": {"name": "minecraft:magenta_carpet", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:white_carpet"},
+        {"item": "minecraft:magenta_dye"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:red_nether_brick",
+    "net_ids": {"crafting_table": 780},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AB",
+      "BA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:netherbrick"},
+      "B": {"item": "minecraft:nether_wart"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:red_nether_brick", "block": {"name": "minecraft:red_nether_brick", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:nether_wart"}
+      ]
+    }
+  }
+}

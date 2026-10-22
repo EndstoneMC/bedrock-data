@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:empty_map_to_enhanced",
+    "net_ids": {"crafting_table": 1056},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:empty_map", "data": 0},
+      {"item": "minecraft:compass"}
+    ],
+    "results": [
+      {"item": "minecraft:empty_map", "data": 2}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:compass"}
+      ]
+    }
+  }
+}

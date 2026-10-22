@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "stoneslab3_granite",
+    "net_ids": {"crafting_table": 2751},
+    "type": "ShapedRecipe",
+    "priority": 50,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:granite", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:granite_slab", "count": 6, "block": {"name": "minecraft:granite_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:granite", "data": 0}
+      ]
+    }
+  }
+}

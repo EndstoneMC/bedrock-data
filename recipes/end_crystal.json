@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:end_crystal",
+    "net_ids": {"crafting_table": 1188},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "ACA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:glass"},
+      "B": {"item": "minecraft:ender_eye"},
+      "C": {"item": "minecraft:ghast_tear"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:end_crystal"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:ender_eye"}
+      ]
+    }
+  }
+}

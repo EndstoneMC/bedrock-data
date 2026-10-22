@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:blue_stained_hardened_clay",
+    "net_ids": {"crafting_table": 134},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:hardened_clay"},
+      "B": {"item": "minecraft:blue_dye"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:blue_terracotta", "count": 8, "block": {"name": "minecraft:blue_terracotta", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:hardened_clay"}
+      ]
+    }
+  }
+}

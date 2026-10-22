@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:black_dye_from_wither_rose",
+    "net_ids": {"crafting_table": 1119},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:wither_rose"}
+    ],
+    "results": [
+      {"item": "minecraft:black_dye"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:wither_rose"}
+      ]
+    }
+  }
+}

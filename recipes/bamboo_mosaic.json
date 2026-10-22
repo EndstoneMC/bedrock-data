@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:bamboo_mosaic",
+    "net_ids": {"crafting_table": 929},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:bamboo_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:bamboo_mosaic", "block": {"name": "minecraft:bamboo_mosaic", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:bamboo_slab"}
+      ]
+    }
+  }
+}
