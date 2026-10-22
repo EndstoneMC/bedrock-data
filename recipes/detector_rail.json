@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:detector_rail",
-    "net_ids": {"crafting_table": 779},
+    "net_ids": {"crafting_table": 687},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

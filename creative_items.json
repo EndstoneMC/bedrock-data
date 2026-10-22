@@ -772,6 +772,9 @@
           {"item": "minecraft:large_fern", "block": {"name": "minecraft:large_fern", "states": {"upper_block_bit": false}}, "block_data": 0},
           {"item": "minecraft:short_grass", "block": {"name": "minecraft:short_grass", "states": {}}, "block_data": 0},
           {"item": "minecraft:tall_grass", "block": {"name": "minecraft:tall_grass", "states": {"upper_block_bit": false}}, "block_data": 0},
+          {"item": "minecraft:short_dry_grass", "block": {"name": "minecraft:short_dry_grass", "states": {}}, "block_data": 0},
+          {"item": "minecraft:tall_dry_grass", "block": {"name": "minecraft:tall_dry_grass", "states": {}}, "block_data": 0},
+          {"item": "minecraft:bush", "block": {"name": "minecraft:bush", "states": {}}, "block_data": 0},
           {"item": "minecraft:nether_sprouts"}
         ]
       },
@@ -821,8 +824,10 @@
           {"item": "minecraft:peony", "block": {"name": "minecraft:peony", "states": {"upper_block_bit": false}}, "block_data": 0},
           {"item": "minecraft:pitcher_plant", "block": {"name": "minecraft:pitcher_plant", "states": {"upper_block_bit": false}}, "block_data": 0},
           {"item": "minecraft:pink_petals", "block": {"name": "minecraft:pink_petals", "states": {"growth": 0, "minecraft:cardinal_direction": "south"}}, "block_data": 0},
+          {"item": "minecraft:wildflowers", "block": {"name": "minecraft:wildflowers", "states": {"growth": 0, "minecraft:cardinal_direction": "south"}}, "block_data": 0},
           {"item": "minecraft:wither_rose", "block": {"name": "minecraft:wither_rose", "states": {}}, "block_data": 0},
           {"item": "minecraft:torchflower", "block": {"name": "minecraft:torchflower", "states": {}}, "block_data": 0},
+          {"item": "minecraft:cactus_flower", "block": {"name": "minecraft:cactus_flower", "states": {}}, "block_data": 0},
           {"item": "minecraft:closed_eyeblossom", "block": {"name": "minecraft:closed_eyeblossom", "states": {}}, "block_data": 0},
           {"item": "minecraft:open_eyeblossom", "block": {"name": "minecraft:open_eyeblossom", "states": {}}, "block_data": 0}
         ]
@@ -869,6 +874,7 @@
           {"item": "minecraft:snow_layer", "block": {"name": "minecraft:snow_layer", "states": {"covered_bit": false, "height": 0}}, "block_data": 0},
           {"item": "minecraft:pointed_dripstone", "block": {"name": "minecraft:pointed_dripstone", "states": {"dripstone_thickness": "tip", "hanging": true}}, "block_data": 8},
           {"item": "minecraft:dripstone_block", "block": {"name": "minecraft:dripstone_block", "states": {}}, "block_data": 0},
+          {"item": "minecraft:leaf_litter", "block": {"name": "minecraft:leaf_litter", "states": {"growth": 0, "minecraft:cardinal_direction": "south"}}, "block_data": 0},
           {"item": "minecraft:moss_carpet", "block": {"name": "minecraft:moss_carpet", "states": {}}, "block_data": 0},
           {"item": "minecraft:moss_block", "block": {"name": "minecraft:moss_block", "states": {}}, "block_data": 0},
           {"item": "minecraft:pale_moss_carpet", "block": {"name": "minecraft:pale_moss_carpet", "states": {"pale_moss_carpet_side_east": "none", "pale_moss_carpet_side_north": "none", "pale_moss_carpet_side_south": "none", "pale_moss_carpet_side_west": "none", "upper_block_bit": false}}, "block_data": 0},
@@ -880,6 +886,7 @@
           {"item": "minecraft:big_dripleaf", "block": {"name": "minecraft:big_dripleaf", "states": {"big_dripleaf_head": true, "big_dripleaf_tilt": "none", "minecraft:cardinal_direction": "south"}}, "block_data": 4},
           {"item": "minecraft:small_dripleaf_block", "block": {"name": "minecraft:small_dripleaf_block", "states": {"minecraft:cardinal_direction": "east", "upper_block_bit": true}}, "block_data": 7},
           {"item": "minecraft:spore_blossom", "block": {"name": "minecraft:spore_blossom", "states": {}}, "block_data": 0},
+          {"item": "minecraft:firefly_bush", "block": {"name": "minecraft:firefly_bush", "states": {}}, "block_data": 0},
           {"item": "minecraft:azalea", "block": {"name": "minecraft:azalea", "states": {}}, "block_data": 0},
           {"item": "minecraft:flowering_azalea", "block": {"name": "minecraft:flowering_azalea", "states": {}}, "block_data": 0},
           {"item": "minecraft:glow_lichen", "block": {"name": "minecraft:glow_lichen", "states": {"multi_face_direction_bits": 0}}, "block_data": 0},
@@ -919,6 +926,8 @@
       {"name": "",
         "items": [
           {"item": "minecraft:egg"},
+          {"item": "minecraft:brown_egg"},
+          {"item": "minecraft:blue_egg"},
           {"item": "minecraft:sugar_cane"},
           {"item": "minecraft:sugar"},
           {"item": "minecraft:rotten_flesh"},

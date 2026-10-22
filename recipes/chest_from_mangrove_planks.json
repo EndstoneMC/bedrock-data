@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chest_from_mangrove_planks",
-    "net_ids": {"crafting_table": 1206},
+    "net_ids": {"crafting_table": 1234},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

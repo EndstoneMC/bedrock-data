@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:wooden_axe",
-    "net_ids": {"crafting_table": 1010},
+    "net_ids": {"crafting_table": 643},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

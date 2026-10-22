@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bamboo_mosaic_slab",
-    "net_ids": {"crafting_table": 708},
+    "net_ids": {"crafting_table": 989},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

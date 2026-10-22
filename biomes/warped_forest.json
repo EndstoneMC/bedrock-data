@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#905957a5",
     "rain": false,
-    "tags": ["nether", "netherwart_forest", "warped_forest", "spawn_endermen"],
+    "tags": ["nether", "netherwart_forest", "warped_forest", "spawn_endermen", "spawns_warm_variant_farm_animals"],
     "chunk_gen_data": {
       "minecraft:climate": {
         "ash": {"$float": 0},
@@ -152,50 +152,6 @@
                 }
               ],
               "evalOrder": true,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:nether_cave_carver_feature",
-            "identifier": "minecraft:nether_cave_carver_feature",
-            "pass": "pregeneration_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                }
-              ],
-              "evalOrder": false,
               "iterations": "0.000000",
               "iterationsType": {"$byte": 61}
             }
@@ -461,6 +417,50 @@
               ],
               "evalOrder": true,
               "iterations": "32.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:nether_cave_carver_feature",
+            "identifier": "minecraft:nether_cave_carver_feature",
+            "pass": "pregeneration_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                }
+              ],
+              "evalOrder": false,
+              "iterations": "0.000000",
               "iterationsType": {"$byte": 61}
             }
           }

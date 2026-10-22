@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#3f76e4a5",
     "rain": false,
-    "tags": ["nether", "basalt_deltas", "spawn_many_magma_cubes", "spawn_ghast"],
+    "tags": ["nether", "basalt_deltas", "spawn_many_magma_cubes", "spawn_ghast", "spawns_warm_variant_farm_animals"],
     "chunk_gen_data": {
       "minecraft:capped_surface": {"ceilingMaterials": [1581894931], "floorMaterials": [1581894931, -2017701205], "foundationMaterial": -2144106048, "seaMaterial": -1529492298},
       "minecraft:climate": {
@@ -159,50 +159,6 @@
           },
           {
             "canUseInternalFeature": true,
-            "feature": "minecraft:nether_cave_carver_feature",
-            "identifier": "minecraft:nether_cave_carver_feature",
-            "pass": "pregeneration_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                }
-              ],
-              "evalOrder": false,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
             "feature": "minecraft:basalt_columns_feature",
             "identifier": "minecraft:basalt_columns_feature",
             "pass": "surface_pass",
@@ -286,6 +242,50 @@
               ],
               "evalOrder": true,
               "iterations": "50.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:nether_cave_carver_feature",
+            "identifier": "minecraft:nether_cave_carver_feature",
+            "pass": "pregeneration_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                }
+              ],
+              "evalOrder": false,
+              "iterations": "0.000000",
               "iterationsType": {"$byte": 61}
             }
           }

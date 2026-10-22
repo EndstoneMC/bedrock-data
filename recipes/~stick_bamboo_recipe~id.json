@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "Stick_bamboo_recipeId",
-    "net_ids": {"crafting_table": 2706},
+    "net_ids": {"crafting_table": 2708},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

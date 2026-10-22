@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_sanddouble_stone_slab",
-    "net_ids": {"stonecutter": 387},
+    "net_ids": {"stonecutter": 397},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab4_cut_sandstone_cut_recipeId",
-    "net_ids": {"crafting_table": 2753},
+    "net_ids": {"crafting_table": 2755},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

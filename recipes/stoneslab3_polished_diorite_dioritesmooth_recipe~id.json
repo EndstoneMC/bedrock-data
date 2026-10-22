@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab3_polished_diorite_dioritesmooth_recipeId",
-    "net_ids": {"crafting_table": 2750},
+    "net_ids": {"crafting_table": 2752},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_tuff_slab",
-    "net_ids": {"crafting_table": 365},
+    "net_ids": {"crafting_table": 358},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

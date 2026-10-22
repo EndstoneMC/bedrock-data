@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "acacia_stairs_acacia_recipeId",
-    "net_ids": {"crafting_table": 2759},
+    "net_ids": {"crafting_table": 2761},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

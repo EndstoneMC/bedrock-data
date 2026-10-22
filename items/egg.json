@@ -15,7 +15,7 @@
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
     "description_id": "item.egg",
-    "tags": [],
+    "tags": ["minecraft:egg"],
     "components": {"minecraft:max_stack_size": 16}
   }
 }

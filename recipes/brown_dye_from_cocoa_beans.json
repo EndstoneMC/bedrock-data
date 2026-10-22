@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brown_dye_from_cocoa_beans",
-    "net_ids": {"crafting_table": 587},
+    "net_ids": {"crafting_table": 662},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

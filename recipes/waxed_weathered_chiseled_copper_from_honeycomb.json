@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxed_weathered_chiseled_copper_from_honeycomb",
-    "net_ids": {"crafting_table": 359},
+    "net_ids": {"crafting_table": 357},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 2,

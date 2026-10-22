@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "TrapdoorBirch_recipeId",
-    "net_ids": {"crafting_table": 2721},
+    "net_ids": {"crafting_table": 2723},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

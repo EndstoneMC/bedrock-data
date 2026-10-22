@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:jungle_wooden_slab",
-    "net_ids": {"crafting_table": 198},
+    "net_ids": {"crafting_table": 72},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

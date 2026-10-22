@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:lightning_rod",
-    "net_ids": {"crafting_table": 1162},
+    "net_ids": {"crafting_table": 625},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

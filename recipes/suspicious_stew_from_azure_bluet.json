@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:suspicious_stew_from_azure_bluet",
-    "net_ids": {"crafting_table": 501},
+    "net_ids": {"crafting_table": 497},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

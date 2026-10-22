@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab2_smoothsandstone_smooth_recipeId",
-    "net_ids": {"crafting_table": 2743},
+    "net_ids": {"crafting_table": 2745},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

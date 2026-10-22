@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_deepslate_slab_from_cobbled_deepslate_stonecut",
-    "net_ids": {"stonecutter": 845},
+    "net_ids": {"stonecutter": 1107},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

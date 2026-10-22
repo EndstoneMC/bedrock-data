@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:iron_pickaxe",
-    "net_ids": {"crafting_table": 1066},
+    "net_ids": {"crafting_table": 874},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

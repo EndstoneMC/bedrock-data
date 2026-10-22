@@ -10,7 +10,7 @@
     "scale": 0.05,
     "map_water_color": "#14559ba5",
     "rain": true,
-    "tags": ["frozen", "ice", "ice_plains", "overworld"],
+    "tags": ["frozen", "ice", "ice_plains", "overworld", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "spawns_snow_foxes", "spawns_white_rabbits"],
     "chunk_gen_data": {
       "minecraft:climate": {
         "ash": {"$float": 0},
@@ -147,6 +147,50 @@
                   "gridStepSize": 1,
                   "maxValue": "16.000000",
                   "maxValueType": {"$byte": 61},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                }
+              ],
+              "evalOrder": true,
+              "iterations": "1.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:firefly_bush_water_cluster_feature",
+            "identifier": "minecraft:overworld_after_surface_firefly_bush_water_cluster",
+            "pass": "after_surface_pass",
+            "scatter": {
+              "chanceDenominator": 8,
+              "chanceNumerator": 1,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "0.000000",
+                  "minValueType": {"$byte": 61}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "query.heightmap(variable.worldx, variable.worldz)",
+                  "minValueType": {"$byte": 40}
+                },
+                {
+                  "distribution": false,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
                   "minValue": "0.000000",
                   "minValueType": {"$byte": 61}
                 }
@@ -1786,94 +1830,6 @@
           },
           {
             "canUseInternalFeature": true,
-            "feature": "minecraft:underground_cave_carver_feature",
-            "identifier": "minecraft:overworld_cave_carver_feature",
-            "pass": "pregeneration_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                }
-              ],
-              "evalOrder": false,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:underground_extra_cave_carver_feature",
-            "identifier": "minecraft:overworld_extra_cave_carver_feature",
-            "pass": "pregeneration_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                }
-              ],
-              "evalOrder": false,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
             "feature": "minecraft:deepslate_feature",
             "identifier": "minecraft:overworld_underground_deepslate_feature",
             "pass": "before_underground_pass",
@@ -2133,6 +2089,94 @@
               ],
               "evalOrder": true,
               "iterations": "1.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:underground_cave_carver_feature",
+            "identifier": "minecraft:overworld_cave_carver_feature",
+            "pass": "pregeneration_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                }
+              ],
+              "evalOrder": false,
+              "iterations": "0.000000",
+              "iterationsType": {"$byte": 61}
+            }
+          },
+          {
+            "canUseInternalFeature": true,
+            "feature": "minecraft:underground_extra_cave_carver_feature",
+            "identifier": "minecraft:overworld_extra_cave_carver_feature",
+            "pass": "pregeneration_pass",
+            "scatter": {
+              "chanceDenominator": 0,
+              "chanceNumerator": 0,
+              "chancePercent": "100.000000",
+              "chancePercentType": {"$byte": 61},
+              "coordinates": [
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                },
+                {
+                  "distribution": true,
+                  "gridOffset": 0,
+                  "gridStepSize": 1,
+                  "maxValue": "",
+                  "maxValueType": {"$byte": -1},
+                  "minValue": "",
+                  "minValueType": {"$byte": -1}
+                }
+              ],
+              "evalOrder": false,
+              "iterations": "0.000000",
               "iterationsType": {"$byte": 61}
             }
           }

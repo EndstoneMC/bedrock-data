@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:speckled_melon",
-    "net_ids": {"crafting_table": 772},
+    "net_ids": {"crafting_table": 1041},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#905957a5",
     "rain": false,
-    "tags": ["nether", "nether_wastes", "spawn_endermen", "spawn_few_piglins", "spawn_ghast", "spawn_magma_cubes", "spawn_zombified_piglin"],
+    "tags": ["nether", "nether_wastes", "spawn_endermen", "spawn_few_piglins", "spawn_ghast", "spawn_magma_cubes", "spawns_nether_mobs", "spawn_zombified_piglin", "spawns_warm_variant_farm_animals"],
     "chunk_gen_data": {
       "minecraft:climate": {
         "ash": {"$float": 0},

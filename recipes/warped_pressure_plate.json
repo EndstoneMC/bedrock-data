@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:warped_pressure_plate",
-    "net_ids": {"crafting_table": 1037},
+    "net_ids": {"crafting_table": 843},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

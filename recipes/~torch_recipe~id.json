@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:Torch_recipeId",
-    "net_ids": {"crafting_table": 1354},
+    "net_ids": {"crafting_table": 1343},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

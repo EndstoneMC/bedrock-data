@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#62529ea5",
     "rain": false,
-    "tags": ["the_end"],
+    "tags": ["the_end", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs"],
     "chunk_gen_data": {
       "minecraft:climate": {
         "ash": {"$float": 0},

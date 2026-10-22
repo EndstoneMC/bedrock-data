@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:deepslate_brick_stairs_from_polished_deepslate_stonecut",
-    "net_ids": {"stonecutter": 1083},
+    "net_ids": {"stonecutter": 1079},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

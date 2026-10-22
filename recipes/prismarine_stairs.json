@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:prismarine_stairs",
-    "net_ids": {"crafting_table": 682},
+    "net_ids": {"crafting_table": 1043},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

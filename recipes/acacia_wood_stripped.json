@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:acacia_wood_stripped",
-    "net_ids": {"crafting_table": 521},
+    "net_ids": {"crafting_table": 534},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

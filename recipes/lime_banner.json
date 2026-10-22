@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:lime_banner",
-    "net_ids": {"crafting_table": 65},
+    "net_ids": {"crafting_table": 51},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

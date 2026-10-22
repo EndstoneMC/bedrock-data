@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:tuff_brick_wall",
-    "net_ids": {"crafting_table": 449},
+    "net_ids": {"crafting_table": 383},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
