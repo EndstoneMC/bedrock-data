@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smithing_table_from_mangrove_planks",
-    "net_ids": {"crafting_table": 1203},
+    "net_ids": {"crafting_table": 1202},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

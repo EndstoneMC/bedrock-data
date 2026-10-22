@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:purpur_stairs",
-    "net_ids": {"crafting_table": 617},
+    "net_ids": {"crafting_table": 925},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

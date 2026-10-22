@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab3_polished_andesite_andesitesmooth_recipeId",
-    "net_ids": {"crafting_table": 2749},
+    "net_ids": {"crafting_table": 2751},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

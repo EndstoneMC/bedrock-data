@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:lapis_lazuli",
-    "net_ids": {"crafting_table": 951},
+    "net_ids": {"crafting_table": 613},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

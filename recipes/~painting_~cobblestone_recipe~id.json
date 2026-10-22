@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "Painting_Cobblestone_recipeId",
-    "net_ids": {"crafting_table": 2732},
+    "net_ids": {"crafting_table": 2734},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

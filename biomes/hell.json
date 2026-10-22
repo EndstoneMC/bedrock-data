@@ -12,249 +12,64 @@
     "rain": false,
     "tags": ["nether", "nether_wastes", "spawn_endermen", "spawn_few_piglins", "spawn_ghast", "spawn_magma_cubes", "spawns_nether_mobs", "spawn_zombified_piglin", "spawns_warm_variant_farm_animals"],
     "chunk_gen_data": {
-      "minecraft:climate": {
-        "ash": {"$float": 0},
-        "blue_spores": {"$float": 0},
-        "downfall": {"$float": 0},
-        "red_spores": {"$float": 0},
-        "snow_accumulation_max": 0.125,
-        "snow_accumulation_min": {"$float": 0},
-        "temperature": {"$float": 2},
-        "white_ash": {"$float": 0}
-      },
-      "minecraft:consolidated_features": {
-        "features": [
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:underwater_magma_underground_feature",
-            "identifier": "minecraft:overworld_underwater_magma_feature",
-            "pass": "after_surface_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "16.000000",
-                  "maxValueType": {"$byte": 61},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "120.000000",
-                  "maxValueType": {"$byte": 61},
-                  "minValue": "-64.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "16.000000",
-                  "maxValueType": {"$byte": 61},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                }
-              ],
-              "evalOrder": true,
-              "iterations": "Math.Random(18, 30)",
-              "iterationsType": {"$byte": 33}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:coal_ore_feature",
-            "identifier": "minecraft:overworld_underground_coal_ore_feature",
-            "pass": "underground_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                }
-              ],
-              "evalOrder": true,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:iron_ore_feature",
-            "identifier": "minecraft:overworld_underground_iron_ore_feature",
-            "pass": "underground_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                }
-              ],
-              "evalOrder": true,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:nether_cave_carver_feature",
-            "identifier": "minecraft:nether_cave_carver_feature",
-            "pass": "pregeneration_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "",
-                  "minValueType": {"$byte": -1}
-                }
-              ],
-              "evalOrder": false,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          }
+      "climate": {"temperature": 2, "downfall": 0, "red_spore_density": 0, "blue_spore_density": 0, "ash_density": 0, "white_ash_density": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
+      "consolidated_features": {
+        "after_surface_pass": [
+          "minecraft:overworld_underwater_magma_feature"
+        ],
+        "underground_pass": [
+          "minecraft:overworld_underground_coal_ore_feature",
+          "minecraft:overworld_underground_iron_ore_feature"
+        ],
+        "pregeneration_pass": [
+          "minecraft:nether_cave_carver_feature"
         ]
       },
-      "minecraft:multinoise_generation_rules": {
-        "target_altitude": {"$float": 0},
-        "target_humidity": {"$float": 0},
-        "target_temperature": {"$float": 0},
-        "target_weirdness": {"$float": 0},
-        "weight": {"$float": 0}
-      },
-      "minecraft:surface_material_adjustments": {
+      "surface_material_adjustments": {
         "adjustments": [
           {
-            "adjustedMaterials": {
-              "foundationBlock": {},
-              "midBlock": {},
-              "seaBlock": {},
-              "seaFloorBlock": {"name": "minecraft:gravel"},
-              "seaFloorDepth": 0,
-              "topBlock": {"name": "minecraft:gravel"}
-            },
-            "heightMax": "variable.sea_level + 2",
-            "heightMaxType": {"$byte": 43},
-            "heightMin": "variable.sea_level - 3",
-            "heightMinType": {"$byte": 43},
-            "noiseFreqScale": 0.03125,
-            "noiseLowerBound": {"$float": -1},
-            "noiseUpperBound": -0.4
+            "noise_freq_scale": 0.03125,
+            "noise_lower_bound": -1,
+            "noise_upper_bound": -0.4,
+            "height_min_type": 73,
+            "height_min": "variable.sea_level - 3",
+            "height_max_type": 73,
+            "height_max": "variable.sea_level + 2",
+            "adjusted_materials": {
+              "top_block": {"name": "minecraft:gravel", "states": {}},
+              "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
+              "sea_floor_depth": 0
+            }
           },
           {
-            "adjustedMaterials": {
-              "foundationBlock": {},
-              "midBlock": {"name": "minecraft:soul_sand"},
-              "seaBlock": {},
-              "seaFloorBlock": {"name": "minecraft:soul_sand"},
-              "seaFloorDepth": 0,
-              "topBlock": {"name": "minecraft:soul_sand"}
-            },
-            "heightMax": "variable.sea_level + 2",
-            "heightMaxType": {"$byte": 43},
-            "heightMin": "variable.sea_level - 3",
-            "heightMinType": {"$byte": 43},
-            "noiseFreqScale": 0.03125,
-            "noiseLowerBound": 0.4,
-            "noiseUpperBound": {"$float": 1}
+            "noise_freq_scale": 0.03125,
+            "noise_lower_bound": 0.4,
+            "noise_upper_bound": 1,
+            "height_min_type": 73,
+            "height_min": "variable.sea_level - 3",
+            "height_max_type": 73,
+            "height_max": "variable.sea_level + 2",
+            "adjusted_materials": {
+              "top_block": {"name": "minecraft:soul_sand", "states": {}},
+              "mid_block": {"name": "minecraft:soul_sand", "states": {}},
+              "sea_floor_block": {"name": "minecraft:soul_sand", "states": {}},
+              "sea_floor_depth": 0
+            }
           }
         ]
       },
-      "minecraft:surface_parameters": {
-        "foundationBlock": {"name": "minecraft:netherrack"},
-        "midBlock": {"name": "minecraft:netherrack"},
-        "seaBlock": {"name": "minecraft:lava"},
-        "seaFloorBlock": {"name": "minecraft:netherrack"},
-        "seaFloorDepth": 7,
-        "topBlock": {"name": "minecraft:netherrack"}
-      }
+      "surface_materials": {
+        "top_block": {"name": "minecraft:netherrack", "states": {}},
+        "mid_block": {"name": "minecraft:netherrack", "states": {}},
+        "sea_floor_block": {"name": "minecraft:netherrack", "states": {}},
+        "foundation_block": {"name": "minecraft:netherrack", "states": {}},
+        "sea_block": {"name": "minecraft:lava", "states": {"liquid_depth": 0}},
+        "sea_floor_depth": 7
+      },
+      "has_swamp_surface": false,
+      "has_frozen_ocean_surface": false,
+      "has_the_end_surface": false,
+      "multinoise_gen_rules": {"temperature": 0, "humidity": 0, "altitude": 0, "weirdness": 0, "weight": 0}
     }
   }
 }

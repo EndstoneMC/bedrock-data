@@ -32,16 +32,16 @@
     "consumer_component": false,
     "tags": [],
     "permutations": [
-      {"states": {"hanging": false, "propagule_stage": 0}, "network_id": -1765922558, "data": 0, "outline": [0.125, 0, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": false, "propagule_stage": 1}, "network_id": -1827397381, "data": 1, "outline": [0.125, 0, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": false, "propagule_stage": 2}, "network_id": -1642972912, "data": 2, "outline": [0.125, 0, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": false, "propagule_stage": 3}, "network_id": -1704447735, "data": 3, "outline": [0.125, 0, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": false, "propagule_stage": 4}, "network_id": -2011821850, "data": 4, "outline": [0.125, 0, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": true, "propagule_stage": 0}, "network_id": -1906414583, "data": 8, "outline": [0.125, 0.75, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0.75, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.75, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": true, "propagule_stage": 1}, "network_id": -1844939760, "data": 9, "outline": [0.125, 0.625, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0.625, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.625, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": true, "propagule_stage": 2}, "network_id": -2029364229, "data": 10, "outline": [0.125, 0.4375, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0.4375, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.4375, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": true, "propagule_stage": 3}, "network_id": -1967889406, "data": 11, "outline": [0.125, 0.1875, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0.1875, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.1875, 0.375, 0.625, 1, 0.625]},
-      {"states": {"hanging": true, "propagule_stage": 4}, "network_id": 2142653421, "data": 12, "outline": [0.125, 0, 0.125, 0.375, 1, 0.375], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]}
+      {"states": {"hanging": false, "propagule_stage": 0}, "network_id": -1765922558, "data": 0, "outline": [0.19166666, 0, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": false, "propagule_stage": 1}, "network_id": -1827397381, "data": 1, "outline": [0.19166666, 0, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": false, "propagule_stage": 2}, "network_id": -1642972912, "data": 2, "outline": [0.19166666, 0, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": false, "propagule_stage": 3}, "network_id": -1704447735, "data": 3, "outline": [0.19166666, 0, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": false, "propagule_stage": 4}, "network_id": -2011821850, "data": 4, "outline": [0.19166666, 0, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": true, "propagule_stage": 0}, "network_id": -1906414583, "data": 8, "outline": [0.19166666, 0.75, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0.75, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.75, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": true, "propagule_stage": 1}, "network_id": -1844939760, "data": 9, "outline": [0.19166666, 0.625, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0.625, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.625, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": true, "propagule_stage": 2}, "network_id": -2029364229, "data": 10, "outline": [0.19166666, 0.4375, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0.4375, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.4375, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": true, "propagule_stage": 3}, "network_id": -1967889406, "data": 11, "outline": [0.19166666, 0.1875, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0.1875, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0.1875, 0.375, 0.625, 1, 0.625]},
+      {"states": {"hanging": true, "propagule_stage": 4}, "network_id": 2142653421, "data": 12, "outline": [0.19166666, 0, 0.25833333, 0.44166666, 1, 0.5083333], "visual_shape": [0.375, 0, 0.375, 0.625, 1, 0.625], "ui_shape": [0.375, 0, 0.375, 0.625, 1, 0.625]}
     ]
   }
 }

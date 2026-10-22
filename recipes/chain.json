@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chain",
-    "net_ids": {"crafting_table": 1153},
+    "net_ids": {"crafting_table": 1131},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

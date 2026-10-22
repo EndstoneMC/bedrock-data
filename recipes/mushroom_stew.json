@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mushroom_stew",
-    "net_ids": {"crafting_table": 697},
+    "net_ids": {"crafting_table": 723},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

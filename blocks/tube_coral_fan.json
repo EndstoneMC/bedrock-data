@@ -19,7 +19,7 @@
     "full_support_faces": 0,
     "should_connect_to_redstone": [false, false, false, false, false],
     "collision_shapes": [],
-    "outline": [0.109999985, 0, 0.109999985, 0.71000004, 0.4, 0.71000004],
+    "outline": [0.01666665, 0, 0.08333333, 0.6166667, 0.4, 0.68333334],
     "visual_shape": [0.19999999, 0, 0.19999999, 0.8, 0.4, 0.8],
     "ui_shape": [0.19999999, 0, 0.19999999, 0.8, 0.4, 0.8],
     "liquid_clip_shape": [0, 0, 0, 0, 0, 0],

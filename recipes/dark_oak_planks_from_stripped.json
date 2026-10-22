@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dark_oak_planks_from_stripped",
-    "net_ids": {"crafting_table": 76},
+    "net_ids": {"crafting_table": 231},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

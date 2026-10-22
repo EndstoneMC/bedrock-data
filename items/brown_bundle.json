@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:brown_bundle",
-    "id": 261,
+    "id": 270,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,
@@ -31,7 +31,7 @@
         "liquid_clipped": false,
         "max_stack_size": 1,
         "minecraft:icon": {
-          "textures": {"default": "bundle_brown"}
+          "textures": {"bundle_open_back": "bundle_brown_open_back", "bundle_open_front": "bundle_brown_open_front", "default": "bundle_brown"}
         },
         "mining_speed": {"$float": 1},
         "should_despawn": true,

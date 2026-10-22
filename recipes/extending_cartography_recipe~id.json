@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "extending_cartography_recipeId",
-    "net_ids": {"cartography_table": 2859},
+    "net_ids": {"cartography_table": 2861},
     "type": "MapExtendingRecipe",
     "uuid": "8b36268c-1829-483c-a0f1-993b7156a8f2",
     "priority": 0,

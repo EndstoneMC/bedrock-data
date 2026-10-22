@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "wool_dye_wool_13_4",
-    "net_ids": {"crafting_table": 1460},
+    "net_ids": {"crafting_table": 1462},
     "type": "ShapelessRecipe",
     "priority": 50,
     "width": 2,

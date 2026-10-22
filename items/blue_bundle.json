@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:blue_bundle",
-    "id": 271,
+    "id": 259,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,
@@ -31,7 +31,7 @@
         "liquid_clipped": false,
         "max_stack_size": 1,
         "minecraft:icon": {
-          "textures": {"default": "bundle_blue"}
+          "textures": {"bundle_open_back": "bundle_blue_open_back", "bundle_open_front": "bundle_blue_open_front", "default": "bundle_blue"}
         },
         "mining_speed": {"$float": 1},
         "should_despawn": true,

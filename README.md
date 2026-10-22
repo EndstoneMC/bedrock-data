@@ -1,5 +1,5 @@
-# Minecraft: Bedrock Edition Data (r21_u7)
+# Minecraft: Bedrock Edition Data (r21_u8)
 
-- **Current Release:** r21_u7
-- **Minecraft Version:** 1.21.73.01 (stable)
-- **Network Version:** 786
+- **Current Release:** r21_u8
+- **Minecraft Version:** 1.21.84.1 (stable)
+- **Network Version:** 800

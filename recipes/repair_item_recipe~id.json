@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "repair_item_recipeId",
-    "net_ids": {"crafting_table": 2863},
+    "net_ids": {"crafting_table": 2865},
     "type": "RepairItemRecipe",
     "uuid": "00000000-0000-0000-0000-000000000001",
     "priority": 0,

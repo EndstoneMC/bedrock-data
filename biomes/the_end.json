@@ -12,153 +12,19 @@
     "rain": false,
     "tags": ["the_end", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs"],
     "chunk_gen_data": {
-      "minecraft:climate": {
-        "ash": {"$float": 0},
-        "blue_spores": {"$float": 0},
-        "downfall": 0.5,
-        "red_spores": {"$float": 0},
-        "snow_accumulation_max": 0.125,
-        "snow_accumulation_min": {"$float": 0},
-        "temperature": 0.5,
-        "white_ash": {"$float": 0}
-      },
-      "minecraft:consolidated_features": {
-        "features": [
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:underwater_magma_underground_feature",
-            "identifier": "minecraft:overworld_underwater_magma_feature",
-            "pass": "after_surface_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "16.000000",
-                  "maxValueType": {"$byte": 61},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "120.000000",
-                  "maxValueType": {"$byte": 61},
-                  "minValue": "-64.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": true,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "16.000000",
-                  "maxValueType": {"$byte": 61},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                }
-              ],
-              "evalOrder": true,
-              "iterations": "Math.Random(18, 30)",
-              "iterationsType": {"$byte": 33}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:coal_ore_feature",
-            "identifier": "minecraft:overworld_underground_coal_ore_feature",
-            "pass": "underground_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                }
-              ],
-              "evalOrder": true,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          },
-          {
-            "canUseInternalFeature": true,
-            "feature": "minecraft:iron_ore_feature",
-            "identifier": "minecraft:overworld_underground_iron_ore_feature",
-            "pass": "underground_pass",
-            "scatter": {
-              "chanceDenominator": 0,
-              "chanceNumerator": 0,
-              "chancePercent": "100.000000",
-              "chancePercentType": {"$byte": 61},
-              "coordinates": [
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                },
-                {
-                  "distribution": false,
-                  "gridOffset": 0,
-                  "gridStepSize": 1,
-                  "maxValue": "",
-                  "maxValueType": {"$byte": -1},
-                  "minValue": "0.000000",
-                  "minValueType": {"$byte": 61}
-                }
-              ],
-              "evalOrder": true,
-              "iterations": "0.000000",
-              "iterationsType": {"$byte": 61}
-            }
-          }
+      "climate": {"temperature": 0.5, "downfall": 0.5, "red_spore_density": 0, "blue_spore_density": 0, "ash_density": 0, "white_ash_density": 0, "snow_accumulation_min": 0, "snow_accumulation_max": 0.125},
+      "consolidated_features": {
+        "after_surface_pass": [
+          "minecraft:overworld_underwater_magma_feature"
+        ],
+        "underground_pass": [
+          "minecraft:overworld_underground_coal_ore_feature",
+          "minecraft:overworld_underground_iron_ore_feature"
         ]
       },
-      "minecraft:the_end_surface": {}
+      "has_swamp_surface": false,
+      "has_frozen_ocean_surface": false,
+      "has_the_end_surface": true
     }
   }
 }

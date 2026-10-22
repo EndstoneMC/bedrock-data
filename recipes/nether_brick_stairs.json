@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:nether_brick_stairs",
-    "net_ids": {"crafting_table": 748},
+    "net_ids": {"crafting_table": 1060},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

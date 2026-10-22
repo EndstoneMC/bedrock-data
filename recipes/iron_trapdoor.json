@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:iron_trapdoor",
-    "net_ids": {"crafting_table": 1025},
+    "net_ids": {"crafting_table": 868},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

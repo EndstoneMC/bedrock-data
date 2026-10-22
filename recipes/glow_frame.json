@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:glow_frame",
-    "net_ids": {"crafting_table": 996},
+    "net_ids": {"crafting_table": 747},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

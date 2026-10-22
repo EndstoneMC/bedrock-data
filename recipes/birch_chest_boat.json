@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:birch_chest_boat",
-    "net_ids": {"crafting_table": 1108},
+    "net_ids": {"crafting_table": 897},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_quartz_lines",
-    "net_ids": {"stonecutter": 306},
+    "net_ids": {"stonecutter": 327},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 1,

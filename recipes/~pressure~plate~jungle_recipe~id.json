@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "PressurePlateJungle_recipeId",
-    "net_ids": {"crafting_table": 2718},
+    "net_ids": {"crafting_table": 2720},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

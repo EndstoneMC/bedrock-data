@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_exposed_cut_copper_to_exposed_chiseled_copper",
-    "net_ids": {"stonecutter": 438},
+    "net_ids": {"stonecutter": 431},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

@@ -32,8 +32,8 @@
     "consumer_component": false,
     "tags": ["plant"],
     "permutations": [
-      {"states": {"upper_block_bit": false}, "network_id": -119440047, "data": 0, "outline": [0.15, 0, 0.15, 0.54999995, 1, 0.54999995], "visual_shape": [0.3, 0, 0.3, 0.7, 1, 0.7], "ui_shape": [0.3, 0, 0.3, 0.7, 1, 0.7]},
-      {"states": {"upper_block_bit": true}, "network_id": -1174746618, "data": 1, "outline": [0.25, 0, 0.19, 0.65, 0.6, 0.59], "visual_shape": [0.3, 0, 0.3, 0.7, 0.6, 0.7], "ui_shape": [0.3, 0, 0.3, 0.7, 0.6, 0.7]}
+      {"states": {"upper_block_bit": false}, "network_id": -119440047, "data": 0, "outline": [0.116666675, 0, 0.18333335, 0.51666665, 1, 0.5833333], "visual_shape": [0.3, 0, 0.3, 0.7, 1, 0.7], "ui_shape": [0.3, 0, 0.3, 0.7, 1, 0.7]},
+      {"states": {"upper_block_bit": true}, "network_id": -1174746618, "data": 1, "outline": [0.116666675, 0, 0.18333335, 0.51666665, 0.6, 0.5833333], "visual_shape": [0.3, 0, 0.3, 0.7, 0.6, 0.7], "ui_shape": [0.3, 0, 0.3, 0.7, 0.6, 0.7]}
     ]
   }
 }

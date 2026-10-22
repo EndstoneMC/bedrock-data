@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:iron_leggings",
-    "net_ids": {"crafting_table": 1097},
+    "net_ids": {"crafting_table": 569},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

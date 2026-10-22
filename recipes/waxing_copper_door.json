@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:waxing_copper_door",
-    "net_ids": {"crafting_table": 468},
+    "net_ids": {"crafting_table": 393},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 2,
