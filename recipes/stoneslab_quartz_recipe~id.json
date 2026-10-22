@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab_quartz_recipeId",
-    "net_ids": {"crafting_table": 2742},
+    "net_ids": {"crafting_table": 3136},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

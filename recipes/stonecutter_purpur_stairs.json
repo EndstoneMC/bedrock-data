@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_purpur_stairs",
-    "net_ids": {"stonecutter": 1129},
+    "net_ids": {"stonecutter": 903},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,

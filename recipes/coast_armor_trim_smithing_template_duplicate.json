@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:coast_armor_trim_smithing_template_duplicate",
-    "net_ids": {"crafting_table": 904},
+    "net_ids": {"crafting_table": 1022},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

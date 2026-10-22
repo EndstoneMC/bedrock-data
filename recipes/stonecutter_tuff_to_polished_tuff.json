@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_tuff_to_polished_tuff",
-    "net_ids": {"stonecutter": 426},
+    "net_ids": {"stonecutter": 487},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

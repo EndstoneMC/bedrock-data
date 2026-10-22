@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:dried_ghast",
+    "net_ids": {"crafting_table": 3},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:ghast_tear"},
+      "B": {"item": "minecraft:soul_sand"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:dried_ghast", "block": {"name": "minecraft:dried_ghast", "states": {"minecraft:cardinal_direction": "south", "rehydration_level": 0}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:ghast_tear"}
+      ]
+    }
+  }
+}

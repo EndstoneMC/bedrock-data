@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crimson_hyphae",
-    "net_ids": {"crafting_table": 1012},
+    "net_ids": {"crafting_table": 938},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

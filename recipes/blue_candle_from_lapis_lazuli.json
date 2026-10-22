@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:blue_candle_from_lapis_lazuli",
-    "net_ids": {"crafting_table": 913},
+    "net_ids": {"crafting_table": 568},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

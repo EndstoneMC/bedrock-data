@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "PressurePlateSpruce_recipeId",
-    "net_ids": {"crafting_table": 2722},
+    "net_ids": {"crafting_table": 3116},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

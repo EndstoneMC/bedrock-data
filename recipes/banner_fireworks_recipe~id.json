@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "banner_fireworks_recipeId",
-    "net_ids": {"crafting_table": 2857},
+    "net_ids": {"crafting_table": 3251},
     "type": "FireworksRecipe",
     "uuid": "00000000-0000-0000-0000-000000000002",
     "priority": 0,

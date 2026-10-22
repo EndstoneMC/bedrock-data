@@ -41,7 +41,7 @@
         "minimum_critical_power": {"$float": 1},
         "projectile_entity": "minecraft:arrow<>"
       },
-      "minecraft:wearable": {"protection": 0, "slot": "slot.weapon.offhand"}
+      "minecraft:wearable": {"hides_player_location": false, "protection": 0, "slot": "slot.weapon.offhand"}
     }
   }
 }

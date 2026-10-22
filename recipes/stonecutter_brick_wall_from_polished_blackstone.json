@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_brick_wall_from_polished_blackstone",
-    "net_ids": {"stonecutter": 607},
+    "net_ids": {"stonecutter": 650},
     "type": "ShapelessRecipe",
     "priority": 2,
     "width": 1,

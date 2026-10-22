@@ -67,6 +67,13 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
+        "before_surface_pass": [
+          "minecraft:meadow_before_surface_wildflowers_feature_rules"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -76,13 +83,6 @@
           "minecraft:overworld_surface_clay_feature",
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
-        ],
-        "before_surface_pass": [
-          "minecraft:meadow_before_surface_wildflowers_feature_rules"
         ]
       },
       "mountain_params": {

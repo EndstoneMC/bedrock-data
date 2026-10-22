@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:purpur_slab",
-    "net_ids": {"crafting_table": 16},
+    "net_ids": {"crafting_table": 25},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "harness_color_2_16",
+    "net_ids": {"crafting_table": 2713},
+    "type": "UserDataShapelessRecipe",
+    "uuid": "b3840292-a2a7-4762-a814-32e3e7ee7dc0",
+    "priority": 1,
+    "width": 2,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:green_harness"},
+      {"item": "minecraft:black_dye"}
+    ],
+    "results": [
+      {"item": "minecraft:black_harness"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:dried_ghast", "data": 0}
+      ]
+    }
+  }
+}

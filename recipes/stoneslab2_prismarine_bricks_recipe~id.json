@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "stoneslab2_prismarine_bricks_recipeId",
-    "net_ids": {"crafting_table": 2745},
+    "net_ids": {"crafting_table": 3139},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

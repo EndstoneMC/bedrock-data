@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "harness_color_15",
+    "net_ids": {"crafting_table": 2452},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "BCB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:leather"},
+      "B": {"item": "minecraft:glass", "data": 0},
+      "C": {"item": "minecraft:white_wool", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:white_harness"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:dried_ghast", "data": 0}
+      ]
+    }
+  }
+}

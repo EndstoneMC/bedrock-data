@@ -1,0 +1,13 @@
+{
+  "format_version": "1.0.0",
+  "entity": {
+    "identifier": "minecraft:happy_ghast",
+    "rid": 147,
+    "bid": "",
+    "has_spawn_egg": true,
+    "summonable": true,
+    "properties": {
+      "minecraft:can_move": {"type": "bool"}
+    }
+  }
+}

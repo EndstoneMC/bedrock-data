@@ -957,6 +957,7 @@
           {"item": "minecraft:dragon_egg", "block": {"name": "minecraft:dragon_egg", "states": {}}, "block_data": 0},
           {"item": "minecraft:turtle_egg", "block": {"name": "minecraft:turtle_egg", "states": {"cracked_state": "no_cracks", "turtle_egg_count": "one_egg"}}, "block_data": 0},
           {"item": "minecraft:sniffer_egg", "block": {"name": "minecraft:sniffer_egg", "states": {"cracked_state": "no_cracks"}}, "block_data": 0},
+          {"item": "minecraft:dried_ghast", "block": {"name": "minecraft:dried_ghast", "states": {"minecraft:cardinal_direction": "south", "rehydration_level": 0}}, "block_data": 0},
           {"item": "minecraft:frog_spawn", "block": {"name": "minecraft:frog_spawn", "states": {}}, "block_data": 0},
           {"item": "minecraft:pearlescent_froglight", "block": {"name": "minecraft:pearlescent_froglight", "states": {"pillar_axis": "y"}}, "block_data": 0},
           {"item": "minecraft:verdant_froglight", "block": {"name": "minecraft:verdant_froglight", "states": {"pillar_axis": "y"}}, "block_data": 0},
@@ -1043,7 +1044,8 @@
           {"item": "minecraft:breeze_spawn_egg"},
           {"item": "minecraft:armadillo_spawn_egg"},
           {"item": "minecraft:bogged_spawn_egg"},
-          {"item": "minecraft:creaking_spawn_egg"}
+          {"item": "minecraft:creaking_spawn_egg"},
+          {"item": "minecraft:happy_ghast_spawn_egg"}
         ]
       },
       {"name": "",
@@ -1188,7 +1190,8 @@
         "items": [
           {"item": "minecraft:bow"},
           {"item": "minecraft:crossbow"},
-          {"item": "minecraft:mace"}
+          {"item": "minecraft:mace"},
+          {"item": "minecraft:trident"}
         ]
       },
       {"name": "itemGroup.name.arrow", "icon": {"item": "minecraft:arrow"},
@@ -1301,6 +1304,26 @@
           {"item": "minecraft:saddle"}
         ]
       },
+      {"name": "itemGroup.name.harnesses", "icon": {"item": "minecraft:white_harness"},
+        "items": [
+          {"item": "minecraft:white_harness"},
+          {"item": "minecraft:light_gray_harness"},
+          {"item": "minecraft:gray_harness"},
+          {"item": "minecraft:black_harness"},
+          {"item": "minecraft:brown_harness"},
+          {"item": "minecraft:red_harness"},
+          {"item": "minecraft:orange_harness"},
+          {"item": "minecraft:yellow_harness"},
+          {"item": "minecraft:lime_harness"},
+          {"item": "minecraft:green_harness"},
+          {"item": "minecraft:cyan_harness"},
+          {"item": "minecraft:light_blue_harness"},
+          {"item": "minecraft:blue_harness"},
+          {"item": "minecraft:purple_harness"},
+          {"item": "minecraft:magenta_harness"},
+          {"item": "minecraft:pink_harness"}
+        ]
+      },
       {"name": "itemGroup.name.bundles", "icon": {"item": "minecraft:bundle"},
         "items": [
           {"item": "minecraft:bundle"},
@@ -1333,7 +1356,6 @@
       {"name": "",
         "items": [
           {"item": "minecraft:wolf_armor"},
-          {"item": "minecraft:trident"},
           {"item": "minecraft:turtle_helmet"},
           {"item": "minecraft:elytra"},
           {"item": "minecraft:totem_of_undying"},
@@ -1662,7 +1684,9 @@
           {"item": "minecraft:music_disc_relic"},
           {"item": "minecraft:music_disc_creator"},
           {"item": "minecraft:music_disc_creator_music_box"},
-          {"item": "minecraft:music_disc_precipice"}
+          {"item": "minecraft:music_disc_precipice"},
+          {"item": "minecraft:music_disc_tears"},
+          {"item": "minecraft:music_disc_lava_chicken"}
         ]
       },
       {"name": "",

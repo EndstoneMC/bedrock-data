@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:chiseled_tuff_bricks",
-    "net_ids": {"crafting_table": 428},
+    "net_ids": {"crafting_table": 477},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

@@ -64,6 +64,10 @@
           "minecraft:overworld_underground_redstone_ore_lower_feature",
           "minecraft:overworld_underground_tuff_feature"
         ],
+        "pregeneration_pass": [
+          "minecraft:overworld_cave_carver_feature",
+          "minecraft:overworld_extra_cave_carver_feature"
+        ],
         "before_underground_pass": [
           "minecraft:overworld_underground_deepslate_feature"
         ],
@@ -72,10 +76,6 @@
           "minecraft:overworld_surface_clay_feature",
           "minecraft:overworld_surface_gravel_feature",
           "minecraft:overworld_surface_springs_feature"
-        ],
-        "pregeneration_pass": [
-          "minecraft:overworld_cave_carver_feature",
-          "minecraft:overworld_extra_cave_carver_feature"
         ]
       },
       "mountain_params": {
@@ -121,7 +121,7 @@
         "mid_block": {"name": "minecraft:snow", "states": {}},
         "sea_floor_block": {"name": "minecraft:gravel", "states": {}},
         "foundation_block": {"name": "minecraft:stone", "states": {}},
-        "sea_block": {"name": "minecraft:ice", "states": {}},
+        "sea_block": {"name": "minecraft:water", "states": {"liquid_depth": 0}},
         "sea_floor_depth": 7
       },
       "has_swamp_surface": false,

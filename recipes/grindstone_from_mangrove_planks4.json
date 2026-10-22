@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:grindstone_from_mangrove_planks4",
-    "net_ids": {"deprecated": 409},
+    "net_ids": {"deprecated": 362},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

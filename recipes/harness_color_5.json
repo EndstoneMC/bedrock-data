@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "harness_color_5",
+    "net_ids": {"crafting_table": 2651},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA",
+      "BCB"
+    ],
+    "key": {
+      "A": {"item": "minecraft:leather"},
+      "B": {"item": "minecraft:glass", "data": 0},
+      "C": {"item": "minecraft:purple_wool", "data": 0}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:purple_harness"}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:dried_ghast", "data": 0}
+      ]
+    }
+  }
+}

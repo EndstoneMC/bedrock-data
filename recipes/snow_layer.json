@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:snow_layer",
-    "net_ids": {"crafting_table": 943},
+    "net_ids": {"crafting_table": 728},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [
