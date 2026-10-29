@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_stained_hardened_clay9",
-    "net_ids": {"furnace": 3241},
+    "net_ids": {"furnace": 3245},
     "type": "ShapelessRecipe",
     "priority": 600,
     "width": 1,

@@ -15,6 +15,7 @@
     "lava_flammable": true,
     "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
     "is_solid": true,
+    "map_color": "#d1b1a1ff",
     "full_support_faces": 63,
     "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
     "should_connect_to_redstone": [false, false, false, false, false],
@@ -35,9 +36,9 @@
     "consumer_component": false,
     "tags": ["minecraft:is_axe_item_destructible", "wood"],
     "permutations": [
-      {"states": {"pillar_axis": "y"}, "network_id": 629722723, "data": 0, "map_color": "#d1b1a1ff"},
-      {"states": {"pillar_axis": "x"}, "network_id": -425583848, "data": 1, "map_color": "#a04d4eff"},
-      {"states": {"pillar_axis": "z"}, "network_id": 1685029294, "data": 2, "map_color": "#a04d4eff"}
+      {"states": {"pillar_axis": "y"}, "network_id": 629722723, "data": 0},
+      {"states": {"pillar_axis": "x"}, "network_id": -425583848, "data": 1},
+      {"states": {"pillar_axis": "z"}, "network_id": 1685029294, "data": 2}
     ]
   }
 }

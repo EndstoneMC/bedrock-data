@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smithing_netherite_sword",
-    "net_ids": {"smithing_table": 4444},
+    "net_ids": {"smithing_table": 4448},
     "type": "SmithingTransformRecipe",
     "uuid": "9d304ae7-8b66-4423-80a0-eea8d3abd2a5",
     "priority": 0,

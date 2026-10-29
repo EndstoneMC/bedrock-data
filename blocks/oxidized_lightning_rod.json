@@ -15,7 +15,7 @@
     "lava_flammable": false,
     "water_detection_rule": {"can_contain_liquid": true, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
     "is_solid": false,
-    "map_color": "#d87f33ff",
+    "map_color": "#167e86ff",
     "connection_rule": {"connections_from": 0, "enabled_directions": 60},
     "full_support_faces": 0,
     "should_connect_to_redstone": [true, true, true, true, true],

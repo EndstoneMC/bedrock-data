@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_fence_gate",
-    "net_ids": {"crafting_table": 2947},
+    "net_ids": {"crafting_table": 2951},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

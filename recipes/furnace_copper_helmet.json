@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_helmet",
-    "net_ids": {"furnace": 3072, "blast_furnace": 3073},
+    "net_ids": {"furnace": 3076, "blast_furnace": 3077},
     "type": "ShapelessRecipe",
     "priority": 150,
     "width": 1,

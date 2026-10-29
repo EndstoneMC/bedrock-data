@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_salmon",
-    "net_ids": {"smoker": 3217, "furnace": 3216, "soul_campfire": 3219, "campfire": 3218},
+    "net_ids": {"smoker": 3221, "furnace": 3220, "soul_campfire": 3223, "campfire": 3222},
     "type": "ShapelessRecipe",
     "priority": 20,
     "width": 1,

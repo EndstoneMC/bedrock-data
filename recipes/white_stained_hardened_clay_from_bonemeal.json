@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:white_stained_hardened_clay_from_bonemeal",
-    "net_ids": {"crafting_table": 3681},
+    "net_ids": {"crafting_table": 3685},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

@@ -1,10 +1,10 @@
 {
   "format_version": "1.0.0",
   "block": {
-    "identifier": "minecraft:packed_ice_bricks_chiseled",
+    "identifier": "minecraft:chiseled_packed_ice",
     "states": {},
     "default_state": {},
-    "name_hash": "8ae5eb6696753ca5",
+    "name_hash": "1bfbe541f5957cc4",
     "data": 0,
     "destroy_speed": 0.5,
     "explosion_resistance": 0.5,
@@ -24,19 +24,19 @@
     "visual_shape": [0, 0, 0, 1, 1, 1],
     "ui_shape": [0, 0, 0, 1, 1, 1],
     "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
-    "translation_key": "tile.packed_ice_bricks_chiseled.name",
+    "translation_key": "tile.chiseled_packed_ice.name",
     "block_id": 1513,
     "thickness": 0,
     "translucency": 0,
     "type_light_emission": 0,
-    "requires_correct_tool_for_drops": false,
+    "requires_correct_tool_for_drops": true,
     "tint_method": "none",
     "material_type": 23,
     "signal_source": false,
     "consumer_component": false,
     "tags": ["minecraft:is_pickaxe_item_destructible"],
     "definition": {
-      "vanilla_block_data": {"block_id": 1513, "material": "solid"},
+      "vanilla_block_data": {"block_id": 1513, "material": "solid", "requires_correct_tool_for_drops": true},
       "molangVersion": 13,
       "menu_category": {"group": "", "category": "nature", "is_hidden_in_commands": false},
       "components": {
@@ -70,7 +70,7 @@
       "blockTags": ["minecraft:is_pickaxe_item_destructible"]
     },
     "permutations": [
-      {"states": {}, "network_id": -910156898}
+      {"states": {}, "network_id": -2123236012}
     ]
   }
 }

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dripstone_block_from_pointed_dripstone",
-    "net_ids": {"crafting_table": 4655},
+    "net_ids": {"crafting_table": 4659},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

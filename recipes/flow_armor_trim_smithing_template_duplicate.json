@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:flow_armor_trim_smithing_template_duplicate",
-    "net_ids": {"crafting_table": 3821},
+    "net_ids": {"crafting_table": 3825},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

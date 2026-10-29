@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:exposed_chiseled_copper",
-    "net_ids": {"crafting_table": 3799},
+    "net_ids": {"crafting_table": 3803},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

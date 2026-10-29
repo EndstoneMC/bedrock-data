@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:diorite_stairs",
-    "net_ids": {"crafting_table": 3535},
+    "net_ids": {"crafting_table": 3539},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -1,8 +1,8 @@
 {
   "format_version": "1.0.0",
   "item": {
-    "identifier": "minecraft:packed_ice_bricks_slab",
-    "id": -1256,
+    "identifier": "minecraft:snow_brick_double_slab",
+    "id": -1264,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,
@@ -14,8 +14,8 @@
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
-    "description_id": "item.packed_ice_bricks_slab",
+    "description_id": "item.snow_brick_double_slab",
     "tags": [],
-    "components": {"minecraft:block": "minecraft:packed_ice_bricks_slab", "minecraft:stacked_by_data": true}
+    "components": {"minecraft:block": "minecraft:snow_brick_double_slab", "minecraft:stacked_by_data": true}
   }
 }

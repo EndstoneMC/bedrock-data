@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pink_candle",
-    "net_ids": {"crafting_table": 4363},
+    "net_ids": {"crafting_table": 4367},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

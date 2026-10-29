@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:deepslate_tile_stairs",
-    "net_ids": {"crafting_table": 4163},
+    "net_ids": {"crafting_table": 4167},
     "type": "ShapedRecipe",
     "priority": 1,
     "pattern": [

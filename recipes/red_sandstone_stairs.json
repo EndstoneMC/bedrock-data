@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:red_sandstone_stairs",
-    "net_ids": {"crafting_table": 4416},
+    "net_ids": {"crafting_table": 4420},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

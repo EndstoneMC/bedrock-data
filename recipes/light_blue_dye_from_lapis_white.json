@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:light_blue_dye_from_lapis_white",
-    "net_ids": {"crafting_table": 4289},
+    "net_ids": {"crafting_table": 4293},
     "type": "ShapelessRecipe",
     "priority": 3,
     "width": 2,

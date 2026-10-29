@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:spruce_hanging_sign",
-    "net_ids": {"crafting_table": 4456},
+    "net_ids": {"crafting_table": 4460},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

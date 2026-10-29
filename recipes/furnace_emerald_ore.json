@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_emerald_ore",
-    "net_ids": {"furnace": 3111, "blast_furnace": 3112},
+    "net_ids": {"furnace": 3115, "blast_furnace": 3116},
     "type": "ShapelessRecipe",
     "priority": 270,
     "width": 1,

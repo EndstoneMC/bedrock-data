@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cobweb_to_string",
-    "net_ids": {"deprecated": 4177},
+    "net_ids": {"deprecated": 4181},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

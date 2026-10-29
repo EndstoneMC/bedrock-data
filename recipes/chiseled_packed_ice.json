@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:chiseled_packed_ice",
+    "net_ids": {"crafting_table": 2873},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "A",
+      "A"
+    ],
+    "key": {
+      "A": {"item": "minecraft:packed_ice_brick_slab"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:chiseled_packed_ice", "block": {"name": "minecraft:chiseled_packed_ice", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:packed_ice_brick_slab"}
+      ]
+    }
+  }
+}

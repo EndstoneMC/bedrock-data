@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:crimson_planks_from_stripped_crimson_hyphae",
-    "net_ids": {"crafting_table": 4129},
+    "net_ids": {"crafting_table": 4133},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

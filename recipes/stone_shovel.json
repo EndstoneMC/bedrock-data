@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stone_shovel",
-    "net_ids": {"crafting_table": 4465},
+    "net_ids": {"crafting_table": 4469},
     "type": "ShapedRecipe",
     "priority": -1,
     "pattern": [

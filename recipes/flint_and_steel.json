@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:flint_and_steel",
-    "net_ids": {"crafting_table": 4211},
+    "net_ids": {"crafting_table": 4215},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

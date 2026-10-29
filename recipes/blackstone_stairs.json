@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:blackstone_stairs",
-    "net_ids": {"crafting_table": 4019},
+    "net_ids": {"crafting_table": 4023},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

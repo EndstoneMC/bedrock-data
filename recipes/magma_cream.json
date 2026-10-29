@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:magma_cream",
-    "net_ids": {"crafting_table": 4314},
+    "net_ids": {"crafting_table": 4318},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

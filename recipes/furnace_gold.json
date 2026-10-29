@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_gold",
-    "net_ids": {"furnace": 3118, "blast_furnace": 3119},
+    "net_ids": {"furnace": 3122, "blast_furnace": 3123},
     "type": "ShapelessRecipe",
     "priority": 120,
     "width": 1,

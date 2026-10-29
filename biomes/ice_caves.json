@@ -10,7 +10,7 @@
     "scale": 0.2,
     "map_water_color": "#60b7ffa6",
     "rain": false,
-    "tags": ["caves", "ice_caves", "overworld", "monster", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "no_dirt", "no_granite", "hosted_ores", "intrusive_deposits", "no_glow_lichen"],
+    "tags": ["caves", "ice_caves", "frozen", "overworld", "monster", "spawns_cold_variant_farm_animals", "spawns_cold_variant_frogs", "no_dirt", "no_granite", "hosted_ores", "intrusive_deposits", "no_glow_lichen"],
     "chunk_gen_data": {
       "climate": {"temperature": 0, "downfall": 0, "snow_accumulation_min": 0.125, "snow_accumulation_max": 0.5},
       "consolidated_features": {

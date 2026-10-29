@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_deepslate_emerald_ore",
-    "net_ids": {"furnace": 3099, "blast_furnace": 3100},
+    "net_ids": {"furnace": 3103, "blast_furnace": 3104},
     "type": "ShapelessRecipe",
     "priority": 270,
     "width": 1,

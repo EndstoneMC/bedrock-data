@@ -50,11 +50,12 @@
           {"item": "minecraft:resin_brick_wall", "block": {"name": "minecraft:resin_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:cinnabar_wall", "block": {"name": "minecraft:cinnabar_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:polished_cinnabar_wall", "block": {"name": "minecraft:polished_cinnabar_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
-          {"item": "minecraft:packed_ice_bricks_wall", "block": {"name": "minecraft:packed_ice_bricks_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:cinnabar_brick_wall", "block": {"name": "minecraft:cinnabar_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:sulfur_wall", "block": {"name": "minecraft:sulfur_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
           {"item": "minecraft:polished_sulfur_wall", "block": {"name": "minecraft:polished_sulfur_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
-          {"item": "minecraft:sulfur_brick_wall", "block": {"name": "minecraft:sulfur_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
+          {"item": "minecraft:sulfur_brick_wall", "block": {"name": "minecraft:sulfur_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_brick_wall", "block": {"name": "minecraft:packed_ice_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0},
+          {"item": "minecraft:snow_brick_wall", "block": {"name": "minecraft:snow_brick_wall", "states": {"wall_connection_type_east": "none", "wall_connection_type_north": "none", "wall_connection_type_south": "none", "wall_connection_type_west": "none", "wall_post_bit": false}}, "block_data": 0}
         ]
       },
       {"name": "itemGroup.name.fence", "icon": {"item": "minecraft:oak_fence", "block": {"name": "minecraft:oak_fence", "states": {"minecraft:connection_east": false, "minecraft:connection_north": false, "minecraft:connection_south": false, "minecraft:connection_west": false}}, "block_data": 0},
@@ -134,7 +135,6 @@
           {"item": "minecraft:crimson_stairs", "block": {"name": "minecraft:crimson_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:warped_stairs", "block": {"name": "minecraft:warped_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:blackstone_stairs", "block": {"name": "minecraft:blackstone_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
-          {"item": "minecraft:packed_ice_bricks_stairs", "block": {"name": "minecraft:packed_ice_bricks_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:polished_blackstone_stairs", "block": {"name": "minecraft:polished_blackstone_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:polished_blackstone_brick_stairs", "block": {"name": "minecraft:polished_blackstone_brick_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:cobbled_deepslate_stairs", "block": {"name": "minecraft:cobbled_deepslate_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
@@ -160,6 +160,8 @@
           {"item": "minecraft:sulfur_stairs", "block": {"name": "minecraft:sulfur_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:polished_sulfur_stairs", "block": {"name": "minecraft:polished_sulfur_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:sulfur_brick_stairs", "block": {"name": "minecraft:sulfur_brick_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_brick_stairs", "block": {"name": "minecraft:packed_ice_brick_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
+          {"item": "minecraft:snow_brick_stairs", "block": {"name": "minecraft:snow_brick_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:white_wool_stairs", "block": {"name": "minecraft:white_wool_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:light_gray_wool_stairs", "block": {"name": "minecraft:light_gray_wool_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
           {"item": "minecraft:gray_wool_stairs", "block": {"name": "minecraft:gray_wool_stairs", "states": {"minecraft:corner": "none", "upside_down_bit": false, "weirdo_direction": 0}}, "block_data": 0},
@@ -351,7 +353,6 @@
           {"item": "minecraft:prismarine_slab", "block": {"name": "minecraft:prismarine_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:dark_prismarine_slab", "block": {"name": "minecraft:dark_prismarine_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:prismarine_brick_slab", "block": {"name": "minecraft:prismarine_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
-          {"item": "minecraft:packed_ice_bricks_slab", "block": {"name": "minecraft:packed_ice_bricks_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:crimson_slab", "block": {"name": "minecraft:crimson_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:warped_slab", "block": {"name": "minecraft:warped_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:blackstone_slab", "block": {"name": "minecraft:blackstone_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
@@ -380,6 +381,8 @@
           {"item": "minecraft:sulfur_slab", "block": {"name": "minecraft:sulfur_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:polished_sulfur_slab", "block": {"name": "minecraft:polished_sulfur_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:sulfur_brick_slab", "block": {"name": "minecraft:sulfur_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:packed_ice_brick_slab", "block": {"name": "minecraft:packed_ice_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
+          {"item": "minecraft:snow_brick_slab", "block": {"name": "minecraft:snow_brick_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:white_wool_slab", "block": {"name": "minecraft:white_wool_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:light_gray_wool_slab", "block": {"name": "minecraft:light_gray_wool_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
           {"item": "minecraft:gray_wool_slab", "block": {"name": "minecraft:gray_wool_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0},
@@ -439,7 +442,8 @@
           {"item": "minecraft:sulfur_bricks", "block": {"name": "minecraft:sulfur_bricks", "states": {}}, "block_data": 0},
           {"item": "minecraft:chiseled_sulfur", "block": {"name": "minecraft:chiseled_sulfur", "states": {}}, "block_data": 0},
           {"item": "minecraft:packed_ice_bricks", "block": {"name": "minecraft:packed_ice_bricks", "states": {}}, "block_data": 0},
-          {"item": "minecraft:packed_ice_bricks_chiseled", "block": {"name": "minecraft:packed_ice_bricks_chiseled", "states": {}}, "block_data": 0}
+          {"item": "minecraft:chiseled_packed_ice", "block": {"name": "minecraft:chiseled_packed_ice", "states": {}}, "block_data": 0},
+          {"item": "minecraft:snow_bricks", "block": {"name": "minecraft:snow_bricks", "states": {}}, "block_data": 0}
         ]
       },
       {"name": "",

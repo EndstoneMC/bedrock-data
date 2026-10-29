@@ -1,8 +1,8 @@
 {
   "format_version": "1.0.0",
   "item": {
-    "identifier": "minecraft:packed_ice_bricks_stairs",
-    "id": -1257,
+    "identifier": "minecraft:packed_ice_brick_wall",
+    "id": -1259,
     "version": "none",
     "component_based": false,
     "max_stack_size": 64,
@@ -14,8 +14,8 @@
     "toughness_value": 0,
     "furnace_xp_multiplier": 0,
     "furnace_burn_duration": 0,
-    "description_id": "item.packed_ice_bricks_stairs",
+    "description_id": "item.packed_ice_brick_wall",
     "tags": [],
-    "components": {"minecraft:block": "minecraft:packed_ice_bricks_stairs"}
+    "components": {"minecraft:block": "minecraft:packed_ice_brick_wall"}
   }
 }

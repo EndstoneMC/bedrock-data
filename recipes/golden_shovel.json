@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:golden_shovel",
-    "net_ids": {"crafting_table": 4234},
+    "net_ids": {"crafting_table": 4238},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

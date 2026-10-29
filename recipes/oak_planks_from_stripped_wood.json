@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:oak_planks_from_stripped_wood",
-    "net_ids": {"crafting_table": 3949},
+    "net_ids": {"crafting_table": 3953},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:birch_door",
-    "net_ids": {"crafting_table": 3478},
+    "net_ids": {"crafting_table": 3482},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

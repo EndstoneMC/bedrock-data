@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cherry_sign",
-    "net_ids": {"crafting_table": 4064},
+    "net_ids": {"crafting_table": 4068},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

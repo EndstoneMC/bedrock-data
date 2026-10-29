@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:wild_armor_trim_smithing_template_duplicate",
-    "net_ids": {"crafting_table": 4603},
+    "net_ids": {"crafting_table": 4607},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

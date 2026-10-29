@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:snow_bricks",
+    "net_ids": {"crafting_table": 2881},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:snow"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:snow_bricks", "count": 4, "block": {"name": "minecraft:snow_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:snow"}
+      ]
+    }
+  }
+}

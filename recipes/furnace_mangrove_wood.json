@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_mangrove_wood",
-    "net_ids": {"furnace": 3186},
+    "net_ids": {"furnace": 3190},
     "type": "ShapelessRecipe",
     "priority": 90,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_log_jungle",
-    "net_ids": {"deprecated": 3704},
+    "net_ids": {"deprecated": 3708},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

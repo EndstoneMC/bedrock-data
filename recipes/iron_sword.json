@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:iron_sword",
-    "net_ids": {"crafting_table": 4267},
+    "net_ids": {"crafting_table": 4271},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

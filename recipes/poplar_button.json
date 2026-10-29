@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_button",
-    "net_ids": {"crafting_table": 2943},
+    "net_ids": {"crafting_table": 2947},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

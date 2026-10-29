@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:white_wool_stairs",
-    "net_ids": {"crafting_table": 3026},
+    "net_ids": {"crafting_table": 3030},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

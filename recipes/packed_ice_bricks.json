@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:packed_ice_bricks",
-    "net_ids": {"crafting_table": 2873},
+    "net_ids": {"crafting_table": 2877},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

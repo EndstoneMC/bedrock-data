@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:mossy_stone_brick_stairs",
-    "net_ids": {"crafting_table": 3767},
+    "net_ids": {"crafting_table": 3771},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

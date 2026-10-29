@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:acacia_wooden_slab",
-    "net_ids": {"crafting_table": 3474},
+    "net_ids": {"crafting_table": 3478},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

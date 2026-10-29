@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_golden_nautilus_armor",
-    "net_ids": {"furnace": 3134, "blast_furnace": 3135},
+    "net_ids": {"furnace": 3138, "blast_furnace": 3139},
     "type": "ShapelessRecipe",
     "priority": 130,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_diamond_ore",
-    "net_ids": {"furnace": 3109, "blast_furnace": 3110},
+    "net_ids": {"furnace": 3113, "blast_furnace": 3114},
     "type": "ShapelessRecipe",
     "priority": 260,
     "width": 1,
