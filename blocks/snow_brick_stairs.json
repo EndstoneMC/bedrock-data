@@ -25,7 +25,7 @@
     "thickness": 0,
     "translucency": 0.8,
     "type_light_emission": 0,
-    "requires_correct_tool_for_drops": false,
+    "requires_correct_tool_for_drops": true,
     "tint_method": "none",
     "material_type": 23,
     "signal_source": false,
@@ -35,6 +35,7 @@
       "vanilla_block_data": {
         "block_id": 1517,
         "material": "solid",
+        "requires_correct_tool_for_drops": true,
         "block_archetype": {"type": "stair_block", "base_block": "minecraft:snow_bricks"}
       },
       "molangVersion": 13,

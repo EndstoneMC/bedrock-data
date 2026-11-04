@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_planks_from_stripped_wood",
-    "net_ids": {"crafting_table": 2955},
+    "net_ids": {"crafting_table": 2998},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

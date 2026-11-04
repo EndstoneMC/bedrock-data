@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:creaking_heart",
-    "net_ids": {"crafting_table": 3430},
+    "net_ids": {"crafting_table": 3473},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

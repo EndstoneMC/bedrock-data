@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_cracked_polished_blackstone_bricks",
-    "net_ids": {"furnace": 3095},
+    "net_ids": {"furnace": 3138},
     "type": "ShapelessRecipe",
     "priority": 340,
     "width": 1,

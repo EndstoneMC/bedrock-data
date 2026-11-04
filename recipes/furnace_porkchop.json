@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_porkchop",
-    "net_ids": {"smoker": 3201, "furnace": 3200, "soul_campfire": 3203, "campfire": 3202},
+    "net_ids": {"smoker": 3244, "furnace": 3243, "soul_campfire": 3246, "campfire": 3245},
     "type": "ShapelessRecipe",
     "priority": 10,
     "width": 1,

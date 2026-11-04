@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:netherite_ingot",
-    "net_ids": {"crafting_table": 4355},
+    "net_ids": {"crafting_table": 4398},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 3,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_cactus",
-    "net_ids": {"furnace": 3048},
+    "net_ids": {"furnace": 3091},
     "type": "ShapelessRecipe",
     "priority": 200,
     "width": 1,

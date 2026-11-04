@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_soul_soil_and_stripped_oak_log",
-    "net_ids": {"crafting_table": 4736},
+    "net_ids": {"crafting_table": 4779},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

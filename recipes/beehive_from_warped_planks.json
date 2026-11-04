@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:beehive_from_warped_planks",
-    "net_ids": {"crafting_table": 4672},
+    "net_ids": {"crafting_table": 4715},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

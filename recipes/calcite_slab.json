@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:calcite_slab",
+    "net_ids": {"crafting_table": 2874},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:calcite"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:calcite_slab", "count": 6, "block": {"name": "minecraft:calcite_slab", "states": {"minecraft:vertical_half": "bottom"}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:calcite"}
+      ]
+    }
+  }
+}

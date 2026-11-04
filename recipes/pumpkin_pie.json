@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:pumpkin_pie",
-    "net_ids": {"crafting_table": 3427},
+    "net_ids": {"crafting_table": 3470},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

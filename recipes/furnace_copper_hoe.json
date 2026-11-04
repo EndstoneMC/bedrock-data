@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_hoe",
-    "net_ids": {"furnace": 3078, "blast_furnace": 3079},
+    "net_ids": {"furnace": 3121, "blast_furnace": 3122},
     "type": "ShapelessRecipe",
     "priority": 150,
     "width": 1,

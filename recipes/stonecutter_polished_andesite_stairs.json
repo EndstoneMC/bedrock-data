@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_polished_andesite_stairs",
-    "net_ids": {"stonecutter": 3661},
+    "net_ids": {"stonecutter": 3704},
     "type": "ShapelessRecipe",
     "priority": 5,
     "width": 1,

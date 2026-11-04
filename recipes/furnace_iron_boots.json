@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_iron_boots",
-    "net_ids": {"furnace": 3158, "blast_furnace": 3159},
+    "net_ids": {"furnace": 3201, "blast_furnace": 3202},
     "type": "ShapelessRecipe",
     "priority": 110,
     "width": 1,

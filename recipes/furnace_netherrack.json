@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_netherrack",
-    "net_ids": {"furnace": 3197},
+    "net_ids": {"furnace": 3240},
     "type": "ShapelessRecipe",
     "priority": 170,
     "width": 1,

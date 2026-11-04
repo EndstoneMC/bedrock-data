@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:nether_wart_block",
-    "net_ids": {"crafting_table": 4353},
+    "net_ids": {"crafting_table": 4396},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

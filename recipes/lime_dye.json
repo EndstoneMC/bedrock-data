@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:lime_dye",
-    "net_ids": {"crafting_table": 4304},
+    "net_ids": {"crafting_table": 4347},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

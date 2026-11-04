@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:campfire_from_crimson_stem",
-    "net_ids": {"crafting_table": 4677},
+    "net_ids": {"crafting_table": 4720},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:brown_candle_from_cocoa_beans",
-    "net_ids": {"crafting_table": 4043},
+    "net_ids": {"crafting_table": 4086},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 2,

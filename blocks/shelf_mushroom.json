@@ -53,7 +53,9 @@
               "minZ": {"$float": 9}
             }
           ],
-          "enabled": true
+          "enabled": true,
+          "shape": "",
+          "useVoxelShapes": false
         },
         "minecraft:connection_rule": {"accepts_connections_from": "none", "enabled_directions": ["south", "north", "east", "west"]},
         "minecraft:destructible_by_mining": {
@@ -188,7 +190,9 @@
                   "minZ": {"$float": 6}
                 }
               ],
-              "enabled": true
+              "enabled": true,
+              "shape": "",
+              "useVoxelShapes": false
             },
             "minecraft:geometry": {
               "bone_visibility": {},
@@ -243,7 +247,9 @@
                   "minZ": {"$float": 6}
                 }
               ],
-              "enabled": true
+              "enabled": true,
+              "shape": "",
+              "useVoxelShapes": false
             },
             "minecraft:geometry": {
               "bone_visibility": {},
@@ -316,7 +322,9 @@
                   "minZ": {"$float": 6}
                 }
               ],
-              "enabled": true
+              "enabled": true,
+              "shape": "",
+              "useVoxelShapes": false
             },
             "minecraft:geometry": {
               "bone_visibility": {},
@@ -389,7 +397,9 @@
                   "minZ": {"$float": 6}
                 }
               ],
-              "enabled": true
+              "enabled": true,
+              "shape": "",
+              "useVoxelShapes": false
             },
             "minecraft:geometry": {
               "bone_visibility": {},

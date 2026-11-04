@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_yellow_poplar_leaves",
-    "net_ids": {"furnace": 2904},
+    "net_ids": {"furnace": 2947},
     "type": "ShapelessRecipe",
     "priority": 240,
     "width": 1,

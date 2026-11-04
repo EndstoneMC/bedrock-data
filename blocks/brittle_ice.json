@@ -8,7 +8,7 @@
     "destroy_speed": 0.5,
     "explosion_resistance": 0.5,
     "friction": 0.98,
-    "light_dampening": 0,
+    "light_dampening": 1,
     "light_emission": 0,
     "flame_odds": 0,
     "burn_odds": 0,

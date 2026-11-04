@@ -1,0 +1,59 @@
+{
+  "format_version": "1.0.0",
+  "block": {
+    "identifier": "minecraft:calcite_double_slab",
+    "states": {"minecraft:vertical_half": ["bottom", "top"]},
+    "default_state": {"minecraft:vertical_half": "bottom"},
+    "name_hash": "f33a22fed58de916",
+    "destroy_speed": 0.75,
+    "explosion_resistance": 0.75,
+    "friction": 0.6,
+    "light_dampening": 15,
+    "light_emission": 0,
+    "flame_odds": 0,
+    "burn_odds": 0,
+    "lava_flammable": false,
+    "water_detection_rule": {"can_contain_liquid": false, "stops_flow_directions": 0, "on_liquid_touches": "blocking", "liquid_type": "water", "clip_against_collider": false},
+    "is_solid": true,
+    "map_color": "#d1b1a1ff",
+    "full_support_faces": 63,
+    "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
+    "should_connect_to_redstone": [false, false, false, false, false],
+    "collision_shapes": [[0, 0, 0, 1, 1, 1]],
+    "outline": [0, 0, 0, 1, 1, 1],
+    "visual_shape": [0, 0, 0, 1, 1, 1],
+    "ui_shape": [0, 0, 0, 1, 1, 1],
+    "liquid_clip_shape": [0, 0, 0, 0, 0, 0],
+    "translation_key": "tile.calcite_double_slab.name",
+    "block_id": 1523,
+    "thickness": 0,
+    "translucency": 0,
+    "type_light_emission": 0,
+    "requires_correct_tool_for_drops": true,
+    "tint_method": "none",
+    "material_type": 23,
+    "signal_source": false,
+    "consumer_component": false,
+    "tags": ["minecraft:is_pickaxe_item_destructible"],
+    "definition": {
+      "vanilla_block_data": {
+        "block_id": 1523,
+        "material": "solid",
+        "requires_correct_tool_for_drops": true,
+        "block_archetype": {"type": "slab_block", "double_slab_block": "minecraft:calcite_slab", "is_double": true}
+      },
+      "molangVersion": 13,
+      "menu_category": {"group": "", "category": "none", "is_hidden_in_commands": true},
+      "components": {
+        "minecraft:destructible_by_mining": {"value": 0.75},
+        "minecraft:destruction_particles": {"particle_count": 100, "texture": "", "tint_method": "none"},
+        "minecraft:redstone_conductivity": {"allowsWireToStepDown": true, "redstoneConductor": true}
+      },
+      "blockTags": ["minecraft:is_pickaxe_item_destructible"]
+    },
+    "permutations": [
+      {"states": {"minecraft:vertical_half": "bottom"}, "network_id": -1629604135, "data": 0},
+      {"states": {"minecraft:vertical_half": "top"}, "network_id": 155669598, "data": 1}
+    ]
+  }
+}

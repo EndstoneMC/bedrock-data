@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:black_concrete_powder_from_ink_sac",
-    "net_ids": {"crafting_table": 3493},
+    "net_ids": {"crafting_table": 3536},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 3,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "item": {
     "identifier": "minecraft:iron_spear",
-    "id": 861,
+    "id": 862,
     "version": "data_driven",
     "component_based": true,
     "max_stack_size": 1,

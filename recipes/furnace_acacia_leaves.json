@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_acacia_leaves",
-    "net_ids": {"furnace": 3039},
+    "net_ids": {"furnace": 3082},
     "type": "ShapelessRecipe",
     "priority": 240,
     "width": 1,

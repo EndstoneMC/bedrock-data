@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_sulfur_brick_wall_from_sulfur_bricks",
-    "net_ids": {"stonecutter": 3313},
+    "net_ids": {"stonecutter": 3356},
     "type": "ShapelessRecipe",
     "priority": 0,
     "width": 1,

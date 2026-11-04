@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_polished_calcite_bricks_from_calcite",
+    "net_ids": {"stonecutter": 2916},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:calcite"}
+    ],
+    "results": [
+      {"item": "minecraft:polished_calcite_bricks", "block": {"name": "minecraft:polished_calcite_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:calcite"}
+      ]
+    }
+  }
+}

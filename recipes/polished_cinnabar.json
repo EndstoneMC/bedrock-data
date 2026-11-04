@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_cinnabar",
-    "net_ids": {"crafting_table": 3266},
+    "net_ids": {"crafting_table": 3309},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

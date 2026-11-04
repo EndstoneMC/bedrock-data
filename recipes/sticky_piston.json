@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:sticky_piston",
-    "net_ids": {"crafting_table": 4463},
+    "net_ids": {"crafting_table": 4506},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

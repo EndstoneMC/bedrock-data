@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_wood_from_log",
-    "net_ids": {"crafting_table": 2964},
+    "net_ids": {"crafting_table": 3007},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

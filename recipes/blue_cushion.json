@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:blue_cushion",
-    "net_ids": {"crafting_table": 2889},
+    "net_ids": {"crafting_table": 2932},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:bowl_from_crimson_planks",
-    "net_ids": {"crafting_table": 4675},
+    "net_ids": {"crafting_table": 4718},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

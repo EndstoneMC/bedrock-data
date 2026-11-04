@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:cracked_deepslate_tiles_furnace",
-    "net_ids": {"furnace": 3037},
+    "net_ids": {"furnace": 3080},
     "type": "ShapelessRecipe",
     "priority": 320,
     "width": 1,

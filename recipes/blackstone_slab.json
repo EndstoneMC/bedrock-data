@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:blackstone_slab",
-    "net_ids": {"crafting_table": 4022},
+    "net_ids": {"crafting_table": 4065},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

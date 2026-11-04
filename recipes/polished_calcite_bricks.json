@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:polished_calcite_bricks",
+    "net_ids": {"crafting_table": 2886},
+    "type": "ShapedRecipe",
+    "priority": 0,
+    "pattern": [
+      "AA",
+      "AA"
+    ],
+    "key": {
+      "A": {"item": "minecraft:polished_calcite"}
+    },
+    "assume_symmetry": true,
+    "results": [
+      {"item": "minecraft:polished_calcite_bricks", "count": 4, "block": {"name": "minecraft:polished_calcite_bricks", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:polished_calcite"}
+      ]
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:dark_oak_boat",
-    "net_ids": {"crafting_table": 3528},
+    "net_ids": {"crafting_table": 3571},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

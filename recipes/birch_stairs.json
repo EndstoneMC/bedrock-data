@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:birch_stairs",
-    "net_ids": {"crafting_table": 3487},
+    "net_ids": {"crafting_table": 3530},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

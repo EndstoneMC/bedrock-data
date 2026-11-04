@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:red_nether_brick_wall",
-    "net_ids": {"crafting_table": 3724},
+    "net_ids": {"crafting_table": 3767},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

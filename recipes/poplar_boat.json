@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_boat",
-    "net_ids": {"crafting_table": 2946},
+    "net_ids": {"crafting_table": 2989},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

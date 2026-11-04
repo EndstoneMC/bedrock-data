@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:light_blue_stained_hardened_clay",
-    "net_ids": {"crafting_table": 3572},
+    "net_ids": {"crafting_table": 3615},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

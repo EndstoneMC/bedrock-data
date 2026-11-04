@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:poplar_slab",
-    "net_ids": {"crafting_table": 2960},
+    "net_ids": {"crafting_table": 3003},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

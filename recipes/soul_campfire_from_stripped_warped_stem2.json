@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_campfire_from_stripped_warped_stem2",
-    "net_ids": {"crafting_table": 4742},
+    "net_ids": {"crafting_table": 4785},
     "type": "ShapedRecipe",
     "priority": 2,
     "pattern": [

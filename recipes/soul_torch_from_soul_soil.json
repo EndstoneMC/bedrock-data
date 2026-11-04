@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:soul_torch_from_soul_soil",
-    "net_ids": {"crafting_table": 4746},
+    "net_ids": {"crafting_table": 4789},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

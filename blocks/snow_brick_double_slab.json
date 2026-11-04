@@ -17,6 +17,7 @@
     "is_solid": true,
     "map_color": "#ffffffff",
     "full_support_faces": 63,
+    "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
     "should_connect_to_redstone": [false, false, false, false, false],
     "collision_shapes": [[0, 0, 0, 1, 1, 1]],
     "outline": [0, 0, 0, 1, 1, 1],
@@ -28,7 +29,7 @@
     "thickness": 0,
     "translucency": 0,
     "type_light_emission": 0,
-    "requires_correct_tool_for_drops": false,
+    "requires_correct_tool_for_drops": true,
     "tint_method": "none",
     "material_type": 23,
     "signal_source": false,
@@ -38,13 +39,15 @@
       "vanilla_block_data": {
         "block_id": 1519,
         "material": "solid",
+        "requires_correct_tool_for_drops": true,
         "block_archetype": {"type": "slab_block", "double_slab_block": "minecraft:snow_brick_slab", "is_double": true}
       },
       "molangVersion": 13,
       "menu_category": {"group": "", "category": "none", "is_hidden_in_commands": true},
       "components": {
         "minecraft:destructible_by_mining": {"value": 0.5},
-        "minecraft:destruction_particles": {"particle_count": 100, "texture": "", "tint_method": "none"}
+        "minecraft:destruction_particles": {"particle_count": 100, "texture": "", "tint_method": "none"},
+        "minecraft:redstone_conductivity": {"allowsWireToStepDown": true, "redstoneConductor": true}
       },
       "blockTags": ["minecraft:is_shovel_item_destructible"]
     },

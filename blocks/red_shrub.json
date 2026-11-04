@@ -45,7 +45,7 @@
       "molangVersion": 13,
       "menu_category": {"group": "", "category": "nature", "is_hidden_in_commands": false},
       "components": {
-        "minecraft:collision_box": {"boxes": [], "enabled": false},
+        "minecraft:collision_box": {"boxes": [], "enabled": false, "shape": "", "useVoxelShapes": false},
         "minecraft:connection_rule": {"accepts_connections_from": "none", "enabled_directions": ["south", "north", "east", "west"]},
         "minecraft:destructible_by_mining": {
           "value": {"$float": 0}

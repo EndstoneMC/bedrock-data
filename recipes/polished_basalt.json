@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:polished_basalt",
-    "net_ids": {"crafting_table": 4372},
+    "net_ids": {"crafting_table": 4415},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

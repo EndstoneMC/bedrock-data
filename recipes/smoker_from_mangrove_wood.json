@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smoker_from_mangrove_wood",
-    "net_ids": {"crafting_table": 4640},
+    "net_ids": {"crafting_table": 4683},
     "type": "ShapedRecipe",
     "priority": 50,
     "pattern": [

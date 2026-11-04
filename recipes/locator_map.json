@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:locator_map",
-    "net_ids": {"crafting_table": 4307},
+    "net_ids": {"crafting_table": 4350},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

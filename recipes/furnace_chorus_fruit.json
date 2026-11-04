@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_chorus_fruit",
-    "net_ids": {"furnace": 3062},
+    "net_ids": {"furnace": 3105},
     "type": "ShapelessRecipe",
     "priority": 220,
     "width": 1,

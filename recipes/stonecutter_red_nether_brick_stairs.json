@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:stonecutter_red_nether_brick_stairs",
-    "net_ids": {"stonecutter": 4521},
+    "net_ids": {"stonecutter": 4564},
     "type": "ShapelessRecipe",
     "priority": 1,
     "width": 1,

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:smoker_from_stripped_birch",
-    "net_ids": {"crafting_table": 4773},
+    "net_ids": {"crafting_table": 4816},
     "type": "ShapedRecipe",
     "priority": 0,
     "pattern": [

@@ -2,7 +2,7 @@
   "format_version": "1.0.0",
   "recipe": {
     "identifier": "minecraft:furnace_copper_sword",
-    "net_ids": {"furnace": 3092, "blast_furnace": 3093},
+    "net_ids": {"furnace": 3135, "blast_furnace": 3136},
     "type": "ShapelessRecipe",
     "priority": 150,
     "width": 1,

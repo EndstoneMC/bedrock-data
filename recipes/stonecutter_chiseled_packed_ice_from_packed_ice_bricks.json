@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "recipe": {
+    "identifier": "minecraft:stonecutter_chiseled_packed_ice_from_packed_ice_bricks",
+    "net_ids": {"stonecutter": 2899},
+    "type": "ShapelessRecipe",
+    "priority": 0,
+    "width": 1,
+    "height": 1,
+    "ingredients": [
+      {"item": "minecraft:packed_ice_bricks"}
+    ],
+    "results": [
+      {"item": "minecraft:chiseled_packed_ice", "block": {"name": "minecraft:chiseled_packed_ice", "states": {}}, "block_data": 0}
+    ],
+    "unlock": {"context": "none",
+      "ingredients": [
+        {"item": "minecraft:packed_ice_bricks"}
+      ]
+    }
+  }
+}

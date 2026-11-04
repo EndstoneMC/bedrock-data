@@ -9,7 +9,7 @@
     "destroy_speed": 0.5,
     "explosion_resistance": 0.5,
     "friction": 0.6,
-    "light_dampening": 0,
+    "light_dampening": 15,
     "light_emission": 0,
     "flame_odds": 0,
     "burn_odds": 0,
@@ -18,6 +18,7 @@
     "is_solid": true,
     "map_color": "#ffffffff",
     "full_support_faces": 63,
+    "redstone": {"redstone_conductor": true, "allows_wire_to_step_down": true},
     "should_connect_to_redstone": [false, false, false, false, false],
     "collision_shapes": [[0, 0, 0, 1, 1, 1]],
     "outline": [0, 0, 0, 1, 1, 1],
@@ -29,14 +30,14 @@
     "thickness": 0,
     "translucency": 0,
     "type_light_emission": 0,
-    "requires_correct_tool_for_drops": false,
+    "requires_correct_tool_for_drops": true,
     "tint_method": "none",
     "material_type": 23,
     "signal_source": false,
     "consumer_component": false,
     "tags": ["minecraft:is_shovel_item_destructible"],
     "definition": {
-      "vanilla_block_data": {"block_id": 1516, "material": "solid"},
+      "vanilla_block_data": {"block_id": 1516, "material": "solid", "requires_correct_tool_for_drops": true},
       "molangVersion": 13,
       "menu_category": {"group": "", "category": "nature", "is_hidden_in_commands": false},
       "components": {
@@ -54,6 +55,9 @@
           "useBlockTypeLightAbsorption": false,
           "uv_lock": false
         },
+        "minecraft:light_dampening": {
+          "lightLevel": {"$byte": 15}
+        },
         "minecraft:material_instances": {
           "mappings": {},
           "materials": {
@@ -65,7 +69,8 @@
               "tint_method": "none"
             }
           }
-        }
+        },
+        "minecraft:redstone_conductivity": {"allowsWireToStepDown": true, "redstoneConductor": true}
       },
       "blockTags": ["minecraft:is_shovel_item_destructible"]
     },
