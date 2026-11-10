@@ -46,7 +46,7 @@
         "value": {"$byte": 16}
       },
       "minecraft:projectile": {
-        "minimum_critical_power": {"$float": 0},
+        "minimum_critical_power": {"$float": -1},
         "projectile_entity": "minecraft:ice_ball<>"
       },
       "minecraft:throwable": {

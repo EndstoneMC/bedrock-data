@@ -39,8 +39,6 @@
       "vanilla_block_data": {
         "block_id": 1443,
         "material": "solid",
-        "can_dampen_vibrations": true,
-        "can_occlude_vibrations": true,
         "block_archetype": {"type": "slab_block", "double_slab_block": "minecraft:yellow_wool_slab", "is_double": true}
       },
       "molangVersion": 13,

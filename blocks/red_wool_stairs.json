@@ -36,8 +36,6 @@
         "block_id": 1404,
         "material": "solid",
         "translucency": 0.8,
-        "can_dampen_vibrations": true,
-        "can_occlude_vibrations": true,
         "block_archetype": {"type": "stair_block", "base_block": "minecraft:red_wool"}
       },
       "molangVersion": 13,
