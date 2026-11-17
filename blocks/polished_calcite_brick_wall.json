@@ -28,14 +28,14 @@
     "thickness": 0,
     "translucency": 0.8,
     "type_light_emission": 0,
-    "requires_correct_tool_for_drops": false,
+    "requires_correct_tool_for_drops": true,
     "tint_method": "none",
     "material_type": 23,
     "signal_source": false,
     "consumer_component": false,
     "tags": ["minecraft:is_pickaxe_item_destructible"],
     "definition": {
-      "vanilla_block_data": {"block_id": 1534, "material": "solid", "requires_correct_tool_for_drops": true},
+      "vanilla_block_data": {"block_id": 1534, "material": "solid"},
       "molangVersion": 13,
       "menu_category": {"group": "", "category": "none", "is_hidden_in_commands": false},
       "components": {
