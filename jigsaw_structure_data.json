@@ -200,6 +200,130 @@
     }]
   }],
   "template_pools": [{
+    "identifier": "minecraft:trail_ruins/buildings",
+    "elements": [{
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/group_hall_1",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/group_hall_2",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/group_hall_3",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/group_hall_4",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/group_hall_5",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/large_room_1",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/large_room_2",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/large_room_3",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/large_room_4",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/large_room_5",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/one_room_1",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/one_room_2",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/one_room_3",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/one_room_4",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }, {
+      "element": {
+        "type": "single",
+        "location": "trail_ruins/buildings/one_room_5",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "projection": 0
+      },
+      "weight": 1
+    }],
+    "fallback": "minecraft:empty"
+  }, {
     "identifier": "minecraft:trail_ruins/buildings/grouped",
     "elements": [{
       "element": {
@@ -364,50 +488,6 @@
     }],
     "fallback": "minecraft:empty"
   }, {
-    "identifier": "minecraft:trail_ruins/tower",
-    "elements": [{
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/tower/tower_1",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/tower/tower_2",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/tower/tower_3",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/tower/tower_4",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/tower/tower_5",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }],
-    "fallback": "minecraft:empty"
-  }, {
     "identifier": "minecraft:trail_ruins/decor",
     "elements": [{
       "element": {
@@ -468,168 +548,104 @@
     }],
     "fallback": "minecraft:empty"
   }, {
-    "identifier": "minecraft:trail_ruins/buildings",
+    "identifier": "minecraft:trail_ruins/roads",
     "elements": [{
       "element": {
         "type": "single",
-        "location": "trail_ruins/buildings/group_hall_1",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "location": "trail_ruins/roads/long_road_end",
+        "processors": "minecraft:trail_ruins_roads_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/buildings/group_hall_2",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "location": "trail_ruins/roads/road_end_1",
+        "processors": "minecraft:trail_ruins_roads_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/buildings/group_hall_3",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "location": "trail_ruins/roads/road_section_1",
+        "processors": "minecraft:trail_ruins_roads_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/buildings/group_hall_4",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "location": "trail_ruins/roads/road_section_2",
+        "processors": "minecraft:trail_ruins_roads_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/buildings/group_hall_5",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "location": "trail_ruins/roads/road_section_3",
+        "processors": "minecraft:trail_ruins_roads_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/buildings/large_room_1",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "location": "trail_ruins/roads/road_section_4",
+        "processors": "minecraft:trail_ruins_roads_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/buildings/large_room_2",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/large_room_3",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/large_room_4",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/large_room_5",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/one_room_1",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/one_room_2",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/one_room_3",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/one_room_4",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/buildings/one_room_5",
-        "processors": "minecraft:trail_ruins_houses_archaeology",
+        "location": "trail_ruins/roads/road_spacer_1",
+        "processors": "minecraft:trail_ruins_roads_archaeology",
         "projection": 0
       },
       "weight": 1
     }],
     "fallback": "minecraft:empty"
   }, {
-    "identifier": "minecraft:trail_ruins/tower/tower_top",
+    "identifier": "minecraft:trail_ruins/tower",
     "elements": [{
       "element": {
         "type": "single",
-        "location": "trail_ruins/tower/tower_top_1",
-        "processors": "minecraft:trail_ruins_tower_top_archaeology",
+        "location": "trail_ruins/tower/tower_1",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/tower/tower_top_2",
-        "processors": "minecraft:trail_ruins_tower_top_archaeology",
+        "location": "trail_ruins/tower/tower_2",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/tower/tower_top_3",
-        "processors": "minecraft:trail_ruins_tower_top_archaeology",
+        "location": "trail_ruins/tower/tower_3",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/tower/tower_top_4",
-        "processors": "minecraft:trail_ruins_tower_top_archaeology",
+        "location": "trail_ruins/tower/tower_4",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/tower/tower_top_5",
-        "processors": "minecraft:trail_ruins_tower_top_archaeology",
+        "location": "trail_ruins/tower/tower_5",
+        "processors": "minecraft:trail_ruins_houses_archaeology",
         "projection": 0
       },
       "weight": 1
@@ -840,60 +856,44 @@
     }],
     "fallback": "minecraft:empty"
   }, {
-    "identifier": "minecraft:trail_ruins/roads",
+    "identifier": "minecraft:trail_ruins/tower/tower_top",
     "elements": [{
       "element": {
         "type": "single",
-        "location": "trail_ruins/roads/long_road_end",
-        "processors": "minecraft:trail_ruins_roads_archaeology",
+        "location": "trail_ruins/tower/tower_top_1",
+        "processors": "minecraft:trail_ruins_tower_top_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/roads/road_end_1",
-        "processors": "minecraft:trail_ruins_roads_archaeology",
+        "location": "trail_ruins/tower/tower_top_2",
+        "processors": "minecraft:trail_ruins_tower_top_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/roads/road_section_1",
-        "processors": "minecraft:trail_ruins_roads_archaeology",
+        "location": "trail_ruins/tower/tower_top_3",
+        "processors": "minecraft:trail_ruins_tower_top_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/roads/road_section_2",
-        "processors": "minecraft:trail_ruins_roads_archaeology",
+        "location": "trail_ruins/tower/tower_top_4",
+        "processors": "minecraft:trail_ruins_tower_top_archaeology",
         "projection": 0
       },
       "weight": 1
     }, {
       "element": {
         "type": "single",
-        "location": "trail_ruins/roads/road_section_3",
-        "processors": "minecraft:trail_ruins_roads_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/roads/road_section_4",
-        "processors": "minecraft:trail_ruins_roads_archaeology",
-        "projection": 0
-      },
-      "weight": 1
-    }, {
-      "element": {
-        "type": "single",
-        "location": "trail_ruins/roads/road_spacer_1",
-        "processors": "minecraft:trail_ruins_roads_archaeology",
+        "location": "trail_ruins/tower/tower_top_5",
+        "processors": "minecraft:trail_ruins_tower_top_archaeology",
         "projection": 0
       },
       "weight": 1
