@@ -198000,6 +198000,45 @@
   }, {
     "from": {
       "name": "minecraft:potion",
+      "aux_value": 0
+    },
+    "ingredient": {
+      "item_id": 854,
+      "data": 0
+    },
+    "to": {
+      "name": "minecraft:potion",
+      "aux_value": 1
+    }
+  }, {
+    "from": {
+      "name": "minecraft:splash_potion",
+      "aux_value": 0
+    },
+    "ingredient": {
+      "item_id": 854,
+      "data": 0
+    },
+    "to": {
+      "name": "minecraft:splash_potion",
+      "aux_value": 1
+    }
+  }, {
+    "from": {
+      "name": "minecraft:lingering_potion",
+      "aux_value": 0
+    },
+    "ingredient": {
+      "item_id": 854,
+      "data": 0
+    },
+    "to": {
+      "name": "minecraft:lingering_potion",
+      "aux_value": 1
+    }
+  }, {
+    "from": {
+      "name": "minecraft:potion",
       "aux_value": 4
     },
     "ingredient": {
