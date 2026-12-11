@@ -6,7 +6,8 @@
       "name": "minecraft:oak_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1921718966
+      "block_id": 1921718966,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.walls",
@@ -15,7 +16,8 @@
       "name": "minecraft:cobblestone_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -261790837
+      "block_id": -261790837,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.fence",
@@ -24,7 +26,8 @@
       "name": "minecraft:oak_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1997655867
+      "block_id": 1997655867,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.fenceGate",
@@ -33,7 +36,8 @@
       "name": "minecraft:fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1873042880
+      "block_id": -1873042880,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.stairs",
@@ -42,7 +46,8 @@
       "name": "minecraft:stone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -474021321
+      "block_id": -474021321,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.door",
@@ -59,7 +64,8 @@
       "name": "minecraft:trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1877593911
+      "block_id": -1877593911,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -71,7 +77,8 @@
       "name": "minecraft:glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 927668178
+      "block_id": 927668178,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.glassPane",
@@ -80,7 +87,8 @@
       "name": "minecraft:glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1848427078
+      "block_id": 1848427078,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -92,7 +100,8 @@
       "name": "minecraft:smooth_stone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 98367658
+      "block_id": 98367658,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.stoneBrick",
@@ -101,7 +110,8 @@
       "name": "minecraft:stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1972208509
+      "block_id": 1972208509,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -113,7 +123,8 @@
       "name": "minecraft:sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1540286469
+      "block_id": -1540286469,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -125,7 +136,8 @@
       "name": "minecraft:copper_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -593390456
+      "block_id": -593390456,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -137,7 +149,8 @@
       "name": "minecraft:white_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1869155698
+      "block_id": -1869155698,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.woolCarpet",
@@ -146,7 +159,8 @@
       "name": "minecraft:white_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1460445510
+      "block_id": 1460445510,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.concretePowder",
@@ -155,7 +169,8 @@
       "name": "minecraft:white_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1067198061
+      "block_id": -1067198061,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.concrete",
@@ -164,7 +179,8 @@
       "name": "minecraft:white_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1075364060
+      "block_id": 1075364060,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.stainedClay",
@@ -173,7 +189,8 @@
       "name": "minecraft:hardened_clay",
       "aux_value": 0,
       "count": 1,
-      "block_id": -336983999
+      "block_id": -336983999,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.glazedTerracotta",
@@ -182,7 +199,8 @@
       "name": "minecraft:white_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 16603170
+      "block_id": 16603170,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -197,7 +215,8 @@
       "name": "minecraft:iron_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2032622302
+      "block_id": 2032622302,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.stone",
@@ -206,7 +225,8 @@
       "name": "minecraft:stone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2144268767
+      "block_id": -2144268767,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -218,7 +238,8 @@
       "name": "minecraft:oak_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 825916963
+      "block_id": 825916963,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.wood",
@@ -227,7 +248,8 @@
       "name": "minecraft:oak_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1622499771
+      "block_id": 1622499771,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.leaves",
@@ -236,7 +258,8 @@
       "name": "minecraft:oak_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2110714365
+      "block_id": 2110714365,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.sapling",
@@ -245,7 +268,8 @@
       "name": "minecraft:oak_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": -125670117
+      "block_id": -125670117,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -276,7 +300,8 @@
       "name": "minecraft:fern",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1146418422
+      "block_id": -1146418422,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.coral_decorations",
@@ -285,7 +310,8 @@
       "name": "minecraft:fire_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": 341687485
+      "block_id": 341687485,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.flower",
@@ -294,7 +320,8 @@
       "name": "minecraft:dandelion",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1911823592
+      "block_id": -1911823592,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.dye",
@@ -322,7 +349,8 @@
       "name": "minecraft:brown_mushroom",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1548623150
+      "block_id": 1548623150,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -334,7 +362,8 @@
       "name": "minecraft:infested_stone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1306003547
+      "block_id": -1306003547,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -357,7 +386,8 @@
       "name": "minecraft:tube_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1398918129
+      "block_id": -1398918129,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.sculk",
@@ -366,7 +396,8 @@
       "name": "minecraft:sculk",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1041212874
+      "block_id": 1041212874,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -570,7 +601,8 @@
       "name": "minecraft:candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 221249915
+      "block_id": 221249915,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -582,7 +614,8 @@
       "name": "minecraft:anvil",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1882358615
+      "block_id": -1882358615,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -594,7 +627,8 @@
       "name": "minecraft:chest",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1132117234
+      "block_id": -1132117234,
+      "block_data": 2
     }
   }, {
     "name": "",
@@ -606,7 +640,8 @@
       "name": "minecraft:undyed_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1647957089
+      "block_id": -1647957089,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -648,7 +683,8 @@
       "name": "minecraft:creeper_head",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1989274695
+      "block_id": 1989274695,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -685,7 +721,8 @@
       "name": "minecraft:rail",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1734456706
+      "block_id": -1734456706,
+      "block_data": 0
     }
   }, {
     "name": "itemGroup.name.minecart",
@@ -705,7 +742,8 @@
       "name": "minecraft:wooden_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 414831508
+      "block_id": 414831508,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -717,7 +755,8 @@
       "name": "minecraft:wooden_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -600018124
+      "block_id": -600018124,
+      "block_data": 0
     }
   }, {
     "name": "",
@@ -781,7 +820,8 @@
       "name": "minecraft:oak_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1921718966
+      "block_id": 1921718966,
+      "block_data": 0
     }
   }, {
     "id": 2,
@@ -790,7 +830,8 @@
       "name": "minecraft:spruce_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1613885864
+      "block_id": 1613885864,
+      "block_data": 0
     }
   }, {
     "id": 3,
@@ -799,7 +840,8 @@
       "name": "minecraft:birch_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1864524097
+      "block_id": -1864524097,
+      "block_data": 0
     }
   }, {
     "id": 4,
@@ -808,7 +850,8 @@
       "name": "minecraft:jungle_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1113608855
+      "block_id": 1113608855,
+      "block_data": 0
     }
   }, {
     "id": 5,
@@ -817,7 +860,8 @@
       "name": "minecraft:acacia_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -997433644
+      "block_id": -997433644,
+      "block_data": 0
     }
   }, {
     "id": 6,
@@ -826,7 +870,8 @@
       "name": "minecraft:dark_oak_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 494521430
+      "block_id": 494521430,
+      "block_data": 0
     }
   }, {
     "id": 7,
@@ -835,7 +880,8 @@
       "name": "minecraft:mangrove_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 647292747
+      "block_id": 647292747,
+      "block_data": 0
     }
   }, {
     "id": 8,
@@ -844,7 +890,8 @@
       "name": "minecraft:cherry_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1754553875
+      "block_id": 1754553875,
+      "block_data": 0
     }
   }, {
     "id": 9,
@@ -853,7 +900,8 @@
       "name": "minecraft:pale_oak_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -353874854
+      "block_id": -353874854,
+      "block_data": 0
     }
   }, {
     "id": 10,
@@ -862,7 +910,8 @@
       "name": "minecraft:bamboo_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1843072030
+      "block_id": -1843072030,
+      "block_data": 0
     }
   }, {
     "id": 11,
@@ -871,7 +920,8 @@
       "name": "minecraft:bamboo_mosaic",
       "aux_value": 0,
       "count": 1,
-      "block_id": 832568857
+      "block_id": 832568857,
+      "block_data": 0
     }
   }, {
     "id": 12,
@@ -880,7 +930,8 @@
       "name": "minecraft:crimson_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1967379138
+      "block_id": 1967379138,
+      "block_data": 0
     }
   }, {
     "id": 13,
@@ -889,7 +940,8 @@
       "name": "minecraft:warped_planks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1862290605
+      "block_id": 1862290605,
+      "block_data": 0
     }
   }, {
     "id": 14,
@@ -898,7 +950,8 @@
       "name": "minecraft:cobblestone_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -261790837
+      "block_id": -261790837,
+      "block_data": 0
     }
   }, {
     "id": 15,
@@ -907,7 +960,8 @@
       "name": "minecraft:mossy_cobblestone_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1139720589
+      "block_id": -1139720589,
+      "block_data": 0
     }
   }, {
     "id": 16,
@@ -916,7 +970,8 @@
       "name": "minecraft:granite_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -174009265
+      "block_id": -174009265,
+      "block_data": 0
     }
   }, {
     "id": 17,
@@ -925,7 +980,8 @@
       "name": "minecraft:diorite_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -326321257
+      "block_id": -326321257,
+      "block_data": 0
     }
   }, {
     "id": 18,
@@ -934,7 +990,8 @@
       "name": "minecraft:andesite_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1863785289
+      "block_id": 1863785289,
+      "block_data": 0
     }
   }, {
     "id": 19,
@@ -943,7 +1000,8 @@
       "name": "minecraft:sandstone_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1907247074
+      "block_id": -1907247074,
+      "block_data": 0
     }
   }, {
     "id": 20,
@@ -952,7 +1010,8 @@
       "name": "minecraft:red_sandstone_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1610171762
+      "block_id": -1610171762,
+      "block_data": 0
     }
   }, {
     "id": 21,
@@ -961,7 +1020,8 @@
       "name": "minecraft:stone_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1966931272
+      "block_id": -1966931272,
+      "block_data": 0
     }
   }, {
     "id": 22,
@@ -970,7 +1030,8 @@
       "name": "minecraft:mossy_stone_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -811512368
+      "block_id": -811512368,
+      "block_data": 0
     }
   }, {
     "id": 23,
@@ -979,7 +1040,8 @@
       "name": "minecraft:brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 421914268
+      "block_id": 421914268,
+      "block_data": 0
     }
   }, {
     "id": 24,
@@ -988,7 +1050,8 @@
       "name": "minecraft:nether_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 210714624
+      "block_id": 210714624,
+      "block_data": 0
     }
   }, {
     "id": 25,
@@ -997,7 +1060,8 @@
       "name": "minecraft:red_nether_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1785092964
+      "block_id": -1785092964,
+      "block_data": 0
     }
   }, {
     "id": 26,
@@ -1006,7 +1070,8 @@
       "name": "minecraft:end_stone_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1646651022
+      "block_id": 1646651022,
+      "block_data": 0
     }
   }, {
     "id": 27,
@@ -1015,7 +1080,8 @@
       "name": "minecraft:prismarine_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2043861218
+      "block_id": -2043861218,
+      "block_data": 0
     }
   }, {
     "id": 28,
@@ -1024,7 +1090,8 @@
       "name": "minecraft:blackstone_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 453304006
+      "block_id": 453304006,
+      "block_data": 0
     }
   }, {
     "id": 29,
@@ -1033,7 +1100,8 @@
       "name": "minecraft:polished_blackstone_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1068714754
+      "block_id": 1068714754,
+      "block_data": 0
     }
   }, {
     "id": 30,
@@ -1042,7 +1110,8 @@
       "name": "minecraft:polished_blackstone_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -950547642
+      "block_id": -950547642,
+      "block_data": 0
     }
   }, {
     "id": 31,
@@ -1051,7 +1120,8 @@
       "name": "minecraft:cobbled_deepslate_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -973431742
+      "block_id": -973431742,
+      "block_data": 0
     }
   }, {
     "id": 32,
@@ -1060,7 +1130,8 @@
       "name": "minecraft:deepslate_tile_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 948683754
+      "block_id": 948683754,
+      "block_data": 0
     }
   }, {
     "id": 33,
@@ -1069,7 +1140,8 @@
       "name": "minecraft:polished_deepslate_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1666773026
+      "block_id": 1666773026,
+      "block_data": 0
     }
   }, {
     "id": 34,
@@ -1078,7 +1150,8 @@
       "name": "minecraft:deepslate_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 465722050
+      "block_id": 465722050,
+      "block_data": 0
     }
   }, {
     "id": 35,
@@ -1087,7 +1160,8 @@
       "name": "minecraft:tuff_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1951528903
+      "block_id": -1951528903,
+      "block_data": 0
     }
   }, {
     "id": 36,
@@ -1096,7 +1170,8 @@
       "name": "minecraft:tuff_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1789937515
+      "block_id": -1789937515,
+      "block_data": 0
     }
   }, {
     "id": 37,
@@ -1105,7 +1180,8 @@
       "name": "minecraft:polished_tuff_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1971962955
+      "block_id": -1971962955,
+      "block_data": 0
     }
   }, {
     "id": 38,
@@ -1114,7 +1190,8 @@
       "name": "minecraft:mud_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1700199711
+      "block_id": 1700199711,
+      "block_data": 0
     }
   }, {
     "id": 39,
@@ -1123,7 +1200,8 @@
       "name": "minecraft:resin_brick_wall",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2021612440
+      "block_id": 2021612440,
+      "block_data": 0
     }
   }, {
     "id": 40,
@@ -1132,7 +1210,8 @@
       "name": "minecraft:oak_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1997655867
+      "block_id": 1997655867,
+      "block_data": 0
     }
   }, {
     "id": 41,
@@ -1141,7 +1220,8 @@
       "name": "minecraft:spruce_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1246777405
+      "block_id": 1246777405,
+      "block_data": 0
     }
   }, {
     "id": 42,
@@ -1150,7 +1230,8 @@
       "name": "minecraft:birch_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": -652925544
+      "block_id": -652925544,
+      "block_data": 0
     }
   }, {
     "id": 43,
@@ -1159,7 +1240,8 @@
       "name": "minecraft:jungle_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 425194876
+      "block_id": 425194876,
+      "block_data": 0
     }
   }, {
     "id": 44,
@@ -1168,7 +1250,8 @@
       "name": "minecraft:acacia_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1128708395
+      "block_id": -1128708395,
+      "block_data": 0
     }
   }, {
     "id": 45,
@@ -1177,7 +1260,8 @@
       "name": "minecraft:dark_oak_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 329256923
+      "block_id": 329256923,
+      "block_data": 0
     }
   }, {
     "id": 46,
@@ -1186,7 +1270,8 @@
       "name": "minecraft:mangrove_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": -769833176
+      "block_id": -769833176,
+      "block_data": 0
     }
   }, {
     "id": 47,
@@ -1195,7 +1280,8 @@
       "name": "minecraft:cherry_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 46432752
+      "block_id": 46432752,
+      "block_data": 0
     }
   }, {
     "id": 48,
@@ -1204,7 +1290,8 @@
       "name": "minecraft:pale_oak_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 60668747
+      "block_id": 60668747,
+      "block_data": 0
     }
   }, {
     "id": 49,
@@ -1213,7 +1300,8 @@
       "name": "minecraft:bamboo_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1462261651
+      "block_id": 1462261651,
+      "block_data": 0
     }
   }, {
     "id": 50,
@@ -1222,7 +1310,8 @@
       "name": "minecraft:nether_brick_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1580000185
+      "block_id": 1580000185,
+      "block_data": 0
     }
   }, {
     "id": 51,
@@ -1231,7 +1320,8 @@
       "name": "minecraft:crimson_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": -830654345
+      "block_id": -830654345,
+      "block_data": 0
     }
   }, {
     "id": 52,
@@ -1240,7 +1330,8 @@
       "name": "minecraft:warped_fence",
       "aux_value": 0,
       "count": 1,
-      "block_id": 790125098
+      "block_id": 790125098,
+      "block_data": 0
     }
   }, {
     "id": 53,
@@ -1249,7 +1340,8 @@
       "name": "minecraft:fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1873042880
+      "block_id": -1873042880,
+      "block_data": 0
     }
   }, {
     "id": 54,
@@ -1258,7 +1350,8 @@
       "name": "minecraft:spruce_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1689239332
+      "block_id": 1689239332,
+      "block_data": 0
     }
   }, {
     "id": 55,
@@ -1267,7 +1360,8 @@
       "name": "minecraft:birch_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1330811813
+      "block_id": 1330811813,
+      "block_data": 0
     }
   }, {
     "id": 56,
@@ -1276,7 +1370,8 @@
       "name": "minecraft:jungle_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 513477517
+      "block_id": 513477517,
+      "block_data": 0
     }
   }, {
     "id": 57,
@@ -1285,7 +1380,8 @@
       "name": "minecraft:acacia_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1912037792
+      "block_id": 1912037792,
+      "block_data": 0
     }
   }, {
     "id": 58,
@@ -1294,7 +1390,8 @@
       "name": "minecraft:dark_oak_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2003036498
+      "block_id": 2003036498,
+      "block_data": 0
     }
   }, {
     "id": 59,
@@ -1303,7 +1400,8 @@
       "name": "minecraft:mangrove_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -4390855
+      "block_id": -4390855,
+      "block_data": 0
     }
   }, {
     "id": 60,
@@ -1312,7 +1410,8 @@
       "name": "minecraft:cherry_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1143272025
+      "block_id": 1143272025,
+      "block_data": 0
     }
   }, {
     "id": 61,
@@ -1321,7 +1420,8 @@
       "name": "minecraft:pale_oak_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -419240562
+      "block_id": -419240562,
+      "block_data": 0
     }
   }, {
     "id": 62,
@@ -1330,7 +1430,8 @@
       "name": "minecraft:bamboo_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1881155758
+      "block_id": 1881155758,
+      "block_data": 0
     }
   }, {
     "id": 63,
@@ -1339,7 +1440,8 @@
       "name": "minecraft:crimson_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 619549542
+      "block_id": 619549542,
+      "block_data": 0
     }
   }, {
     "id": 64,
@@ -1348,7 +1450,8 @@
       "name": "minecraft:warped_fence_gate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -341062853
+      "block_id": -341062853,
+      "block_data": 0
     }
   }, {
     "id": 65,
@@ -1357,7 +1460,8 @@
       "name": "minecraft:normal_stone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 189800222
+      "block_id": 189800222,
+      "block_data": 0
     }
   }, {
     "id": 66,
@@ -1366,7 +1470,8 @@
       "name": "minecraft:stone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -474021321
+      "block_id": -474021321,
+      "block_data": 0
     }
   }, {
     "id": 67,
@@ -1375,7 +1480,8 @@
       "name": "minecraft:mossy_cobblestone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 430841682
+      "block_id": 430841682,
+      "block_data": 0
     }
   }, {
     "id": 68,
@@ -1384,7 +1490,8 @@
       "name": "minecraft:oak_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1054044407
+      "block_id": -1054044407,
+      "block_data": 0
     }
   }, {
     "id": 69,
@@ -1393,7 +1500,8 @@
       "name": "minecraft:spruce_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 925629167
+      "block_id": 925629167,
+      "block_data": 0
     }
   }, {
     "id": 70,
@@ -1402,7 +1510,8 @@
       "name": "minecraft:birch_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1888784220
+      "block_id": 1888784220,
+      "block_data": 0
     }
   }, {
     "id": 71,
@@ -1411,7 +1520,8 @@
       "name": "minecraft:jungle_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2023214964
+      "block_id": 2023214964,
+      "block_data": 0
     }
   }, {
     "id": 72,
@@ -1420,7 +1530,8 @@
       "name": "minecraft:acacia_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -99866693
+      "block_id": -99866693,
+      "block_data": 0
     }
   }, {
     "id": 73,
@@ -1429,7 +1540,8 @@
       "name": "minecraft:dark_oak_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1604288215
+      "block_id": -1604288215,
+      "block_data": 0
     }
   }, {
     "id": 74,
@@ -1438,7 +1550,8 @@
       "name": "minecraft:mangrove_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 189821736
+      "block_id": 189821736,
+      "block_data": 0
     }
   }, {
     "id": 75,
@@ -1447,7 +1560,8 @@
       "name": "minecraft:cherry_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -173161904
+      "block_id": -173161904,
+      "block_data": 0
     }
   }, {
     "id": 76,
@@ -1456,7 +1570,8 @@
       "name": "minecraft:pale_oak_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1122325581
+      "block_id": 1122325581,
+      "block_data": 0
     }
   }, {
     "id": 77,
@@ -1465,7 +1580,8 @@
       "name": "minecraft:bamboo_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 907951829
+      "block_id": 907951829,
+      "block_data": 0
     }
   }, {
     "id": 78,
@@ -1474,7 +1590,8 @@
       "name": "minecraft:bamboo_mosaic_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1899527197
+      "block_id": -1899527197,
+      "block_data": 0
     }
   }, {
     "id": 79,
@@ -1483,7 +1600,8 @@
       "name": "minecraft:stone_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 36844083
+      "block_id": 36844083,
+      "block_data": 0
     }
   }, {
     "id": 80,
@@ -1492,7 +1610,8 @@
       "name": "minecraft:mossy_stone_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1019587837
+      "block_id": -1019587837,
+      "block_data": 0
     }
   }, {
     "id": 81,
@@ -1501,7 +1620,8 @@
       "name": "minecraft:sandstone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -120717419
+      "block_id": -120717419,
+      "block_data": 0
     }
   }, {
     "id": 82,
@@ -1510,7 +1630,8 @@
       "name": "minecraft:smooth_sandstone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -240771151
+      "block_id": -240771151,
+      "block_data": 0
     }
   }, {
     "id": 83,
@@ -1519,7 +1640,8 @@
       "name": "minecraft:red_sandstone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -546470611
+      "block_id": -546470611,
+      "block_data": 0
     }
   }, {
     "id": 84,
@@ -1528,7 +1650,8 @@
       "name": "minecraft:smooth_red_sandstone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1060425153
+      "block_id": 1060425153,
+      "block_data": 0
     }
   }, {
     "id": 85,
@@ -1537,7 +1660,8 @@
       "name": "minecraft:granite_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -704559298
+      "block_id": -704559298,
+      "block_data": 0
     }
   }, {
     "id": 86,
@@ -1546,7 +1670,8 @@
       "name": "minecraft:polished_granite_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -601464526
+      "block_id": -601464526,
+      "block_data": 0
     }
   }, {
     "id": 87,
@@ -1555,7 +1680,8 @@
       "name": "minecraft:diorite_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 94842602
+      "block_id": 94842602,
+      "block_data": 0
     }
   }, {
     "id": 88,
@@ -1564,7 +1690,8 @@
       "name": "minecraft:polished_diorite_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1599939218
+      "block_id": -1599939218,
+      "block_data": 0
     }
   }, {
     "id": 89,
@@ -1573,7 +1700,8 @@
       "name": "minecraft:andesite_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 85088168
+      "block_id": 85088168,
+      "block_data": 0
     }
   }, {
     "id": 90,
@@ -1582,7 +1710,8 @@
       "name": "minecraft:polished_andesite_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1370408852
+      "block_id": 1370408852,
+      "block_data": 0
     }
   }, {
     "id": 91,
@@ -1591,7 +1720,8 @@
       "name": "minecraft:brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1618506537
+      "block_id": -1618506537,
+      "block_data": 0
     }
   }, {
     "id": 92,
@@ -1600,7 +1730,8 @@
       "name": "minecraft:nether_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1913555715
+      "block_id": 1913555715,
+      "block_data": 0
     }
   }, {
     "id": 93,
@@ -1609,7 +1740,8 @@
       "name": "minecraft:red_nether_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1274256697
+      "block_id": -1274256697,
+      "block_data": 0
     }
   }, {
     "id": 94,
@@ -1618,7 +1750,8 @@
       "name": "minecraft:end_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1520561357
+      "block_id": 1520561357,
+      "block_data": 0
     }
   }, {
     "id": 95,
@@ -1627,7 +1760,8 @@
       "name": "minecraft:quartz_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2067288422
+      "block_id": 2067288422,
+      "block_data": 0
     }
   }, {
     "id": 96,
@@ -1636,7 +1770,8 @@
       "name": "minecraft:smooth_quartz_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -921646898
+      "block_id": -921646898,
+      "block_data": 0
     }
   }, {
     "id": 97,
@@ -1645,7 +1780,8 @@
       "name": "minecraft:purpur_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1656552147
+      "block_id": 1656552147,
+      "block_data": 0
     }
   }, {
     "id": 98,
@@ -1654,7 +1790,8 @@
       "name": "minecraft:prismarine_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2019504837
+      "block_id": 2019504837,
+      "block_data": 0
     }
   }, {
     "id": 99,
@@ -1663,7 +1800,8 @@
       "name": "minecraft:dark_prismarine_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1028342827
+      "block_id": -1028342827,
+      "block_data": 0
     }
   }, {
     "id": 100,
@@ -1672,7 +1810,8 @@
       "name": "minecraft:prismarine_bricks_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1228929695
+      "block_id": -1228929695,
+      "block_data": 0
     }
   }, {
     "id": 101,
@@ -1681,7 +1820,8 @@
       "name": "minecraft:crimson_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -801869387
+      "block_id": -801869387,
+      "block_data": 0
     }
   }, {
     "id": 102,
@@ -1690,7 +1830,8 @@
       "name": "minecraft:warped_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1804931902
+      "block_id": 1804931902,
+      "block_data": 0
     }
   }, {
     "id": 103,
@@ -1699,7 +1840,8 @@
       "name": "minecraft:blackstone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -427231771
+      "block_id": -427231771,
+      "block_data": 0
     }
   }, {
     "id": 104,
@@ -1708,7 +1850,8 @@
       "name": "minecraft:polished_blackstone_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1292159207
+      "block_id": -1292159207,
+      "block_data": 0
     }
   }, {
     "id": 105,
@@ -1717,7 +1860,8 @@
       "name": "minecraft:polished_blackstone_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1955497857
+      "block_id": 1955497857,
+      "block_data": 0
     }
   }, {
     "id": 106,
@@ -1726,7 +1870,8 @@
       "name": "minecraft:cobbled_deepslate_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2110181483
+      "block_id": -2110181483,
+      "block_data": 0
     }
   }, {
     "id": 107,
@@ -1735,7 +1880,8 @@
       "name": "minecraft:deepslate_tile_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1954541935
+      "block_id": -1954541935,
+      "block_data": 0
     }
   }, {
     "id": 108,
@@ -1744,7 +1890,8 @@
       "name": "minecraft:polished_deepslate_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -654748527
+      "block_id": -654748527,
+      "block_data": 0
     }
   }, {
     "id": 109,
@@ -1753,7 +1900,8 @@
       "name": "minecraft:deepslate_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1035950027
+      "block_id": -1035950027,
+      "block_data": 0
     }
   }, {
     "id": 110,
@@ -1762,7 +1910,8 @@
       "name": "minecraft:tuff_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1915927544
+      "block_id": 1915927544,
+      "block_data": 0
     }
   }, {
     "id": 111,
@@ -1771,7 +1920,8 @@
       "name": "minecraft:polished_tuff_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -535512436
+      "block_id": -535512436,
+      "block_data": 0
     }
   }, {
     "id": 112,
@@ -1780,7 +1930,8 @@
       "name": "minecraft:tuff_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1960589488
+      "block_id": -1960589488,
+      "block_data": 0
     }
   }, {
     "id": 113,
@@ -1789,7 +1940,8 @@
       "name": "minecraft:mud_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -857869146
+      "block_id": -857869146,
+      "block_data": 0
     }
   }, {
     "id": 114,
@@ -1798,7 +1950,8 @@
       "name": "minecraft:cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -278926471
+      "block_id": -278926471,
+      "block_data": 0
     }
   }, {
     "id": 115,
@@ -1807,7 +1960,8 @@
       "name": "minecraft:exposed_cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -579014752
+      "block_id": -579014752,
+      "block_data": 0
     }
   }, {
     "id": 116,
@@ -1816,7 +1970,8 @@
       "name": "minecraft:weathered_cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -28976151
+      "block_id": -28976151,
+      "block_data": 0
     }
   }, {
     "id": 117,
@@ -1825,7 +1980,8 @@
       "name": "minecraft:oxidized_cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1648158567
+      "block_id": -1648158567,
+      "block_data": 0
     }
   }, {
     "id": 118,
@@ -1834,7 +1990,8 @@
       "name": "minecraft:waxed_cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1465349479
+      "block_id": -1465349479,
+      "block_data": 0
     }
   }, {
     "id": 119,
@@ -1843,7 +2000,8 @@
       "name": "minecraft:waxed_exposed_cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1324615712
+      "block_id": 1324615712,
+      "block_data": 0
     }
   }, {
     "id": 120,
@@ -1852,7 +2010,8 @@
       "name": "minecraft:waxed_weathered_cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1528655993
+      "block_id": 1528655993,
+      "block_data": 0
     }
   }, {
     "id": 121,
@@ -1861,7 +2020,8 @@
       "name": "minecraft:waxed_oxidized_cut_copper_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": -822934175
+      "block_id": -822934175,
+      "block_data": 0
     }
   }, {
     "id": 122,
@@ -1870,7 +2030,8 @@
       "name": "minecraft:resin_brick_stairs",
       "aux_value": 0,
       "count": 1,
-      "block_id": 234418979
+      "block_id": 234418979,
+      "block_data": 0
     }
   }, {
     "id": 123,
@@ -2047,7 +2208,8 @@
       "name": "minecraft:trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1877593911
+      "block_id": -1877593911,
+      "block_data": 0
     }
   }, {
     "id": 145,
@@ -2056,7 +2218,8 @@
       "name": "minecraft:spruce_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1378553103
+      "block_id": -1378553103,
+      "block_data": 0
     }
   }, {
     "id": 146,
@@ -2065,7 +2228,8 @@
       "name": "minecraft:birch_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2122552696
+      "block_id": 2122552696,
+      "block_data": 0
     }
   }, {
     "id": 147,
@@ -2074,7 +2238,8 @@
       "name": "minecraft:jungle_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1703102900
+      "block_id": -1703102900,
+      "block_data": 0
     }
   }, {
     "id": 148,
@@ -2083,7 +2248,8 @@
       "name": "minecraft:acacia_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1341187041
+      "block_id": 1341187041,
+      "block_data": 0
     }
   }, {
     "id": 149,
@@ -2092,7 +2258,8 @@
       "name": "minecraft:dark_oak_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1330091683
+      "block_id": 1330091683,
+      "block_data": 0
     }
   }, {
     "id": 150,
@@ -2101,7 +2268,8 @@
       "name": "minecraft:mangrove_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -991535216
+      "block_id": -991535216,
+      "block_data": 0
     }
   }, {
     "id": 151,
@@ -2110,7 +2278,8 @@
       "name": "minecraft:cherry_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -663208992
+      "block_id": -663208992,
+      "block_data": 0
     }
   }, {
     "id": 152,
@@ -2119,7 +2288,8 @@
       "name": "minecraft:pale_oak_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1314457687
+      "block_id": 1314457687,
+      "block_data": 0
     }
   }, {
     "id": 153,
@@ -2128,7 +2298,8 @@
       "name": "minecraft:bamboo_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1061149627
+      "block_id": 1061149627,
+      "block_data": 0
     }
   }, {
     "id": 154,
@@ -2137,7 +2308,8 @@
       "name": "minecraft:iron_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2136558063
+      "block_id": 2136558063,
+      "block_data": 0
     }
   }, {
     "id": 155,
@@ -2146,7 +2318,8 @@
       "name": "minecraft:crimson_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 365333515
+      "block_id": 365333515,
+      "block_data": 0
     }
   }, {
     "id": 156,
@@ -2155,7 +2328,8 @@
       "name": "minecraft:warped_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 385782130
+      "block_id": 385782130,
+      "block_data": 0
     }
   }, {
     "id": 157,
@@ -2164,7 +2338,8 @@
       "name": "minecraft:copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 826714304
+      "block_id": 826714304,
+      "block_data": 0
     }
   }, {
     "id": 158,
@@ -2173,7 +2348,8 @@
       "name": "minecraft:exposed_copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 637942835
+      "block_id": 637942835,
+      "block_data": 0
     }
   }, {
     "id": 159,
@@ -2182,7 +2358,8 @@
       "name": "minecraft:weathered_copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 575336420
+      "block_id": 575336420,
+      "block_data": 0
     }
   }, {
     "id": 160,
@@ -2191,7 +2368,8 @@
       "name": "minecraft:oxidized_copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1630510344
+      "block_id": -1630510344,
+      "block_data": 0
     }
   }, {
     "id": 161,
@@ -2200,7 +2378,8 @@
       "name": "minecraft:waxed_copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -479807600
+      "block_id": -479807600,
+      "block_data": 0
     }
   }, {
     "id": 162,
@@ -2209,7 +2388,8 @@
       "name": "minecraft:waxed_exposed_copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 432104899
+      "block_id": 432104899,
+      "block_data": 0
     }
   }, {
     "id": 163,
@@ -2218,7 +2398,8 @@
       "name": "minecraft:waxed_weathered_copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1823598236
+      "block_id": -1823598236,
+      "block_data": 0
     }
   }, {
     "id": 164,
@@ -2227,7 +2408,8 @@
       "name": "minecraft:waxed_oxidized_copper_trapdoor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 801440824
+      "block_id": 801440824,
+      "block_data": 0
     }
   }, {
     "id": 165,
@@ -2236,7 +2418,8 @@
       "name": "minecraft:iron_bars",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1844999203
+      "block_id": -1844999203,
+      "block_data": 0
     }
   }, {
     "id": 166,
@@ -2245,7 +2428,8 @@
       "name": "minecraft:glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 927668178
+      "block_id": 927668178,
+      "block_data": 0
     }
   }, {
     "id": 167,
@@ -2254,7 +2438,8 @@
       "name": "minecraft:white_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -736463769
+      "block_id": -736463769,
+      "block_data": 0
     }
   }, {
     "id": 168,
@@ -2263,7 +2448,8 @@
       "name": "minecraft:light_gray_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 646116939
+      "block_id": 646116939,
+      "block_data": 0
     }
   }, {
     "id": 169,
@@ -2272,7 +2458,8 @@
       "name": "minecraft:gray_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1252645318
+      "block_id": -1252645318,
+      "block_data": 0
     }
   }, {
     "id": 170,
@@ -2281,7 +2468,8 @@
       "name": "minecraft:black_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 165342613
+      "block_id": 165342613,
+      "block_data": 0
     }
   }, {
     "id": 171,
@@ -2290,7 +2478,8 @@
       "name": "minecraft:brown_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -447755188
+      "block_id": -447755188,
+      "block_data": 0
     }
   }, {
     "id": 172,
@@ -2299,7 +2488,8 @@
       "name": "minecraft:red_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1491455451
+      "block_id": 1491455451,
+      "block_data": 0
     }
   }, {
     "id": 173,
@@ -2308,7 +2498,8 @@
       "name": "minecraft:orange_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2052812709
+      "block_id": -2052812709,
+      "block_data": 0
     }
   }, {
     "id": 174,
@@ -2317,7 +2508,8 @@
       "name": "minecraft:yellow_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1576194193
+      "block_id": 1576194193,
+      "block_data": 0
     }
   }, {
     "id": 175,
@@ -2326,7 +2518,8 @@
       "name": "minecraft:lime_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1779214532
+      "block_id": -1779214532,
+      "block_data": 0
     }
   }, {
     "id": 176,
@@ -2335,7 +2528,8 @@
       "name": "minecraft:green_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1004990747
+      "block_id": -1004990747,
+      "block_data": 0
     }
   }, {
     "id": 177,
@@ -2344,7 +2538,8 @@
       "name": "minecraft:cyan_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2073359842
+      "block_id": 2073359842,
+      "block_data": 0
     }
   }, {
     "id": 178,
@@ -2353,7 +2548,8 @@
       "name": "minecraft:light_blue_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1387983062
+      "block_id": 1387983062,
+      "block_data": 0
     }
   }, {
     "id": 179,
@@ -2362,7 +2558,8 @@
       "name": "minecraft:blue_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1552706627
+      "block_id": 1552706627,
+      "block_data": 0
     }
   }, {
     "id": 180,
@@ -2371,7 +2568,8 @@
       "name": "minecraft:purple_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -971383025
+      "block_id": -971383025,
+      "block_data": 0
     }
   }, {
     "id": 181,
@@ -2380,7 +2578,8 @@
       "name": "minecraft:magenta_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 437625455
+      "block_id": 437625455,
+      "block_data": 0
     }
   }, {
     "id": 182,
@@ -2389,7 +2588,8 @@
       "name": "minecraft:pink_stained_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 665732263
+      "block_id": 665732263,
+      "block_data": 0
     }
   }, {
     "id": 183,
@@ -2398,7 +2598,8 @@
       "name": "minecraft:tinted_glass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2136584036
+      "block_id": 2136584036,
+      "block_data": 0
     }
   }, {
     "id": 184,
@@ -2407,7 +2608,8 @@
       "name": "minecraft:glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1848427078
+      "block_id": 1848427078,
+      "block_data": 0
     }
   }, {
     "id": 185,
@@ -2416,7 +2618,8 @@
       "name": "minecraft:white_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 922495761
+      "block_id": 922495761,
+      "block_data": 0
     }
   }, {
     "id": 186,
@@ -2425,7 +2628,8 @@
       "name": "minecraft:light_gray_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1450826485
+      "block_id": 1450826485,
+      "block_data": 0
     }
   }, {
     "id": 187,
@@ -2434,7 +2638,8 @@
       "name": "minecraft:gray_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -410078822
+      "block_id": -410078822,
+      "block_data": 0
     }
   }, {
     "id": 188,
@@ -2443,7 +2648,8 @@
       "name": "minecraft:black_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2063925701
+      "block_id": -2063925701,
+      "block_data": 0
     }
   }, {
     "id": 189,
@@ -2452,7 +2658,8 @@
       "name": "minecraft:brown_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1278213580
+      "block_id": 1278213580,
+      "block_data": 0
     }
   }, {
     "id": 190,
@@ -2461,7 +2668,8 @@
       "name": "minecraft:red_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -433812479
+      "block_id": -433812479,
+      "block_data": 0
     }
   }, {
     "id": 191,
@@ -2470,7 +2678,8 @@
       "name": "minecraft:orange_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1179189331
+      "block_id": -1179189331,
+      "block_data": 0
     }
   }, {
     "id": 192,
@@ -2479,7 +2688,8 @@
       "name": "minecraft:yellow_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1157348137
+      "block_id": -1157348137,
+      "block_data": 0
     }
   }, {
     "id": 193,
@@ -2488,7 +2698,8 @@
       "name": "minecraft:lime_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2098753440
+      "block_id": -2098753440,
+      "block_data": 0
     }
   }, {
     "id": 194,
@@ -2497,7 +2708,8 @@
       "name": "minecraft:green_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 445359987
+      "block_id": 445359987,
+      "block_data": 0
     }
   }, {
     "id": 195,
@@ -2506,7 +2718,8 @@
       "name": "minecraft:cyan_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2035589458
+      "block_id": 2035589458,
+      "block_data": 0
     }
   }, {
     "id": 196,
@@ -2515,7 +2728,8 @@
       "name": "minecraft:light_blue_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 834202646
+      "block_id": 834202646,
+      "block_data": 0
     }
   }, {
     "id": 197,
@@ -2524,7 +2738,8 @@
       "name": "minecraft:blue_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1347150037
+      "block_id": 1347150037,
+      "block_data": 0
     }
   }, {
     "id": 198,
@@ -2533,7 +2748,8 @@
       "name": "minecraft:purple_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1177374323
+      "block_id": -1177374323,
+      "block_data": 0
     }
   }, {
     "id": 199,
@@ -2542,7 +2758,8 @@
       "name": "minecraft:magenta_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -325995691
+      "block_id": -325995691,
+      "block_data": 0
     }
   }, {
     "id": 200,
@@ -2551,7 +2768,8 @@
       "name": "minecraft:pink_stained_glass_pane",
       "aux_value": 0,
       "count": 1,
-      "block_id": -948560095
+      "block_id": -948560095,
+      "block_data": 0
     }
   }, {
     "id": 201,
@@ -2560,7 +2778,8 @@
       "name": "minecraft:ladder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1540239144
+      "block_id": 1540239144,
+      "block_data": 0
     }
   }, {
     "id": 202,
@@ -2569,7 +2788,8 @@
       "name": "minecraft:scaffolding",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1796842225
+      "block_id": -1796842225,
+      "block_data": 0
     }
   }, {
     "id": 203,
@@ -2578,7 +2798,8 @@
       "name": "minecraft:brick_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1184293289
+      "block_id": 1184293289,
+      "block_data": 0
     }
   }, {
     "id": 204,
@@ -2587,7 +2808,8 @@
       "name": "minecraft:smooth_stone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 98367658
+      "block_id": 98367658,
+      "block_data": 0
     }
   }, {
     "id": 205,
@@ -2596,7 +2818,8 @@
       "name": "minecraft:normal_stone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1172986891
+      "block_id": 1172986891,
+      "block_data": 0
     }
   }, {
     "id": 206,
@@ -2605,7 +2828,8 @@
       "name": "minecraft:cobblestone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -165143741
+      "block_id": -165143741,
+      "block_data": 0
     }
   }, {
     "id": 207,
@@ -2614,7 +2838,8 @@
       "name": "minecraft:mossy_cobblestone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 102958971
+      "block_id": 102958971,
+      "block_data": 0
     }
   }, {
     "id": 208,
@@ -2623,7 +2848,8 @@
       "name": "minecraft:oak_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1547796892
+      "block_id": -1547796892,
+      "block_data": 0
     }
   }, {
     "id": 209,
@@ -2632,7 +2858,8 @@
       "name": "minecraft:spruce_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1636743342
+      "block_id": 1636743342,
+      "block_data": 0
     }
   }, {
     "id": 210,
@@ -2641,7 +2868,8 @@
       "name": "minecraft:birch_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -220706847
+      "block_id": -220706847,
+      "block_data": 0
     }
   }, {
     "id": 211,
@@ -2650,7 +2878,8 @@
       "name": "minecraft:jungle_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2088068891
+      "block_id": -2088068891,
+      "block_data": 0
     }
   }, {
     "id": 212,
@@ -2659,7 +2888,8 @@
       "name": "minecraft:acacia_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1549458206
+      "block_id": 1549458206,
+      "block_data": 0
     }
   }, {
     "id": 213,
@@ -2668,7 +2898,8 @@
       "name": "minecraft:dark_oak_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -231420852
+      "block_id": -231420852,
+      "block_data": 0
     }
   }, {
     "id": 214,
@@ -2677,7 +2908,8 @@
       "name": "minecraft:mangrove_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1917708593
+      "block_id": 1917708593,
+      "block_data": 0
     }
   }, {
     "id": 215,
@@ -2686,7 +2918,8 @@
       "name": "minecraft:cherry_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1701598681
+      "block_id": 1701598681,
+      "block_data": 0
     }
   }, {
     "id": 216,
@@ -2695,7 +2928,8 @@
       "name": "minecraft:pale_oak_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 653744680
+      "block_id": 653744680,
+      "block_data": 0
     }
   }, {
     "id": 217,
@@ -2704,7 +2938,8 @@
       "name": "minecraft:bamboo_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1212928172
+      "block_id": -1212928172,
+      "block_data": 0
     }
   }, {
     "id": 218,
@@ -2713,7 +2948,8 @@
       "name": "minecraft:bamboo_mosaic_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1394399714
+      "block_id": 1394399714,
+      "block_data": 0
     }
   }, {
     "id": 219,
@@ -2722,7 +2958,8 @@
       "name": "minecraft:stone_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1523363922
+      "block_id": 1523363922,
+      "block_data": 0
     }
   }, {
     "id": 220,
@@ -2731,7 +2968,8 @@
       "name": "minecraft:mossy_stone_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1903915334
+      "block_id": -1903915334,
+      "block_data": 0
     }
   }, {
     "id": 221,
@@ -2740,7 +2978,8 @@
       "name": "minecraft:sandstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1692991724
+      "block_id": -1692991724,
+      "block_data": 0
     }
   }, {
     "id": 222,
@@ -2749,7 +2988,8 @@
       "name": "minecraft:cut_sandstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2031145349
+      "block_id": -2031145349,
+      "block_data": 0
     }
   }, {
     "id": 223,
@@ -2758,7 +2998,8 @@
       "name": "minecraft:smooth_sandstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -37707180
+      "block_id": -37707180,
+      "block_data": 0
     }
   }, {
     "id": 224,
@@ -2767,7 +3008,8 @@
       "name": "minecraft:red_sandstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1823406212
+      "block_id": 1823406212,
+      "block_data": 0
     }
   }, {
     "id": 225,
@@ -2776,7 +3018,8 @@
       "name": "minecraft:cut_red_sandstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -502587217
+      "block_id": -502587217,
+      "block_data": 0
     }
   }, {
     "id": 226,
@@ -2785,7 +3028,8 @@
       "name": "minecraft:smooth_red_sandstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 163341908
+      "block_id": 163341908,
+      "block_data": 0
     }
   }, {
     "id": 227,
@@ -2794,7 +3038,8 @@
       "name": "minecraft:granite_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -814413689
+      "block_id": -814413689,
+      "block_data": 0
     }
   }, {
     "id": 228,
@@ -2803,7 +3048,8 @@
       "name": "minecraft:polished_granite_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1472925995
+      "block_id": 1472925995,
+      "block_data": 0
     }
   }, {
     "id": 229,
@@ -2812,7 +3058,8 @@
       "name": "minecraft:diorite_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -624980193
+      "block_id": -624980193,
+      "block_data": 0
     }
   }, {
     "id": 230,
@@ -2821,7 +3068,8 @@
       "name": "minecraft:polished_diorite_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1944243117
+      "block_id": -1944243117,
+      "block_data": 0
     }
   }, {
     "id": 231,
@@ -2830,7 +3078,8 @@
       "name": "minecraft:andesite_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1480285677
+      "block_id": 1480285677,
+      "block_data": 0
     }
   }, {
     "id": 232,
@@ -2839,7 +3088,8 @@
       "name": "minecraft:polished_andesite_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1169142593
+      "block_id": 1169142593,
+      "block_data": 0
     }
   }, {
     "id": 233,
@@ -2848,7 +3098,8 @@
       "name": "minecraft:brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1638596166
+      "block_id": 1638596166,
+      "block_data": 0
     }
   }, {
     "id": 234,
@@ -2857,7 +3108,8 @@
       "name": "minecraft:nether_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -707662934
+      "block_id": -707662934,
+      "block_data": 0
     }
   }, {
     "id": 235,
@@ -2866,7 +3118,8 @@
       "name": "minecraft:red_nether_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1891256390
+      "block_id": 1891256390,
+      "block_data": 0
     }
   }, {
     "id": 236,
@@ -2875,7 +3128,8 @@
       "name": "minecraft:end_stone_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -7922556
+      "block_id": -7922556,
+      "block_data": 0
     }
   }, {
     "id": 237,
@@ -2884,7 +3138,8 @@
       "name": "minecraft:quartz_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1412851871
+      "block_id": 1412851871,
+      "block_data": 0
     }
   }, {
     "id": 238,
@@ -2893,7 +3148,8 @@
       "name": "minecraft:smooth_quartz_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1677974445
+      "block_id": -1677974445,
+      "block_data": 0
     }
   }, {
     "id": 239,
@@ -2902,7 +3158,8 @@
       "name": "minecraft:purpur_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -434485178
+      "block_id": -434485178,
+      "block_data": 0
     }
   }, {
     "id": 240,
@@ -2911,7 +3168,8 @@
       "name": "minecraft:prismarine_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 476501012
+      "block_id": 476501012,
+      "block_data": 0
     }
   }, {
     "id": 241,
@@ -2920,7 +3178,8 @@
       "name": "minecraft:dark_prismarine_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1463596084
+      "block_id": 1463596084,
+      "block_data": 0
     }
   }, {
     "id": 242,
@@ -2929,7 +3188,8 @@
       "name": "minecraft:prismarine_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1405120576
+      "block_id": 1405120576,
+      "block_data": 0
     }
   }, {
     "id": 243,
@@ -2938,7 +3198,8 @@
       "name": "minecraft:crimson_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1615941900
+      "block_id": 1615941900,
+      "block_data": 0
     }
   }, {
     "id": 244,
@@ -2947,7 +3208,8 @@
       "name": "minecraft:warped_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -726324521
+      "block_id": -726324521,
+      "block_data": 0
     }
   }, {
     "id": 245,
@@ -2956,7 +3218,8 @@
       "name": "minecraft:blackstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1007596908
+      "block_id": 1007596908,
+      "block_data": 0
     }
   }, {
     "id": 246,
@@ -2965,7 +3228,8 @@
       "name": "minecraft:polished_blackstone_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1919809176
+      "block_id": 1919809176,
+      "block_data": 0
     }
   }, {
     "id": 247,
@@ -2974,7 +3238,8 @@
       "name": "minecraft:polished_blackstone_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -564160788
+      "block_id": -564160788,
+      "block_data": 0
     }
   }, {
     "id": 248,
@@ -2983,7 +3248,8 @@
       "name": "minecraft:cobbled_deepslate_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -108723496
+      "block_id": -108723496,
+      "block_data": 0
     }
   }, {
     "id": 249,
@@ -2992,7 +3258,8 @@
       "name": "minecraft:polished_deepslate_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 808632
+      "block_id": 808632,
+      "block_data": 0
     }
   }, {
     "id": 250,
@@ -3001,7 +3268,8 @@
       "name": "minecraft:deepslate_tile_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1118934320
+      "block_id": 1118934320,
+      "block_data": 0
     }
   }, {
     "id": 251,
@@ -3010,7 +3278,8 @@
       "name": "minecraft:deepslate_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1781254744
+      "block_id": 1781254744,
+      "block_data": 0
     }
   }, {
     "id": 252,
@@ -3019,7 +3288,8 @@
       "name": "minecraft:tuff_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1102029347
+      "block_id": -1102029347,
+      "block_data": 0
     }
   }, {
     "id": 253,
@@ -3028,7 +3298,8 @@
       "name": "minecraft:polished_tuff_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1844300041
+      "block_id": 1844300041,
+      "block_data": 0
     }
   }, {
     "id": 254,
@@ -3037,7 +3308,8 @@
       "name": "minecraft:tuff_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 390504169
+      "block_id": 390504169,
+      "block_data": 0
     }
   }, {
     "id": 255,
@@ -3046,7 +3318,8 @@
       "name": "minecraft:mud_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 870812055
+      "block_id": 870812055,
+      "block_data": 0
     }
   }, {
     "id": 256,
@@ -3055,7 +3328,8 @@
       "name": "minecraft:cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2077943524
+      "block_id": 2077943524,
+      "block_data": 0
     }
   }, {
     "id": 257,
@@ -3064,7 +3338,8 @@
       "name": "minecraft:exposed_cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 794380717
+      "block_id": 794380717,
+      "block_data": 0
     }
   }, {
     "id": 258,
@@ -3073,7 +3348,8 @@
       "name": "minecraft:weathered_cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -492790496
+      "block_id": -492790496,
+      "block_data": 0
     }
   }, {
     "id": 259,
@@ -3082,7 +3358,8 @@
       "name": "minecraft:oxidized_cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 407487948
+      "block_id": 407487948,
+      "block_data": 0
     }
   }, {
     "id": 260,
@@ -3091,7 +3368,8 @@
       "name": "minecraft:waxed_cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 817643860
+      "block_id": 817643860,
+      "block_data": 0
     }
   }, {
     "id": 261,
@@ -3100,7 +3378,8 @@
       "name": "minecraft:waxed_exposed_cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1318859037
+      "block_id": 1318859037,
+      "block_data": 0
     }
   }, {
     "id": 262,
@@ -3109,7 +3388,8 @@
       "name": "minecraft:waxed_weathered_cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1759566432
+      "block_id": -1759566432,
+      "block_data": 0
     }
   }, {
     "id": 263,
@@ -3118,7 +3398,8 @@
       "name": "minecraft:waxed_oxidized_cut_copper_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1453091980
+      "block_id": 1453091980,
+      "block_data": 0
     }
   }, {
     "id": 264,
@@ -3127,7 +3408,8 @@
       "name": "minecraft:resin_brick_slab",
       "aux_value": 0,
       "count": 1,
-      "block_id": 45026994
+      "block_id": 45026994,
+      "block_data": 0
     }
   }, {
     "id": 265,
@@ -3136,7 +3418,8 @@
       "name": "minecraft:stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1972208509
+      "block_id": 1972208509,
+      "block_data": 0
     }
   }, {
     "id": 266,
@@ -3145,7 +3428,8 @@
       "name": "minecraft:mossy_stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1341221187
+      "block_id": -1341221187,
+      "block_data": 0
     }
   }, {
     "id": 267,
@@ -3154,7 +3438,8 @@
       "name": "minecraft:cracked_stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 194928973
+      "block_id": 194928973,
+      "block_data": 0
     }
   }, {
     "id": 268,
@@ -3163,7 +3448,8 @@
       "name": "minecraft:chiseled_stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1117720546
+      "block_id": 1117720546,
+      "block_data": 0
     }
   }, {
     "id": 269,
@@ -3172,7 +3458,8 @@
       "name": "minecraft:smooth_stone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 555751865
+      "block_id": 555751865,
+      "block_data": 0
     }
   }, {
     "id": 270,
@@ -3181,7 +3468,8 @@
       "name": "minecraft:end_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1590117313
+      "block_id": -1590117313,
+      "block_data": 0
     }
   }, {
     "id": 271,
@@ -3190,7 +3478,8 @@
       "name": "minecraft:polished_blackstone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -547680429
+      "block_id": -547680429,
+      "block_data": 0
     }
   }, {
     "id": 272,
@@ -3199,7 +3488,8 @@
       "name": "minecraft:cracked_polished_blackstone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1481921079
+      "block_id": 1481921079,
+      "block_data": 0
     }
   }, {
     "id": 273,
@@ -3208,7 +3498,8 @@
       "name": "minecraft:gilded_blackstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1394655156
+      "block_id": 1394655156,
+      "block_data": 0
     }
   }, {
     "id": 274,
@@ -3217,7 +3508,8 @@
       "name": "minecraft:chiseled_polished_blackstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -157993866
+      "block_id": -157993866,
+      "block_data": 0
     }
   }, {
     "id": 275,
@@ -3226,7 +3518,8 @@
       "name": "minecraft:deepslate_tiles",
       "aux_value": 0,
       "count": 1,
-      "block_id": 385861263
+      "block_id": 385861263,
+      "block_data": 0
     }
   }, {
     "id": 276,
@@ -3235,7 +3528,8 @@
       "name": "minecraft:cracked_deepslate_tiles",
       "aux_value": 0,
       "count": 1,
-      "block_id": 976881179
+      "block_id": 976881179,
+      "block_data": 0
     }
   }, {
     "id": 277,
@@ -3244,7 +3538,8 @@
       "name": "minecraft:deepslate_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -814686073
+      "block_id": -814686073,
+      "block_data": 0
     }
   }, {
     "id": 278,
@@ -3253,7 +3548,8 @@
       "name": "minecraft:tuff_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1048049174
+      "block_id": -1048049174,
+      "block_data": 0
     }
   }, {
     "id": 279,
@@ -3262,7 +3558,8 @@
       "name": "minecraft:cracked_deepslate_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 339494639
+      "block_id": 339494639,
+      "block_data": 0
     }
   }, {
     "id": 280,
@@ -3271,7 +3568,8 @@
       "name": "minecraft:chiseled_deepslate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1092855370
+      "block_id": 1092855370,
+      "block_data": 0
     }
   }, {
     "id": 281,
@@ -3280,7 +3578,8 @@
       "name": "minecraft:chiseled_tuff",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1566362421
+      "block_id": -1566362421,
+      "block_data": 0
     }
   }, {
     "id": 282,
@@ -3289,7 +3588,8 @@
       "name": "minecraft:chiseled_tuff_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 50098331
+      "block_id": 50098331,
+      "block_data": 0
     }
   }, {
     "id": 283,
@@ -3298,7 +3598,8 @@
       "name": "minecraft:cobblestone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1741778478
+      "block_id": 1741778478,
+      "block_data": 0
     }
   }, {
     "id": 284,
@@ -3307,7 +3608,8 @@
       "name": "minecraft:mossy_cobblestone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -735275266
+      "block_id": -735275266,
+      "block_data": 0
     }
   }, {
     "id": 285,
@@ -3316,7 +3618,8 @@
       "name": "minecraft:cobbled_deepslate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -119993289
+      "block_id": -119993289,
+      "block_data": 0
     }
   }, {
     "id": 286,
@@ -3325,7 +3628,8 @@
       "name": "minecraft:sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1540286469
+      "block_id": -1540286469,
+      "block_data": 0
     }
   }, {
     "id": 287,
@@ -3334,7 +3638,8 @@
       "name": "minecraft:chiseled_sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 506739042
+      "block_id": 506739042,
+      "block_data": 0
     }
   }, {
     "id": 288,
@@ -3343,7 +3648,8 @@
       "name": "minecraft:cut_sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 297338022
+      "block_id": 297338022,
+      "block_data": 0
     }
   }, {
     "id": 289,
@@ -3352,7 +3658,8 @@
       "name": "minecraft:smooth_sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -734176589
+      "block_id": -734176589,
+      "block_data": 0
     }
   }, {
     "id": 290,
@@ -3361,7 +3668,8 @@
       "name": "minecraft:red_sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1502365015
+      "block_id": 1502365015,
+      "block_data": 0
     }
   }, {
     "id": 291,
@@ -3370,7 +3678,8 @@
       "name": "minecraft:chiseled_red_sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1326268410
+      "block_id": 1326268410,
+      "block_data": 0
     }
   }, {
     "id": 292,
@@ -3379,7 +3688,8 @@
       "name": "minecraft:cut_red_sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1019854814
+      "block_id": 1019854814,
+      "block_data": 0
     }
   }, {
     "id": 293,
@@ -3388,7 +3698,8 @@
       "name": "minecraft:smooth_red_sandstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1329798895
+      "block_id": 1329798895,
+      "block_data": 0
     }
   }, {
     "id": 294,
@@ -3397,7 +3708,8 @@
       "name": "minecraft:coal_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2126838376
+      "block_id": 2126838376,
+      "block_data": 0
     }
   }, {
     "id": 295,
@@ -3406,7 +3718,8 @@
       "name": "minecraft:dried_kelp_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -282458096
+      "block_id": -282458096,
+      "block_data": 0
     }
   }, {
     "id": 296,
@@ -3415,7 +3728,8 @@
       "name": "minecraft:copper_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -593390456
+      "block_id": -593390456,
+      "block_data": 0
     }
   }, {
     "id": 297,
@@ -3424,7 +3738,8 @@
       "name": "minecraft:weathered_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1229534000
+      "block_id": 1229534000,
+      "block_data": 0
     }
   }, {
     "id": 298,
@@ -3433,7 +3748,8 @@
       "name": "minecraft:exposed_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 600140015
+      "block_id": 600140015,
+      "block_data": 0
     }
   }, {
     "id": 299,
@@ -3442,7 +3758,8 @@
       "name": "minecraft:oxidized_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1242444440
+      "block_id": -1242444440,
+      "block_data": 0
     }
   }, {
     "id": 300,
@@ -3451,7 +3768,8 @@
       "name": "minecraft:waxed_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -36704888
+      "block_id": -36704888,
+      "block_data": 0
     }
   }, {
     "id": 301,
@@ -3460,7 +3778,8 @@
       "name": "minecraft:waxed_exposed_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1496465303
+      "block_id": 1496465303,
+      "block_data": 0
     }
   }, {
     "id": 302,
@@ -3469,7 +3788,8 @@
       "name": "minecraft:waxed_weathered_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -38144880
+      "block_id": -38144880,
+      "block_data": 0
     }
   }, {
     "id": 303,
@@ -3478,7 +3798,8 @@
       "name": "minecraft:waxed_oxidized_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1317255528
+      "block_id": -1317255528,
+      "block_data": 0
     }
   }, {
     "id": 304,
@@ -3487,7 +3808,8 @@
       "name": "minecraft:copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 596285486
+      "block_id": 596285486,
+      "block_data": 0
     }
   }, {
     "id": 305,
@@ -3496,7 +3818,8 @@
       "name": "minecraft:exposed_copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1263973663
+      "block_id": -1263973663,
+      "block_data": 0
     }
   }, {
     "id": 306,
@@ -3505,7 +3828,8 @@
       "name": "minecraft:weathered_copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1315604322
+      "block_id": 1315604322,
+      "block_data": 0
     }
   }, {
     "id": 307,
@@ -3514,7 +3838,8 @@
       "name": "minecraft:oxidized_copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1903310502
+      "block_id": 1903310502,
+      "block_data": 0
     }
   }, {
     "id": 308,
@@ -3523,7 +3848,8 @@
       "name": "minecraft:waxed_copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1619208318
+      "block_id": 1619208318,
+      "block_data": 0
     }
   }, {
     "id": 309,
@@ -3532,7 +3858,8 @@
       "name": "minecraft:waxed_exposed_copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1125768945
+      "block_id": 1125768945,
+      "block_data": 0
     }
   }, {
     "id": 310,
@@ -3541,7 +3868,8 @@
       "name": "minecraft:waxed_weathered_copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1251980246
+      "block_id": -1251980246,
+      "block_data": 0
     }
   }, {
     "id": 311,
@@ -3550,7 +3878,8 @@
       "name": "minecraft:waxed_oxidized_copper_grate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1235641318
+      "block_id": 1235641318,
+      "block_data": 0
     }
   }, {
     "id": 312,
@@ -3559,7 +3888,8 @@
       "name": "minecraft:cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1478169831
+      "block_id": 1478169831,
+      "block_data": 0
     }
   }, {
     "id": 313,
@@ -3568,7 +3898,8 @@
       "name": "minecraft:exposed_cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1152328132
+      "block_id": 1152328132,
+      "block_data": 0
     }
   }, {
     "id": 314,
@@ -3577,7 +3908,8 @@
       "name": "minecraft:weathered_cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1172813825
+      "block_id": -1172813825,
+      "block_data": 0
     }
   }, {
     "id": 315,
@@ -3586,7 +3918,8 @@
       "name": "minecraft:oxidized_cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1144556273
+      "block_id": -1144556273,
+      "block_data": 0
     }
   }, {
     "id": 316,
@@ -3595,7 +3928,8 @@
       "name": "minecraft:waxed_cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2099034927
+      "block_id": 2099034927,
+      "block_data": 0
     }
   }, {
     "id": 317,
@@ -3604,7 +3938,8 @@
       "name": "minecraft:waxed_exposed_cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1193195900
+      "block_id": 1193195900,
+      "block_data": 0
     }
   }, {
     "id": 318,
@@ -3613,7 +3948,8 @@
       "name": "minecraft:waxed_weathered_cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1426268431
+      "block_id": 1426268431,
+      "block_data": 0
     }
   }, {
     "id": 319,
@@ -3622,7 +3958,8 @@
       "name": "minecraft:waxed_oxidized_cut_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 36290879
+      "block_id": 36290879,
+      "block_data": 0
     }
   }, {
     "id": 320,
@@ -3631,7 +3968,8 @@
       "name": "minecraft:chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1178423945
+      "block_id": -1178423945,
+      "block_data": 0
     }
   }, {
     "id": 321,
@@ -3640,7 +3978,8 @@
       "name": "minecraft:exposed_chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1071398502
+      "block_id": 1071398502,
+      "block_data": 0
     }
   }, {
     "id": 322,
@@ -3649,7 +3988,8 @@
       "name": "minecraft:weathered_chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2100169659
+      "block_id": 2100169659,
+      "block_data": 0
     }
   }, {
     "id": 323,
@@ -3658,7 +3998,8 @@
       "name": "minecraft:oxidized_chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 797802271
+      "block_id": 797802271,
+      "block_data": 0
     }
   }, {
     "id": 324,
@@ -3667,7 +4008,8 @@
       "name": "minecraft:waxed_chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2075396615
+      "block_id": 2075396615,
+      "block_data": 0
     }
   }, {
     "id": 325,
@@ -3676,7 +4018,8 @@
       "name": "minecraft:waxed_exposed_chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": 549128054
+      "block_id": 549128054,
+      "block_data": 0
     }
   }, {
     "id": 326,
@@ -3685,7 +4028,8 @@
       "name": "minecraft:waxed_oxidized_chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1157960737
+      "block_id": -1157960737,
+      "block_data": 0
     }
   }, {
     "id": 327,
@@ -3694,7 +4038,8 @@
       "name": "minecraft:waxed_weathered_chiseled_copper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -488767429
+      "block_id": -488767429,
+      "block_data": 0
     }
   }, {
     "id": 328,
@@ -3703,7 +4048,8 @@
       "name": "minecraft:copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": 40859174
+      "block_id": 40859174,
+      "block_data": 0
     }
   }, {
     "id": 329,
@@ -3712,7 +4058,8 @@
       "name": "minecraft:exposed_copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2033617845
+      "block_id": -2033617845,
+      "block_data": 0
     }
   }, {
     "id": 330,
@@ -3721,7 +4068,8 @@
       "name": "minecraft:weathered_copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1261143798
+      "block_id": -1261143798,
+      "block_data": 0
     }
   }, {
     "id": 331,
@@ -3730,7 +4078,8 @@
       "name": "minecraft:oxidized_copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": 16042046
+      "block_id": 16042046,
+      "block_data": 0
     }
   }, {
     "id": 332,
@@ -3739,7 +4088,8 @@
       "name": "minecraft:waxed_copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2045350410
+      "block_id": -2045350410,
+      "block_data": 0
     }
   }, {
     "id": 333,
@@ -3748,7 +4098,8 @@
       "name": "minecraft:waxed_exposed_copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1508731
+      "block_id": 1508731,
+      "block_data": 0
     }
   }, {
     "id": 334,
@@ -3757,7 +4108,8 @@
       "name": "minecraft:waxed_weathered_copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1163775926
+      "block_id": -1163775926,
+      "block_data": 0
     }
   }, {
     "id": 335,
@@ -3766,7 +4118,8 @@
       "name": "minecraft:waxed_oxidized_copper_bulb",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1752871630
+      "block_id": 1752871630,
+      "block_data": 0
     }
   }, {
     "id": 336,
@@ -3775,7 +4128,8 @@
       "name": "minecraft:iron_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -939070369
+      "block_id": -939070369,
+      "block_data": 0
     }
   }, {
     "id": 337,
@@ -3784,7 +4138,8 @@
       "name": "minecraft:gold_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1549804739
+      "block_id": 1549804739,
+      "block_data": 0
     }
   }, {
     "id": 338,
@@ -3793,7 +4148,8 @@
       "name": "minecraft:emerald_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 770369380
+      "block_id": 770369380,
+      "block_data": 0
     }
   }, {
     "id": 339,
@@ -3802,7 +4158,8 @@
       "name": "minecraft:diamond_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1460042000
+      "block_id": 1460042000,
+      "block_data": 0
     }
   }, {
     "id": 340,
@@ -3811,7 +4168,8 @@
       "name": "minecraft:lapis_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 78929077
+      "block_id": 78929077,
+      "block_data": 0
     }
   }, {
     "id": 341,
@@ -3820,7 +4178,8 @@
       "name": "minecraft:raw_copper_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1063959733
+      "block_id": 1063959733,
+      "block_data": 0
     }
   }, {
     "id": 342,
@@ -3829,7 +4188,8 @@
       "name": "minecraft:raw_iron_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1077242782
+      "block_id": 1077242782,
+      "block_data": 0
     }
   }, {
     "id": 343,
@@ -3838,7 +4198,8 @@
       "name": "minecraft:raw_gold_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2126961618
+      "block_id": -2126961618,
+      "block_data": 0
     }
   }, {
     "id": 344,
@@ -3847,7 +4208,8 @@
       "name": "minecraft:quartz_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1808046669
+      "block_id": 1808046669,
+      "block_data": 0
     }
   }, {
     "id": 345,
@@ -3856,7 +4218,8 @@
       "name": "minecraft:quartz_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1961826404
+      "block_id": -1961826404,
+      "block_data": 0
     }
   }, {
     "id": 346,
@@ -3865,7 +4228,8 @@
       "name": "minecraft:quartz_pillar",
       "aux_value": 0,
       "count": 1,
-      "block_id": -882554691
+      "block_id": -882554691,
+      "block_data": 0
     }
   }, {
     "id": 347,
@@ -3874,7 +4238,8 @@
       "name": "minecraft:chiseled_quartz_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -841862564
+      "block_id": -841862564,
+      "block_data": 0
     }
   }, {
     "id": 348,
@@ -3883,7 +4248,8 @@
       "name": "minecraft:smooth_quartz",
       "aux_value": 0,
       "count": 1,
-      "block_id": 906320597
+      "block_id": 906320597,
+      "block_data": 0
     }
   }, {
     "id": 349,
@@ -3892,7 +4258,8 @@
       "name": "minecraft:prismarine",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1243235801
+      "block_id": -1243235801,
+      "block_data": 0
     }
   }, {
     "id": 350,
@@ -3901,7 +4268,8 @@
       "name": "minecraft:prismarine_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1669203825
+      "block_id": -1669203825,
+      "block_data": 0
     }
   }, {
     "id": 351,
@@ -3910,7 +4278,8 @@
       "name": "minecraft:dark_prismarine",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1915731833
+      "block_id": -1915731833,
+      "block_data": 0
     }
   }, {
     "id": 352,
@@ -3919,7 +4288,8 @@
       "name": "minecraft:slime",
       "aux_value": 0,
       "count": 1,
-      "block_id": -858454146
+      "block_id": -858454146,
+      "block_data": 0
     }
   }, {
     "id": 353,
@@ -3928,7 +4298,8 @@
       "name": "minecraft:honey_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1517479843
+      "block_id": 1517479843,
+      "block_data": 0
     }
   }, {
     "id": 354,
@@ -3937,7 +4308,8 @@
       "name": "minecraft:honeycomb_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2128784556
+      "block_id": 2128784556,
+      "block_data": 0
     }
   }, {
     "id": 355,
@@ -3946,7 +4318,8 @@
       "name": "minecraft:resin_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 330851185
+      "block_id": 330851185,
+      "block_data": 0
     }
   }, {
     "id": 356,
@@ -3955,7 +4328,8 @@
       "name": "minecraft:hay_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1514836139
+      "block_id": 1514836139,
+      "block_data": 0
     }
   }, {
     "id": 357,
@@ -3964,7 +4338,8 @@
       "name": "minecraft:bone_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 279386582
+      "block_id": 279386582,
+      "block_data": 0
     }
   }, {
     "id": 358,
@@ -3973,7 +4348,8 @@
       "name": "minecraft:resin_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2086713373
+      "block_id": 2086713373,
+      "block_data": 0
     }
   }, {
     "id": 359,
@@ -3982,7 +4358,8 @@
       "name": "minecraft:chiseled_resin_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 383663638
+      "block_id": 383663638,
+      "block_data": 0
     }
   }, {
     "id": 360,
@@ -3991,7 +4368,8 @@
       "name": "minecraft:nether_brick",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1523459785
+      "block_id": 1523459785,
+      "block_data": 0
     }
   }, {
     "id": 361,
@@ -4000,7 +4378,8 @@
       "name": "minecraft:red_nether_brick",
       "aux_value": 0,
       "count": 1,
-      "block_id": 408777833
+      "block_id": 408777833,
+      "block_data": 0
     }
   }, {
     "id": 362,
@@ -4009,7 +4388,8 @@
       "name": "minecraft:chiseled_nether_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1818276676
+      "block_id": -1818276676,
+      "block_data": 0
     }
   }, {
     "id": 363,
@@ -4018,7 +4398,8 @@
       "name": "minecraft:cracked_nether_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1014633093
+      "block_id": 1014633093,
+      "block_data": 0
     }
   }, {
     "id": 364,
@@ -4027,7 +4408,8 @@
       "name": "minecraft:netherite_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1382353780
+      "block_id": -1382353780,
+      "block_data": 0
     }
   }, {
     "id": 365,
@@ -4036,7 +4418,8 @@
       "name": "minecraft:lodestone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1945640889
+      "block_id": -1945640889,
+      "block_data": 0
     }
   }, {
     "id": 366,
@@ -4045,7 +4428,8 @@
       "name": "minecraft:white_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1869155698
+      "block_id": -1869155698,
+      "block_data": 0
     }
   }, {
     "id": 367,
@@ -4054,7 +4438,8 @@
       "name": "minecraft:light_gray_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2130077302
+      "block_id": -2130077302,
+      "block_data": 0
     }
   }, {
     "id": 368,
@@ -4063,7 +4448,8 @@
       "name": "minecraft:gray_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2029530197
+      "block_id": 2029530197,
+      "block_data": 0
     }
   }, {
     "id": 369,
@@ -4072,7 +4458,8 @@
       "name": "minecraft:black_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1558473812
+      "block_id": 1558473812,
+      "block_data": 0
     }
   }, {
     "id": 370,
@@ -4081,7 +4468,8 @@
       "name": "minecraft:brown_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -52932765
+      "block_id": -52932765,
+      "block_data": 0
     }
   }, {
     "id": 371,
@@ -4090,7 +4478,8 @@
       "name": "minecraft:red_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1885700022
+      "block_id": 1885700022,
+      "block_data": 0
     }
   }, {
     "id": 372,
@@ -4099,7 +4488,8 @@
       "name": "minecraft:orange_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1011696902
+      "block_id": -1011696902,
+      "block_data": 0
     }
   }, {
     "id": 373,
@@ -4108,7 +4498,8 @@
       "name": "minecraft:yellow_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1549901968
+      "block_id": 1549901968,
+      "block_data": 0
     }
   }, {
     "id": 374,
@@ -4117,7 +4508,8 @@
       "name": "minecraft:lime_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1776245615
+      "block_id": 1776245615,
+      "block_data": 0
     }
   }, {
     "id": 375,
@@ -4126,7 +4518,8 @@
       "name": "minecraft:green_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -258297172
+      "block_id": -258297172,
+      "block_data": 0
     }
   }, {
     "id": 376,
@@ -4135,7 +4528,8 @@
       "name": "minecraft:cyan_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1207885395
+      "block_id": -1207885395,
+      "block_data": 0
     }
   }, {
     "id": 377,
@@ -4144,7 +4538,8 @@
       "name": "minecraft:light_blue_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -401430339
+      "block_id": -401430339,
+      "block_data": 0
     }
   }, {
     "id": 378,
@@ -4153,7 +4548,8 @@
       "name": "minecraft:blue_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1416924150
+      "block_id": 1416924150,
+      "block_data": 0
     }
   }, {
     "id": 379,
@@ -4162,7 +4558,8 @@
       "name": "minecraft:purple_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 890413206
+      "block_id": 890413206,
+      "block_data": 0
     }
   }, {
     "id": 380,
@@ -4171,7 +4568,8 @@
       "name": "minecraft:magenta_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": 882906254
+      "block_id": 882906254,
+      "block_data": 0
     }
   }, {
     "id": 381,
@@ -4180,7 +4578,8 @@
       "name": "minecraft:pink_wool",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1438952986
+      "block_id": -1438952986,
+      "block_data": 0
     }
   }, {
     "id": 382,
@@ -4189,7 +4588,8 @@
       "name": "minecraft:white_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1460445510
+      "block_id": 1460445510,
+      "block_data": 0
     }
   }, {
     "id": 383,
@@ -4198,7 +4598,8 @@
       "name": "minecraft:light_gray_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1344176194
+      "block_id": 1344176194,
+      "block_data": 0
     }
   }, {
     "id": 384,
@@ -4207,7 +4608,8 @@
       "name": "minecraft:gray_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1534603537
+      "block_id": 1534603537,
+      "block_data": 0
     }
   }, {
     "id": 385,
@@ -4216,7 +4618,8 @@
       "name": "minecraft:black_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -765532584
+      "block_id": -765532584,
+      "block_data": 0
     }
   }, {
     "id": 386,
@@ -4225,7 +4628,8 @@
       "name": "minecraft:brown_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -367598733
+      "block_id": -367598733,
+      "block_data": 0
     }
   }, {
     "id": 387,
@@ -4234,7 +4638,8 @@
       "name": "minecraft:red_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -896564178
+      "block_id": -896564178,
+      "block_data": 0
     }
   }, {
     "id": 388,
@@ -4243,7 +4648,8 @@
       "name": "minecraft:orange_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1314859442
+      "block_id": 1314859442,
+      "block_data": 0
     }
   }, {
     "id": 389,
@@ -4252,7 +4658,8 @@
       "name": "minecraft:yellow_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2068865284
+      "block_id": -2068865284,
+      "block_data": 0
     }
   }, {
     "id": 390,
@@ -4261,7 +4668,8 @@
       "name": "minecraft:lime_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -472719281
+      "block_id": -472719281,
+      "block_data": 0
     }
   }, {
     "id": 391,
@@ -4270,7 +4678,8 @@
       "name": "minecraft:green_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -268292072
+      "block_id": -268292072,
+      "block_data": 0
     }
   }, {
     "id": 392,
@@ -4279,7 +4688,8 @@
       "name": "minecraft:cyan_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 778656297
+      "block_id": 778656297,
+      "block_data": 0
     }
   }, {
     "id": 393,
@@ -4288,7 +4698,8 @@
       "name": "minecraft:light_blue_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1953704051
+      "block_id": -1953704051,
+      "block_data": 0
     }
   }, {
     "id": 394,
@@ -4297,7 +4708,8 @@
       "name": "minecraft:blue_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1037929218
+      "block_id": 1037929218,
+      "block_data": 0
     }
   }, {
     "id": 395,
@@ -4306,7 +4718,8 @@
       "name": "minecraft:purple_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1671964394
+      "block_id": 1671964394,
+      "block_data": 0
     }
   }, {
     "id": 396,
@@ -4315,7 +4728,8 @@
       "name": "minecraft:magenta_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 413981434
+      "block_id": 413981434,
+      "block_data": 0
     }
   }, {
     "id": 397,
@@ -4324,7 +4738,8 @@
       "name": "minecraft:pink_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 257454254
+      "block_id": 257454254,
+      "block_data": 0
     }
   }, {
     "id": 398,
@@ -4333,7 +4748,8 @@
       "name": "minecraft:white_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1067198061
+      "block_id": -1067198061,
+      "block_data": 0
     }
   }, {
     "id": 399,
@@ -4342,7 +4758,8 @@
       "name": "minecraft:light_gray_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 601213063
+      "block_id": 601213063,
+      "block_data": 0
     }
   }, {
     "id": 400,
@@ -4351,7 +4768,8 @@
       "name": "minecraft:gray_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -679294390
+      "block_id": -679294390,
+      "block_data": 0
     }
   }, {
     "id": 401,
@@ -4360,7 +4778,8 @@
       "name": "minecraft:black_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1056205883
+      "block_id": -1056205883,
+      "block_data": 0
     }
   }, {
     "id": 402,
@@ -4369,7 +4788,8 @@
       "name": "minecraft:brown_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1406482624
+      "block_id": -1406482624,
+      "block_data": 0
     }
   }, {
     "id": 403,
@@ -4378,7 +4798,8 @@
       "name": "minecraft:red_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 409760431
+      "block_id": 409760431,
+      "block_data": 0
     }
   }, {
     "id": 404,
@@ -4387,7 +4808,8 @@
       "name": "minecraft:orange_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 85829319
+      "block_id": 85829319,
+      "block_data": 0
     }
   }, {
     "id": 405,
@@ -4396,7 +4818,8 @@
       "name": "minecraft:yellow_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -41091047
+      "block_id": -41091047,
+      "block_data": 0
     }
   }, {
     "id": 406,
@@ -4405,7 +4828,8 @@
       "name": "minecraft:lime_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -803737640
+      "block_id": -803737640,
+      "block_data": 0
     }
   }, {
     "id": 407,
@@ -4414,7 +4838,8 @@
       "name": "minecraft:green_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 326898957
+      "block_id": 326898957,
+      "block_data": 0
     }
   }, {
     "id": 408,
@@ -4423,7 +4848,8 @@
       "name": "minecraft:cyan_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1141225062
+      "block_id": -1141225062,
+      "block_data": 0
     }
   }, {
     "id": 409,
@@ -4432,7 +4858,8 @@
       "name": "minecraft:light_blue_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1850893626
+      "block_id": 1850893626,
+      "block_data": 0
     }
   }, {
     "id": 410,
@@ -4441,7 +4868,8 @@
       "name": "minecraft:blue_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1173845579
+      "block_id": 1173845579,
+      "block_data": 0
     }
   }, {
     "id": 411,
@@ -4450,7 +4878,8 @@
       "name": "minecraft:purple_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 593594903
+      "block_id": 593594903,
+      "block_data": 0
     }
   }, {
     "id": 412,
@@ -4459,7 +4888,8 @@
       "name": "minecraft:magenta_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1135729023
+      "block_id": 1135729023,
+      "block_data": 0
     }
   }, {
     "id": 413,
@@ -4468,7 +4898,8 @@
       "name": "minecraft:pink_concrete_powder",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1088265285
+      "block_id": -1088265285,
+      "block_data": 0
     }
   }, {
     "id": 414,
@@ -4477,7 +4908,8 @@
       "name": "minecraft:white_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1075364060
+      "block_id": 1075364060,
+      "block_data": 0
     }
   }, {
     "id": 415,
@@ -4486,7 +4918,8 @@
       "name": "minecraft:light_gray_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 919423496
+      "block_id": 919423496,
+      "block_data": 0
     }
   }, {
     "id": 416,
@@ -4495,7 +4928,8 @@
       "name": "minecraft:gray_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -267259613
+      "block_id": -267259613,
+      "block_data": 0
     }
   }, {
     "id": 417,
@@ -4504,7 +4938,8 @@
       "name": "minecraft:black_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 227928282
+      "block_id": 227928282,
+      "block_data": 0
     }
   }, {
     "id": 418,
@@ -4513,7 +4948,8 @@
       "name": "minecraft:brown_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 229769057
+      "block_id": 229769057,
+      "block_data": 0
     }
   }, {
     "id": 419,
@@ -4522,7 +4958,8 @@
       "name": "minecraft:red_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1614335316
+      "block_id": -1614335316,
+      "block_data": 0
     }
   }, {
     "id": 420,
@@ -4531,7 +4968,8 @@
       "name": "minecraft:orange_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1060622528
+      "block_id": 1060622528,
+      "block_data": 0
     }
   }, {
     "id": 421,
@@ -4540,7 +4978,8 @@
       "name": "minecraft:yellow_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -591746106
+      "block_id": -591746106,
+      "block_data": 0
     }
   }, {
     "id": 422,
@@ -4549,7 +4988,8 @@
       "name": "minecraft:lime_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1464409123
+      "block_id": -1464409123,
+      "block_data": 0
     }
   }, {
     "id": 423,
@@ -4558,7 +4998,8 @@
       "name": "minecraft:green_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1381373594
+      "block_id": 1381373594,
+      "block_data": 0
     }
   }, {
     "id": 424,
@@ -4567,7 +5008,8 @@
       "name": "minecraft:cyan_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -57242853
+      "block_id": -57242853,
+      "block_data": 0
     }
   }, {
     "id": 425,
@@ -4576,7 +5018,8 @@
       "name": "minecraft:light_blue_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -765002677
+      "block_id": -765002677,
+      "block_data": 0
     }
   }, {
     "id": 426,
@@ -4585,7 +5028,8 @@
       "name": "minecraft:blue_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -850019252
+      "block_id": -850019252,
+      "block_data": 0
     }
   }, {
     "id": 427,
@@ -4594,7 +5038,8 @@
       "name": "minecraft:purple_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1744598484
+      "block_id": -1744598484,
+      "block_data": 0
     }
   }, {
     "id": 428,
@@ -4603,7 +5048,8 @@
       "name": "minecraft:magenta_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1651250724
+      "block_id": -1651250724,
+      "block_data": 0
     }
   }, {
     "id": 429,
@@ -4612,7 +5058,8 @@
       "name": "minecraft:pink_concrete",
       "aux_value": 0,
       "count": 1,
-      "block_id": 728288428
+      "block_id": 728288428,
+      "block_data": 0
     }
   }, {
     "id": 430,
@@ -4621,7 +5068,8 @@
       "name": "minecraft:hardened_clay",
       "aux_value": 0,
       "count": 1,
-      "block_id": -336983999
+      "block_id": -336983999,
+      "block_data": 0
     }
   }, {
     "id": 431,
@@ -4630,7 +5078,8 @@
       "name": "minecraft:white_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1051498658
+      "block_id": 1051498658,
+      "block_data": 0
     }
   }, {
     "id": 432,
@@ -4639,7 +5088,8 @@
       "name": "minecraft:light_gray_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -411014530
+      "block_id": -411014530,
+      "block_data": 0
     }
   }, {
     "id": 433,
@@ -4648,7 +5098,8 @@
       "name": "minecraft:gray_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1561153741
+      "block_id": 1561153741,
+      "block_data": 0
     }
   }, {
     "id": 434,
@@ -4657,7 +5108,8 @@
       "name": "minecraft:black_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1088692924
+      "block_id": -1088692924,
+      "block_data": 0
     }
   }, {
     "id": 435,
@@ -4666,7 +5118,8 @@
       "name": "minecraft:brown_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1924625601
+      "block_id": -1924625601,
+      "block_data": 0
     }
   }, {
     "id": 436,
@@ -4675,7 +5128,8 @@
       "name": "minecraft:red_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -238693134
+      "block_id": -238693134,
+      "block_data": 0
     }
   }, {
     "id": 437,
@@ -4684,7 +5138,8 @@
       "name": "minecraft:orange_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1868141930
+      "block_id": -1868141930,
+      "block_data": 0
     }
   }, {
     "id": 438,
@@ -4693,7 +5148,8 @@
       "name": "minecraft:yellow_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1394028696
+      "block_id": -1394028696,
+      "block_data": 0
     }
   }, {
     "id": 439,
@@ -4702,7 +5158,8 @@
       "name": "minecraft:lime_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -933333861
+      "block_id": -933333861,
+      "block_data": 0
     }
   }, {
     "id": 440,
@@ -4711,7 +5168,8 @@
       "name": "minecraft:green_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1197969468
+      "block_id": 1197969468,
+      "block_data": 0
     }
   }, {
     "id": 441,
@@ -4720,7 +5178,8 @@
       "name": "minecraft:cyan_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 973836165
+      "block_id": 973836165,
+      "block_data": 0
     }
   }, {
     "id": 442,
@@ -4729,7 +5188,8 @@
       "name": "minecraft:light_blue_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1272302161
+      "block_id": 1272302161,
+      "block_data": 0
     }
   }, {
     "id": 443,
@@ -4738,7 +5198,8 @@
       "name": "minecraft:blue_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1839896994
+      "block_id": -1839896994,
+      "block_data": 0
     }
   }, {
     "id": 444,
@@ -4747,7 +5208,8 @@
       "name": "minecraft:purple_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1757162362
+      "block_id": -1757162362,
+      "block_data": 0
     }
   }, {
     "id": 445,
@@ -4756,7 +5218,8 @@
       "name": "minecraft:magenta_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1449045282
+      "block_id": -1449045282,
+      "block_data": 0
     }
   }, {
     "id": 446,
@@ -4765,7 +5228,8 @@
       "name": "minecraft:pink_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2038737358
+      "block_id": -2038737358,
+      "block_data": 0
     }
   }, {
     "id": 447,
@@ -4774,7 +5238,8 @@
       "name": "minecraft:white_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 16603170
+      "block_id": 16603170,
+      "block_data": 0
     }
   }, {
     "id": 448,
@@ -4783,7 +5248,8 @@
       "name": "minecraft:silver_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1850412551
+      "block_id": -1850412551,
+      "block_data": 0
     }
   }, {
     "id": 449,
@@ -4792,7 +5258,8 @@
       "name": "minecraft:gray_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2050534635
+      "block_id": -2050534635,
+      "block_data": 0
     }
   }, {
     "id": 450,
@@ -4801,7 +5268,8 @@
       "name": "minecraft:black_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -199522344
+      "block_id": -199522344,
+      "block_data": 0
     }
   }, {
     "id": 451,
@@ -4810,7 +5278,8 @@
       "name": "minecraft:brown_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1037882073
+      "block_id": -1037882073,
+      "block_data": 0
     }
   }, {
     "id": 452,
@@ -4819,7 +5288,8 @@
       "name": "minecraft:red_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 556073414
+      "block_id": 556073414,
+      "block_data": 0
     }
   }, {
     "id": 453,
@@ -4828,7 +5298,8 @@
       "name": "minecraft:orange_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 904773342
+      "block_id": 904773342,
+      "block_data": 0
     }
   }, {
     "id": 454,
@@ -4837,7 +5308,8 @@
       "name": "minecraft:yellow_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -362985564
+      "block_id": -362985564,
+      "block_data": 0
     }
   }, {
     "id": 455,
@@ -4846,7 +5318,8 @@
       "name": "minecraft:lime_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 379907727
+      "block_id": 379907727,
+      "block_data": 0
     }
   }, {
     "id": 456,
@@ -4855,7 +5328,8 @@
       "name": "minecraft:green_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1837802080
+      "block_id": -1837802080,
+      "block_data": 0
     }
   }, {
     "id": 457,
@@ -4864,7 +5338,8 @@
       "name": "minecraft:cyan_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 769879805
+      "block_id": 769879805,
+      "block_data": 0
     }
   }, {
     "id": 458,
@@ -4873,7 +5348,8 @@
       "name": "minecraft:light_blue_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -976483655
+      "block_id": -976483655,
+      "block_data": 0
     }
   }, {
     "id": 459,
@@ -4882,7 +5358,8 @@
       "name": "minecraft:blue_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2106754178
+      "block_id": -2106754178,
+      "block_data": 0
     }
   }, {
     "id": 460,
@@ -4891,7 +5368,8 @@
       "name": "minecraft:purple_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1313381298
+      "block_id": 1313381298,
+      "block_data": 0
     }
   }, {
     "id": 461,
@@ -4900,7 +5378,8 @@
       "name": "minecraft:magenta_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": 802520842
+      "block_id": 802520842,
+      "block_data": 0
     }
   }, {
     "id": 462,
@@ -4909,7 +5388,8 @@
       "name": "minecraft:pink_glazed_terracotta",
       "aux_value": 0,
       "count": 1,
-      "block_id": -156512822
+      "block_id": -156512822,
+      "block_data": 0
     }
   }, {
     "id": 463,
@@ -4918,7 +5398,8 @@
       "name": "minecraft:purpur_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2047108768
+      "block_id": -2047108768,
+      "block_data": 0
     }
   }, {
     "id": 464,
@@ -4927,7 +5408,8 @@
       "name": "minecraft:purpur_pillar",
       "aux_value": 0,
       "count": 1,
-      "block_id": 518574878
+      "block_id": 518574878,
+      "block_data": 0
     }
   }, {
     "id": 465,
@@ -4936,7 +5418,8 @@
       "name": "minecraft:packed_mud",
       "aux_value": 0,
       "count": 1,
-      "block_id": -224235564
+      "block_id": -224235564,
+      "block_data": 0
     }
   }, {
     "id": 466,
@@ -4945,7 +5428,8 @@
       "name": "minecraft:mud_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2093611356
+      "block_id": -2093611356,
+      "block_data": 0
     }
   }, {
     "id": 467,
@@ -4954,7 +5438,8 @@
       "name": "minecraft:nether_wart_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 581531271
+      "block_id": 581531271,
+      "block_data": 0
     }
   }, {
     "id": 468,
@@ -4963,7 +5448,8 @@
       "name": "minecraft:warped_wart_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1820365362
+      "block_id": 1820365362,
+      "block_data": 0
     }
   }, {
     "id": 469,
@@ -4972,7 +5458,8 @@
       "name": "minecraft:shroomlight",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1953927892
+      "block_id": -1953927892,
+      "block_data": 0
     }
   }, {
     "id": 470,
@@ -4981,7 +5468,8 @@
       "name": "minecraft:crimson_nylium",
       "aux_value": 0,
       "count": 1,
-      "block_id": 240216761
+      "block_id": 240216761,
+      "block_data": 0
     }
   }, {
     "id": 471,
@@ -4990,7 +5478,8 @@
       "name": "minecraft:warped_nylium",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1538785618
+      "block_id": -1538785618,
+      "block_data": 0
     }
   }, {
     "id": 472,
@@ -4999,7 +5488,8 @@
       "name": "minecraft:netherrack",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2144106048
+      "block_id": -2144106048,
+      "block_data": 0
     }
   }, {
     "id": 473,
@@ -5008,7 +5498,8 @@
       "name": "minecraft:soul_soil",
       "aux_value": 0,
       "count": 1,
-      "block_id": 601701031
+      "block_id": 601701031,
+      "block_data": 0
     }
   }, {
     "id": 474,
@@ -5017,7 +5508,8 @@
       "name": "minecraft:grass_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -567203660
+      "block_id": -567203660,
+      "block_data": 0
     }
   }, {
     "id": 475,
@@ -5026,7 +5518,8 @@
       "name": "minecraft:podzol",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1711067891
+      "block_id": 1711067891,
+      "block_data": 0
     }
   }, {
     "id": 476,
@@ -5035,7 +5528,8 @@
       "name": "minecraft:mycelium",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1576129324
+      "block_id": 1576129324,
+      "block_data": 0
     }
   }, {
     "id": 477,
@@ -5044,7 +5538,8 @@
       "name": "minecraft:grass_path",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1942424059
+      "block_id": 1942424059,
+      "block_data": 0
     }
   }, {
     "id": 478,
@@ -5053,7 +5548,8 @@
       "name": "minecraft:dirt",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2108756090
+      "block_id": -2108756090,
+      "block_data": 0
     }
   }, {
     "id": 479,
@@ -5062,7 +5558,8 @@
       "name": "minecraft:coarse_dirt",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1884368513
+      "block_id": 1884368513,
+      "block_data": 0
     }
   }, {
     "id": 480,
@@ -5071,7 +5568,8 @@
       "name": "minecraft:dirt_with_roots",
       "aux_value": 0,
       "count": 1,
-      "block_id": 985900240
+      "block_id": 985900240,
+      "block_data": 0
     }
   }, {
     "id": 481,
@@ -5080,7 +5578,8 @@
       "name": "minecraft:farmland",
       "aux_value": 0,
       "count": 1,
-      "block_id": 360492383
+      "block_id": 360492383,
+      "block_data": 0
     }
   }, {
     "id": 482,
@@ -5089,7 +5588,8 @@
       "name": "minecraft:mud",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1234506994
+      "block_id": 1234506994,
+      "block_data": 0
     }
   }, {
     "id": 483,
@@ -5098,7 +5598,8 @@
       "name": "minecraft:clay",
       "aux_value": 0,
       "count": 1,
-      "block_id": 666874214
+      "block_id": 666874214,
+      "block_data": 0
     }
   }, {
     "id": 484,
@@ -5107,7 +5608,8 @@
       "name": "minecraft:iron_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2032622302
+      "block_id": 2032622302,
+      "block_data": 0
     }
   }, {
     "id": 485,
@@ -5116,7 +5618,8 @@
       "name": "minecraft:gold_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2144082742
+      "block_id": 2144082742,
+      "block_data": 0
     }
   }, {
     "id": 486,
@@ -5125,7 +5628,8 @@
       "name": "minecraft:diamond_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1419890941
+      "block_id": 1419890941,
+      "block_data": 0
     }
   }, {
     "id": 487,
@@ -5134,7 +5638,8 @@
       "name": "minecraft:lapis_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1364705592
+      "block_id": -1364705592,
+      "block_data": 0
     }
   }, {
     "id": 488,
@@ -5143,7 +5648,8 @@
       "name": "minecraft:redstone_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 180213920
+      "block_id": 180213920,
+      "block_data": 0
     }
   }, {
     "id": 489,
@@ -5152,7 +5658,8 @@
       "name": "minecraft:coal_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 685383673
+      "block_id": 685383673,
+      "block_data": 0
     }
   }, {
     "id": 490,
@@ -5161,7 +5668,8 @@
       "name": "minecraft:copper_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1478483411
+      "block_id": -1478483411,
+      "block_data": 0
     }
   }, {
     "id": 491,
@@ -5170,7 +5678,8 @@
       "name": "minecraft:emerald_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 170572189
+      "block_id": 170572189,
+      "block_data": 0
     }
   }, {
     "id": 492,
@@ -5179,7 +5688,8 @@
       "name": "minecraft:quartz_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": -205965389
+      "block_id": -205965389,
+      "block_data": 0
     }
   }, {
     "id": 493,
@@ -5188,7 +5698,8 @@
       "name": "minecraft:nether_gold_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 950287826
+      "block_id": 950287826,
+      "block_data": 0
     }
   }, {
     "id": 494,
@@ -5197,7 +5708,8 @@
       "name": "minecraft:ancient_debris",
       "aux_value": 0,
       "count": 1,
-      "block_id": 274932653
+      "block_id": 274932653,
+      "block_data": 0
     }
   }, {
     "id": 495,
@@ -5206,7 +5718,8 @@
       "name": "minecraft:deepslate_iron_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1047475280
+      "block_id": 1047475280,
+      "block_data": 0
     }
   }, {
     "id": 496,
@@ -5215,7 +5728,8 @@
       "name": "minecraft:deepslate_gold_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 360452980
+      "block_id": 360452980,
+      "block_data": 0
     }
   }, {
     "id": 497,
@@ -5224,7 +5738,8 @@
       "name": "minecraft:deepslate_diamond_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 811072115
+      "block_id": 811072115,
+      "block_data": 0
     }
   }, {
     "id": 498,
@@ -5233,7 +5748,8 @@
       "name": "minecraft:deepslate_lapis_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": -925097910
+      "block_id": -925097910,
+      "block_data": 0
     }
   }, {
     "id": 499,
@@ -5242,7 +5758,8 @@
       "name": "minecraft:deepslate_redstone_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 299238750
+      "block_id": 299238750,
+      "block_data": 0
     }
   }, {
     "id": 500,
@@ -5251,7 +5768,8 @@
       "name": "minecraft:deepslate_emerald_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1417960745
+      "block_id": -1417960745,
+      "block_data": 0
     }
   }, {
     "id": 501,
@@ -5260,7 +5778,8 @@
       "name": "minecraft:deepslate_coal_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": 680219455
+      "block_id": 680219455,
+      "block_data": 0
     }
   }, {
     "id": 502,
@@ -5269,7 +5788,8 @@
       "name": "minecraft:deepslate_copper_ore",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2115277505
+      "block_id": -2115277505,
+      "block_data": 0
     }
   }, {
     "id": 503,
@@ -5278,7 +5798,8 @@
       "name": "minecraft:stone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2144268767
+      "block_id": -2144268767,
+      "block_data": 0
     }
   }, {
     "id": 504,
@@ -5287,7 +5808,8 @@
       "name": "minecraft:granite",
       "aux_value": 0,
       "count": 1,
-      "block_id": -909691658
+      "block_id": -909691658,
+      "block_data": 0
     }
   }, {
     "id": 505,
@@ -5296,7 +5818,8 @@
       "name": "minecraft:diorite",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1756489686
+      "block_id": -1756489686,
+      "block_data": 0
     }
   }, {
     "id": 506,
@@ -5305,7 +5828,8 @@
       "name": "minecraft:andesite",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1683032592
+      "block_id": 1683032592,
+      "block_data": 0
     }
   }, {
     "id": 507,
@@ -5314,7 +5838,8 @@
       "name": "minecraft:blackstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2017701205
+      "block_id": -2017701205,
+      "block_data": 0
     }
   }, {
     "id": 508,
@@ -5323,7 +5848,8 @@
       "name": "minecraft:deepslate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 994207970
+      "block_id": 994207970,
+      "block_data": 0
     }
   }, {
     "id": 509,
@@ -5332,7 +5858,8 @@
       "name": "minecraft:tuff",
       "aux_value": 0,
       "count": 1,
-      "block_id": -194428816
+      "block_id": -194428816,
+      "block_data": 0
     }
   }, {
     "id": 510,
@@ -5341,7 +5868,8 @@
       "name": "minecraft:basalt",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1581894931
+      "block_id": 1581894931,
+      "block_data": 0
     }
   }, {
     "id": 511,
@@ -5350,7 +5878,8 @@
       "name": "minecraft:polished_granite",
       "aux_value": 0,
       "count": 1,
-      "block_id": 118998978
+      "block_id": 118998978,
+      "block_data": 0
     }
   }, {
     "id": 512,
@@ -5359,7 +5888,8 @@
       "name": "minecraft:polished_diorite",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1362605798
+      "block_id": 1362605798,
+      "block_data": 0
     }
   }, {
     "id": 513,
@@ -5368,7 +5898,8 @@
       "name": "minecraft:polished_andesite",
       "aux_value": 0,
       "count": 1,
-      "block_id": 200169620
+      "block_id": 200169620,
+      "block_data": 0
     }
   }, {
     "id": 514,
@@ -5377,7 +5908,8 @@
       "name": "minecraft:polished_blackstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1467081089
+      "block_id": -1467081089,
+      "block_data": 0
     }
   }, {
     "id": 515,
@@ -5386,7 +5918,8 @@
       "name": "minecraft:polished_deepslate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1052582365
+      "block_id": -1052582365,
+      "block_data": 0
     }
   }, {
     "id": 516,
@@ -5395,7 +5928,8 @@
       "name": "minecraft:polished_tuff",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1802723292
+      "block_id": 1802723292,
+      "block_data": 0
     }
   }, {
     "id": 517,
@@ -5404,7 +5938,8 @@
       "name": "minecraft:polished_basalt",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2090385247
+      "block_id": 2090385247,
+      "block_data": 0
     }
   }, {
     "id": 518,
@@ -5413,7 +5948,8 @@
       "name": "minecraft:smooth_basalt",
       "aux_value": 0,
       "count": 1,
-      "block_id": 368734180
+      "block_id": 368734180,
+      "block_data": 0
     }
   }, {
     "id": 519,
@@ -5422,7 +5958,8 @@
       "name": "minecraft:gravel",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1529044762
+      "block_id": 1529044762,
+      "block_data": 0
     }
   }, {
     "id": 520,
@@ -5431,7 +5968,8 @@
       "name": "minecraft:sand",
       "aux_value": 0,
       "count": 1,
-      "block_id": 138639715
+      "block_id": 138639715,
+      "block_data": 0
     }
   }, {
     "id": 521,
@@ -5440,7 +5978,8 @@
       "name": "minecraft:red_sand",
       "aux_value": 0,
       "count": 1,
-      "block_id": -66861741
+      "block_id": -66861741,
+      "block_data": 0
     }
   }, {
     "id": 522,
@@ -5449,7 +5988,8 @@
       "name": "minecraft:cactus",
       "aux_value": 0,
       "count": 1,
-      "block_id": 269582903
+      "block_id": 269582903,
+      "block_data": 0
     }
   }, {
     "id": 523,
@@ -5458,7 +5998,8 @@
       "name": "minecraft:oak_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 825916963
+      "block_id": 825916963,
+      "block_data": 0
     }
   }, {
     "id": 524,
@@ -5467,7 +6008,8 @@
       "name": "minecraft:stripped_oak_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1798777496
+      "block_id": 1798777496,
+      "block_data": 0
     }
   }, {
     "id": 525,
@@ -5476,7 +6018,8 @@
       "name": "minecraft:spruce_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 507450469
+      "block_id": 507450469,
+      "block_data": 0
     }
   }, {
     "id": 526,
@@ -5485,7 +6028,8 @@
       "name": "minecraft:stripped_spruce_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1220513712
+      "block_id": -1220513712,
+      "block_data": 0
     }
   }, {
     "id": 527,
@@ -5494,7 +6038,8 @@
       "name": "minecraft:birch_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1423805714
+      "block_id": 1423805714,
+      "block_data": 0
     }
   }, {
     "id": 528,
@@ -5503,7 +6048,8 @@
       "name": "minecraft:stripped_birch_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": -768079651
+      "block_id": -768079651,
+      "block_data": 0
     }
   }, {
     "id": 529,
@@ -5512,7 +6058,8 @@
       "name": "minecraft:jungle_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1059442202
+      "block_id": 1059442202,
+      "block_data": 0
     }
   }, {
     "id": 530,
@@ -5521,7 +6068,8 @@
       "name": "minecraft:stripped_jungle_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 516789807
+      "block_id": 516789807,
+      "block_data": 0
     }
   }, {
     "id": 531,
@@ -5530,7 +6078,8 @@
       "name": "minecraft:acacia_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1264119183
+      "block_id": -1264119183,
+      "block_data": 0
     }
   }, {
     "id": 532,
@@ -5539,7 +6088,8 @@
       "name": "minecraft:stripped_acacia_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1367858272
+      "block_id": 1367858272,
+      "block_data": 0
     }
   }, {
     "id": 533,
@@ -5548,7 +6098,8 @@
       "name": "minecraft:dark_oak_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1226044173
+      "block_id": -1226044173,
+      "block_data": 0
     }
   }, {
     "id": 534,
@@ -5557,7 +6108,8 @@
       "name": "minecraft:stripped_dark_oak_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1920611122
+      "block_id": 1920611122,
+      "block_data": 0
     }
   }, {
     "id": 535,
@@ -5566,7 +6118,8 @@
       "name": "minecraft:mangrove_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1984330898
+      "block_id": -1984330898,
+      "block_data": 0
     }
   }, {
     "id": 536,
@@ -5575,7 +6128,8 @@
       "name": "minecraft:stripped_mangrove_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1247849989
+      "block_id": -1247849989,
+      "block_data": 0
     }
   }, {
     "id": 537,
@@ -5584,7 +6138,8 @@
       "name": "minecraft:cherry_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": -992628298
+      "block_id": -992628298,
+      "block_data": 0
     }
   }, {
     "id": 538,
@@ -5593,7 +6148,8 @@
       "name": "minecraft:stripped_cherry_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 629722723
+      "block_id": 629722723,
+      "block_data": 0
     }
   }, {
     "id": 539,
@@ -5602,7 +6158,8 @@
       "name": "minecraft:pale_oak_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1544644811
+      "block_id": 1544644811,
+      "block_data": 0
     }
   }, {
     "id": 540,
@@ -5611,7 +6168,8 @@
       "name": "minecraft:stripped_pale_oak_log",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1627143190
+      "block_id": 1627143190,
+      "block_data": 0
     }
   }, {
     "id": 541,
@@ -5620,7 +6178,8 @@
       "name": "minecraft:crimson_stem",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1025569707
+      "block_id": 1025569707,
+      "block_data": 0
     }
   }, {
     "id": 542,
@@ -5629,7 +6188,8 @@
       "name": "minecraft:stripped_crimson_stem",
       "aux_value": 0,
       "count": 1,
-      "block_id": 850053242
+      "block_id": 850053242,
+      "block_data": 0
     }
   }, {
     "id": 543,
@@ -5638,7 +6198,8 @@
       "name": "minecraft:warped_stem",
       "aux_value": 0,
       "count": 1,
-      "block_id": 867349882
+      "block_id": 867349882,
+      "block_data": 0
     }
   }, {
     "id": 544,
@@ -5647,7 +6208,8 @@
       "name": "minecraft:stripped_warped_stem",
       "aux_value": 0,
       "count": 1,
-      "block_id": 74387233
+      "block_id": 74387233,
+      "block_data": 0
     }
   }, {
     "id": 545,
@@ -5656,7 +6218,8 @@
       "name": "minecraft:oak_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1622499771
+      "block_id": 1622499771,
+      "block_data": 0
     }
   }, {
     "id": 546,
@@ -5665,7 +6228,8 @@
       "name": "minecraft:stripped_oak_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2055607698
+      "block_id": 2055607698,
+      "block_data": 0
     }
   }, {
     "id": 547,
@@ -5674,7 +6238,8 @@
       "name": "minecraft:spruce_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 200372841
+      "block_id": 200372841,
+      "block_data": 0
     }
   }, {
     "id": 548,
@@ -5683,7 +6248,8 @@
       "name": "minecraft:stripped_spruce_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1957875066
+      "block_id": 1957875066,
+      "block_data": 0
     }
   }, {
     "id": 549,
@@ -5692,7 +6258,8 @@
       "name": "minecraft:birch_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1439623604
+      "block_id": 1439623604,
+      "block_data": 0
     }
   }, {
     "id": 550,
@@ -5701,7 +6268,8 @@
       "name": "minecraft:stripped_birch_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 155416677
+      "block_id": 155416677,
+      "block_data": 0
     }
   }, {
     "id": 551,
@@ -5710,7 +6278,8 @@
       "name": "minecraft:jungle_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 764042440
+      "block_id": 764042440,
+      "block_data": 0
     }
   }, {
     "id": 552,
@@ -5719,7 +6288,8 @@
       "name": "minecraft:stripped_jungle_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 490498551
+      "block_id": 490498551,
+      "block_data": 0
     }
   }, {
     "id": 553,
@@ -5728,7 +6298,8 @@
       "name": "minecraft:acacia_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1923429817
+      "block_id": 1923429817,
+      "block_data": 0
     }
   }, {
     "id": 554,
@@ -5737,7 +6308,8 @@
       "name": "minecraft:stripped_acacia_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1047830858
+      "block_id": -1047830858,
+      "block_data": 0
     }
   }, {
     "id": 555,
@@ -5746,7 +6318,8 @@
       "name": "minecraft:dark_oak_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1020570755
+      "block_id": 1020570755,
+      "block_data": 0
     }
   }, {
     "id": 556,
@@ -5755,7 +6328,8 @@
       "name": "minecraft:stripped_dark_oak_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1427006944
+      "block_id": 1427006944,
+      "block_data": 0
     }
   }, {
     "id": 557,
@@ -5764,7 +6338,8 @@
       "name": "minecraft:mangrove_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 480159908
+      "block_id": 480159908,
+      "block_data": 0
     }
   }, {
     "id": 558,
@@ -5773,7 +6348,8 @@
       "name": "minecraft:stripped_mangrove_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1014956299
+      "block_id": 1014956299,
+      "block_data": 0
     }
   }, {
     "id": 559,
@@ -5782,7 +6358,8 @@
       "name": "minecraft:cherry_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1040123092
+      "block_id": -1040123092,
+      "block_data": 0
     }
   }, {
     "id": 560,
@@ -5791,7 +6368,8 @@
       "name": "minecraft:stripped_cherry_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1248487805
+      "block_id": -1248487805,
+      "block_data": 0
     }
   }, {
     "id": 561,
@@ -5800,7 +6378,8 @@
       "name": "minecraft:pale_oak_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": -887214257
+      "block_id": -887214257,
+      "block_data": 0
     }
   }, {
     "id": 562,
@@ -5809,7 +6388,8 @@
       "name": "minecraft:stripped_pale_oak_wood",
       "aux_value": 0,
       "count": 1,
-      "block_id": -140707320
+      "block_id": -140707320,
+      "block_data": 0
     }
   }, {
     "id": 563,
@@ -5818,7 +6398,8 @@
       "name": "minecraft:crimson_hyphae",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1380369927
+      "block_id": -1380369927,
+      "block_data": 0
     }
   }, {
     "id": 564,
@@ -5827,7 +6408,8 @@
       "name": "minecraft:stripped_crimson_hyphae",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1851001188
+      "block_id": 1851001188,
+      "block_data": 0
     }
   }, {
     "id": 565,
@@ -5836,7 +6418,8 @@
       "name": "minecraft:warped_hyphae",
       "aux_value": 0,
       "count": 1,
-      "block_id": 16963668
+      "block_id": 16963668,
+      "block_data": 0
     }
   }, {
     "id": 566,
@@ -5845,7 +6428,8 @@
       "name": "minecraft:stripped_warped_hyphae",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1008489317
+      "block_id": -1008489317,
+      "block_data": 0
     }
   }, {
     "id": 567,
@@ -5854,7 +6438,8 @@
       "name": "minecraft:bamboo_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2109882402
+      "block_id": 2109882402,
+      "block_data": 0
     }
   }, {
     "id": 568,
@@ -5863,7 +6448,8 @@
       "name": "minecraft:stripped_bamboo_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -781413973
+      "block_id": -781413973,
+      "block_data": 0
     }
   }, {
     "id": 569,
@@ -5872,7 +6458,8 @@
       "name": "minecraft:oak_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2110714365
+      "block_id": 2110714365,
+      "block_data": 0
     }
   }, {
     "id": 570,
@@ -5881,7 +6468,8 @@
       "name": "minecraft:spruce_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1404704691
+      "block_id": 1404704691,
+      "block_data": 0
     }
   }, {
     "id": 571,
@@ -5890,7 +6478,8 @@
       "name": "minecraft:birch_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1740500456
+      "block_id": 1740500456,
+      "block_data": 0
     }
   }, {
     "id": 572,
@@ -5899,7 +6488,8 @@
       "name": "minecraft:jungle_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": -190454656
+      "block_id": -190454656,
+      "block_data": 0
     }
   }, {
     "id": 573,
@@ -5908,7 +6498,8 @@
       "name": "minecraft:acacia_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1857362751
+      "block_id": 1857362751,
+      "block_data": 0
     }
   }, {
     "id": 574,
@@ -5917,7 +6508,8 @@
       "name": "minecraft:dark_oak_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1231978339
+      "block_id": -1231978339,
+      "block_data": 0
     }
   }, {
     "id": 575,
@@ -5926,7 +6518,8 @@
       "name": "minecraft:mangrove_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1626787340
+      "block_id": -1626787340,
+      "block_data": 0
     }
   }, {
     "id": 576,
@@ -5935,7 +6528,8 @@
       "name": "minecraft:cherry_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1895459964
+      "block_id": 1895459964,
+      "block_data": 0
     }
   }, {
     "id": 577,
@@ -5944,7 +6538,8 @@
       "name": "minecraft:pale_oak_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 129912273
+      "block_id": 129912273,
+      "block_data": 0
     }
   }, {
     "id": 578,
@@ -5953,7 +6548,8 @@
       "name": "minecraft:azalea_leaves",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1157564365
+      "block_id": 1157564365,
+      "block_data": 0
     }
   }, {
     "id": 579,
@@ -5962,7 +6558,8 @@
       "name": "minecraft:azalea_leaves_flowered",
       "aux_value": 0,
       "count": 1,
-      "block_id": -226272453
+      "block_id": -226272453,
+      "block_data": 0
     }
   }, {
     "id": 580,
@@ -5971,7 +6568,8 @@
       "name": "minecraft:oak_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": -125670117
+      "block_id": -125670117,
+      "block_data": 0
     }
   }, {
     "id": 581,
@@ -5980,7 +6578,8 @@
       "name": "minecraft:spruce_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1772161361
+      "block_id": 1772161361,
+      "block_data": 0
     }
   }, {
     "id": 582,
@@ -5989,7 +6588,8 @@
       "name": "minecraft:birch_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1998475830
+      "block_id": 1998475830,
+      "block_data": 0
     }
   }, {
     "id": 583,
@@ -5998,7 +6598,8 @@
       "name": "minecraft:jungle_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1950376030
+      "block_id": 1950376030,
+      "block_data": 0
     }
   }, {
     "id": 584,
@@ -6007,7 +6608,8 @@
       "name": "minecraft:acacia_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": 720729405
+      "block_id": 720729405,
+      "block_data": 0
     }
   }, {
     "id": 585,
@@ -6016,7 +6618,8 @@
       "name": "minecraft:dark_oak_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2029460797
+      "block_id": -2029460797,
+      "block_data": 0
     }
   }, {
     "id": 586,
@@ -6025,7 +6628,8 @@
       "name": "minecraft:mangrove_propagule",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1765922558
+      "block_id": -1765922558,
+      "block_data": 0
     }
   }, {
     "id": 587,
@@ -6034,7 +6638,8 @@
       "name": "minecraft:cherry_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1571067594
+      "block_id": 1571067594,
+      "block_data": 0
     }
   }, {
     "id": 588,
@@ -6043,7 +6648,8 @@
       "name": "minecraft:pale_oak_sapling",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1828678323
+      "block_id": 1828678323,
+      "block_data": 0
     }
   }, {
     "id": 589,
@@ -6052,7 +6658,8 @@
       "name": "minecraft:bee_nest",
       "aux_value": 0,
       "count": 1,
-      "block_id": 277575049
+      "block_id": 277575049,
+      "block_data": 0
     }
   }, {
     "id": 590,
@@ -6181,7 +6788,8 @@
       "name": "minecraft:melon_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -890578421
+      "block_id": -890578421,
+      "block_data": 0
     }
   }, {
     "id": 606,
@@ -6222,7 +6830,8 @@
       "name": "minecraft:pumpkin",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1324410811
+      "block_id": -1324410811,
+      "block_data": 0
     }
   }, {
     "id": 611,
@@ -6231,7 +6840,8 @@
       "name": "minecraft:carved_pumpkin",
       "aux_value": 0,
       "count": 1,
-      "block_id": -446180516
+      "block_id": -446180516,
+      "block_data": 0
     }
   }, {
     "id": 612,
@@ -6240,7 +6850,8 @@
       "name": "minecraft:lit_pumpkin",
       "aux_value": 0,
       "count": 1,
-      "block_id": -535508085
+      "block_id": -535508085,
+      "block_data": 0
     }
   }, {
     "id": 613,
@@ -6257,7 +6868,8 @@
       "name": "minecraft:resin_clump",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1007963883
+      "block_id": -1007963883,
+      "block_data": 0
     }
   }, {
     "id": 615,
@@ -6266,7 +6878,8 @@
       "name": "minecraft:fern",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1146418422
+      "block_id": -1146418422,
+      "block_data": 0
     }
   }, {
     "id": 616,
@@ -6275,7 +6888,8 @@
       "name": "minecraft:large_fern",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1206782254
+      "block_id": -1206782254,
+      "block_data": 0
     }
   }, {
     "id": 617,
@@ -6284,7 +6898,8 @@
       "name": "minecraft:short_grass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1467063515
+      "block_id": -1467063515,
+      "block_data": 0
     }
   }, {
     "id": 618,
@@ -6293,7 +6908,8 @@
       "name": "minecraft:tall_grass",
       "aux_value": 0,
       "count": 1,
-      "block_id": -119440047
+      "block_id": -119440047,
+      "block_data": 0
     }
   }, {
     "id": 619,
@@ -6302,7 +6918,8 @@
       "name": "minecraft:short_dry_grass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1208577191
+      "block_id": 1208577191,
+      "block_data": 0
     }
   }, {
     "id": 620,
@@ -6311,7 +6928,8 @@
       "name": "minecraft:tall_dry_grass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 935230755
+      "block_id": 935230755,
+      "block_data": 0
     }
   }, {
     "id": 621,
@@ -6320,7 +6938,8 @@
       "name": "minecraft:bush",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1333695061
+      "block_id": -1333695061,
+      "block_data": 0
     }
   }, {
     "id": 622,
@@ -6337,7 +6956,8 @@
       "name": "minecraft:fire_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": 341687485
+      "block_id": 341687485,
+      "block_data": 0
     }
   }, {
     "id": 624,
@@ -6346,7 +6966,8 @@
       "name": "minecraft:brain_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2043793234
+      "block_id": -2043793234,
+      "block_data": 0
     }
   }, {
     "id": 625,
@@ -6355,7 +6976,8 @@
       "name": "minecraft:bubble_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": 760973449
+      "block_id": 760973449,
+      "block_data": 0
     }
   }, {
     "id": 626,
@@ -6364,7 +6986,8 @@
       "name": "minecraft:tube_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": -103777197
+      "block_id": -103777197,
+      "block_data": 0
     }
   }, {
     "id": 627,
@@ -6373,7 +6996,8 @@
       "name": "minecraft:horn_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2087327870
+      "block_id": 2087327870,
+      "block_data": 0
     }
   }, {
     "id": 628,
@@ -6382,7 +7006,8 @@
       "name": "minecraft:dead_fire_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1592597203
+      "block_id": 1592597203,
+      "block_data": 0
     }
   }, {
     "id": 629,
@@ -6391,7 +7016,8 @@
       "name": "minecraft:dead_brain_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1573442780
+      "block_id": -1573442780,
+      "block_data": 0
     }
   }, {
     "id": 630,
@@ -6400,7 +7026,8 @@
       "name": "minecraft:dead_bubble_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": 205368427
+      "block_id": 205368427,
+      "block_data": 0
     }
   }, {
     "id": 631,
@@ -6409,7 +7036,8 @@
       "name": "minecraft:dead_tube_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": 684972525
+      "block_id": 684972525,
+      "block_data": 0
     }
   }, {
     "id": 632,
@@ -6418,7 +7046,8 @@
       "name": "minecraft:dead_horn_coral",
       "aux_value": 0,
       "count": 1,
-      "block_id": -419885808
+      "block_id": -419885808,
+      "block_data": 0
     }
   }, {
     "id": 633,
@@ -6427,7 +7056,8 @@
       "name": "minecraft:fire_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 307997716
+      "block_id": 307997716,
+      "block_data": 0
     }
   }, {
     "id": 634,
@@ -6436,7 +7066,8 @@
       "name": "minecraft:brain_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": -594785445
+      "block_id": -594785445,
+      "block_data": 0
     }
   }, {
     "id": 635,
@@ -6445,7 +7076,8 @@
       "name": "minecraft:bubble_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 363691816
+      "block_id": 363691816,
+      "block_data": 0
     }
   }, {
     "id": 636,
@@ -6454,7 +7086,8 @@
       "name": "minecraft:tube_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1658024058
+      "block_id": 1658024058,
+      "block_data": 0
     }
   }, {
     "id": 637,
@@ -6463,7 +7096,8 @@
       "name": "minecraft:horn_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 923220603
+      "block_id": 923220603,
+      "block_data": 0
     }
   }, {
     "id": 638,
@@ -6472,7 +7106,8 @@
       "name": "minecraft:dead_fire_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 194525402
+      "block_id": 194525402,
+      "block_data": 0
     }
   }, {
     "id": 639,
@@ -6481,7 +7116,8 @@
       "name": "minecraft:dead_brain_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1659995561
+      "block_id": 1659995561,
+      "block_data": 0
     }
   }, {
     "id": 640,
@@ -6490,7 +7126,8 @@
       "name": "minecraft:dead_bubble_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 297061818
+      "block_id": 297061818,
+      "block_data": 0
     }
   }, {
     "id": 641,
@@ -6499,7 +7136,8 @@
       "name": "minecraft:dead_tube_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": 379921572
+      "block_id": 379921572,
+      "block_data": 0
     }
   }, {
     "id": 642,
@@ -6508,7 +7146,8 @@
       "name": "minecraft:dead_horn_coral_fan",
       "aux_value": 0,
       "count": 1,
-      "block_id": -434411723
+      "block_id": -434411723,
+      "block_data": 0
     }
   }, {
     "id": 643,
@@ -6517,7 +7156,8 @@
       "name": "minecraft:crimson_roots",
       "aux_value": 0,
       "count": 1,
-      "block_id": -678394037
+      "block_id": -678394037,
+      "block_data": 0
     }
   }, {
     "id": 644,
@@ -6526,7 +7166,8 @@
       "name": "minecraft:warped_roots",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1880023250
+      "block_id": 1880023250,
+      "block_data": 0
     }
   }, {
     "id": 645,
@@ -6535,7 +7176,8 @@
       "name": "minecraft:dandelion",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1911823592
+      "block_id": -1911823592,
+      "block_data": 0
     }
   }, {
     "id": 646,
@@ -6544,7 +7186,8 @@
       "name": "minecraft:poppy",
       "aux_value": 0,
       "count": 1,
-      "block_id": -876992014
+      "block_id": -876992014,
+      "block_data": 0
     }
   }, {
     "id": 647,
@@ -6553,7 +7196,8 @@
       "name": "minecraft:blue_orchid",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1273766654
+      "block_id": 1273766654,
+      "block_data": 0
     }
   }, {
     "id": 648,
@@ -6562,7 +7206,8 @@
       "name": "minecraft:allium",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1115536577
+      "block_id": -1115536577,
+      "block_data": 0
     }
   }, {
     "id": 649,
@@ -6571,7 +7216,8 @@
       "name": "minecraft:azure_bluet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1627158336
+      "block_id": -1627158336,
+      "block_data": 0
     }
   }, {
     "id": 650,
@@ -6580,7 +7226,8 @@
       "name": "minecraft:red_tulip",
       "aux_value": 0,
       "count": 1,
-      "block_id": -543276538
+      "block_id": -543276538,
+      "block_data": 0
     }
   }, {
     "id": 651,
@@ -6589,7 +7236,8 @@
       "name": "minecraft:orange_tulip",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1011475722
+      "block_id": -1011475722,
+      "block_data": 0
     }
   }, {
     "id": 652,
@@ -6598,7 +7246,8 @@
       "name": "minecraft:white_tulip",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1380429918
+      "block_id": -1380429918,
+      "block_data": 0
     }
   }, {
     "id": 653,
@@ -6607,7 +7256,8 @@
       "name": "minecraft:pink_tulip",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1791018526
+      "block_id": -1791018526,
+      "block_data": 0
     }
   }, {
     "id": 654,
@@ -6616,7 +7266,8 @@
       "name": "minecraft:oxeye_daisy",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2004595907
+      "block_id": 2004595907,
+      "block_data": 0
     }
   }, {
     "id": 655,
@@ -6625,7 +7276,8 @@
       "name": "minecraft:cornflower",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1061464456
+      "block_id": -1061464456,
+      "block_data": 0
     }
   }, {
     "id": 656,
@@ -6634,7 +7286,8 @@
       "name": "minecraft:lily_of_the_valley",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2096774481
+      "block_id": 2096774481,
+      "block_data": 0
     }
   }, {
     "id": 657,
@@ -6643,7 +7296,8 @@
       "name": "minecraft:sunflower",
       "aux_value": 0,
       "count": 1,
-      "block_id": 713651213
+      "block_id": 713651213,
+      "block_data": 0
     }
   }, {
     "id": 658,
@@ -6652,7 +7306,8 @@
       "name": "minecraft:lilac",
       "aux_value": 0,
       "count": 1,
-      "block_id": 346976229
+      "block_id": 346976229,
+      "block_data": 0
     }
   }, {
     "id": 659,
@@ -6661,7 +7316,8 @@
       "name": "minecraft:rose_bush",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1883287610
+      "block_id": -1883287610,
+      "block_data": 0
     }
   }, {
     "id": 660,
@@ -6670,7 +7326,8 @@
       "name": "minecraft:peony",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1203451821
+      "block_id": 1203451821,
+      "block_data": 0
     }
   }, {
     "id": 661,
@@ -6679,7 +7336,8 @@
       "name": "minecraft:pitcher_plant",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1782684825
+      "block_id": -1782684825,
+      "block_data": 0
     }
   }, {
     "id": 662,
@@ -6688,7 +7346,8 @@
       "name": "minecraft:pink_petals",
       "aux_value": 0,
       "count": 1,
-      "block_id": 450783541
+      "block_id": 450783541,
+      "block_data": 0
     }
   }, {
     "id": 663,
@@ -6697,7 +7356,8 @@
       "name": "minecraft:wildflowers",
       "aux_value": 0,
       "count": 1,
-      "block_id": -390925247
+      "block_id": -390925247,
+      "block_data": 0
     }
   }, {
     "id": 664,
@@ -6706,7 +7366,8 @@
       "name": "minecraft:wither_rose",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1070281985
+      "block_id": 1070281985,
+      "block_data": 0
     }
   }, {
     "id": 665,
@@ -6715,7 +7376,8 @@
       "name": "minecraft:torchflower",
       "aux_value": 0,
       "count": 1,
-      "block_id": -133267933
+      "block_id": -133267933,
+      "block_data": 0
     }
   }, {
     "id": 666,
@@ -6724,7 +7386,8 @@
       "name": "minecraft:cactus_flower",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1885884239
+      "block_id": 1885884239,
+      "block_data": 0
     }
   }, {
     "id": 667,
@@ -6733,7 +7396,8 @@
       "name": "minecraft:closed_eyeblossom",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2018094267
+      "block_id": 2018094267,
+      "block_data": 0
     }
   }, {
     "id": 668,
@@ -6742,7 +7406,8 @@
       "name": "minecraft:open_eyeblossom",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2043716611
+      "block_id": -2043716611,
+      "block_data": 0
     }
   }, {
     "id": 669,
@@ -6919,7 +7584,8 @@
       "name": "minecraft:vine",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1530630292
+      "block_id": 1530630292,
+      "block_data": 0
     }
   }, {
     "id": 691,
@@ -6928,7 +7594,8 @@
       "name": "minecraft:weeping_vines",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1988873156
+      "block_id": -1988873156,
+      "block_data": 0
     }
   }, {
     "id": 692,
@@ -6937,7 +7604,8 @@
       "name": "minecraft:twisting_vines",
       "aux_value": 0,
       "count": 1,
-      "block_id": 555042534
+      "block_id": 555042534,
+      "block_data": 0
     }
   }, {
     "id": 693,
@@ -6946,7 +7614,8 @@
       "name": "minecraft:waterlily",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1615946013
+      "block_id": -1615946013,
+      "block_data": 0
     }
   }, {
     "id": 694,
@@ -6955,7 +7624,8 @@
       "name": "minecraft:seagrass",
       "aux_value": 0,
       "count": 1,
-      "block_id": 274823543
+      "block_id": 274823543,
+      "block_data": 0
     }
   }, {
     "id": 695,
@@ -6972,7 +7642,8 @@
       "name": "minecraft:deadbush",
       "aux_value": 0,
       "count": 1,
-      "block_id": -85591723
+      "block_id": -85591723,
+      "block_data": 0
     }
   }, {
     "id": 697,
@@ -6981,7 +7652,8 @@
       "name": "minecraft:bamboo",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1993764742
+      "block_id": 1993764742,
+      "block_data": 0
     }
   }, {
     "id": 698,
@@ -6990,7 +7662,8 @@
       "name": "minecraft:snow",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2027434956
+      "block_id": -2027434956,
+      "block_data": 0
     }
   }, {
     "id": 699,
@@ -6999,7 +7672,8 @@
       "name": "minecraft:ice",
       "aux_value": 0,
       "count": 1,
-      "block_id": 107547877
+      "block_id": 107547877,
+      "block_data": 0
     }
   }, {
     "id": 700,
@@ -7008,7 +7682,8 @@
       "name": "minecraft:packed_ice",
       "aux_value": 0,
       "count": 1,
-      "block_id": 445316843
+      "block_id": 445316843,
+      "block_data": 0
     }
   }, {
     "id": 701,
@@ -7017,7 +7692,8 @@
       "name": "minecraft:blue_ice",
       "aux_value": 0,
       "count": 1,
-      "block_id": -234816571
+      "block_id": -234816571,
+      "block_data": 0
     }
   }, {
     "id": 702,
@@ -7026,7 +7702,8 @@
       "name": "minecraft:snow_layer",
       "aux_value": 0,
       "count": 1,
-      "block_id": -595350462
+      "block_id": -595350462,
+      "block_data": 0
     }
   }, {
     "id": 703,
@@ -7035,7 +7712,8 @@
       "name": "minecraft:pointed_dripstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1659726445
+      "block_id": 1659726445,
+      "block_data": 8
     }
   }, {
     "id": 704,
@@ -7044,7 +7722,8 @@
       "name": "minecraft:dripstone_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1289380550
+      "block_id": 1289380550,
+      "block_data": 0
     }
   }, {
     "id": 705,
@@ -7053,7 +7732,8 @@
       "name": "minecraft:leaf_litter",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2092212228
+      "block_id": -2092212228,
+      "block_data": 0
     }
   }, {
     "id": 706,
@@ -7062,7 +7742,8 @@
       "name": "minecraft:moss_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1136091496
+      "block_id": 1136091496,
+      "block_data": 0
     }
   }, {
     "id": 707,
@@ -7071,7 +7752,8 @@
       "name": "minecraft:moss_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -551148041
+      "block_id": -551148041,
+      "block_data": 0
     }
   }, {
     "id": 708,
@@ -7080,7 +7762,8 @@
       "name": "minecraft:pale_moss_carpet",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1083982928
+      "block_id": -1083982928,
+      "block_data": 0
     }
   }, {
     "id": 709,
@@ -7089,7 +7772,8 @@
       "name": "minecraft:pale_moss_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 924256979
+      "block_id": 924256979,
+      "block_data": 0
     }
   }, {
     "id": 710,
@@ -7098,7 +7782,8 @@
       "name": "minecraft:pale_hanging_moss",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1318033419
+      "block_id": 1318033419,
+      "block_data": 0
     }
   }, {
     "id": 711,
@@ -7107,7 +7792,8 @@
       "name": "minecraft:hanging_roots",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1345461932
+      "block_id": -1345461932,
+      "block_data": 0
     }
   }, {
     "id": 712,
@@ -7116,7 +7802,8 @@
       "name": "minecraft:mangrove_roots",
       "aux_value": 0,
       "count": 1,
-      "block_id": 503319956
+      "block_id": 503319956,
+      "block_data": 0
     }
   }, {
     "id": 713,
@@ -7125,7 +7812,8 @@
       "name": "minecraft:muddy_mangrove_roots",
       "aux_value": 0,
       "count": 1,
-      "block_id": -476298465
+      "block_id": -476298465,
+      "block_data": 0
     }
   }, {
     "id": 714,
@@ -7134,7 +7822,8 @@
       "name": "minecraft:big_dripleaf",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1078914111
+      "block_id": -1078914111,
+      "block_data": 4
     }
   }, {
     "id": 715,
@@ -7143,7 +7832,8 @@
       "name": "minecraft:small_dripleaf_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1070937763
+      "block_id": 1070937763,
+      "block_data": 7
     }
   }, {
     "id": 716,
@@ -7152,7 +7842,8 @@
       "name": "minecraft:spore_blossom",
       "aux_value": 0,
       "count": 1,
-      "block_id": 481848731
+      "block_id": 481848731,
+      "block_data": 0
     }
   }, {
     "id": 717,
@@ -7161,7 +7852,8 @@
       "name": "minecraft:firefly_bush",
       "aux_value": 0,
       "count": 1,
-      "block_id": 329484357
+      "block_id": 329484357,
+      "block_data": 0
     }
   }, {
     "id": 718,
@@ -7170,7 +7862,8 @@
       "name": "minecraft:azalea",
       "aux_value": 0,
       "count": 1,
-      "block_id": -731457553
+      "block_id": -731457553,
+      "block_data": 0
     }
   }, {
     "id": 719,
@@ -7179,7 +7872,8 @@
       "name": "minecraft:flowering_azalea",
       "aux_value": 0,
       "count": 1,
-      "block_id": 356354615
+      "block_id": 356354615,
+      "block_data": 0
     }
   }, {
     "id": 720,
@@ -7188,7 +7882,8 @@
       "name": "minecraft:glow_lichen",
       "aux_value": 0,
       "count": 1,
-      "block_id": 534169277
+      "block_id": 534169277,
+      "block_data": 0
     }
   }, {
     "id": 721,
@@ -7197,7 +7892,8 @@
       "name": "minecraft:amethyst_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -831947792
+      "block_id": -831947792,
+      "block_data": 0
     }
   }, {
     "id": 722,
@@ -7206,7 +7902,8 @@
       "name": "minecraft:budding_amethyst",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1062772016
+      "block_id": -1062772016,
+      "block_data": 0
     }
   }, {
     "id": 723,
@@ -7215,7 +7912,8 @@
       "name": "minecraft:amethyst_cluster",
       "aux_value": 0,
       "count": 1,
-      "block_id": -960283518
+      "block_id": -960283518,
+      "block_data": 1
     }
   }, {
     "id": 724,
@@ -7224,7 +7922,8 @@
       "name": "minecraft:large_amethyst_bud",
       "aux_value": 0,
       "count": 1,
-      "block_id": -406581079
+      "block_id": -406581079,
+      "block_data": 1
     }
   }, {
     "id": 725,
@@ -7233,7 +7932,8 @@
       "name": "minecraft:medium_amethyst_bud",
       "aux_value": 0,
       "count": 1,
-      "block_id": 553552024
+      "block_id": 553552024,
+      "block_data": 1
     }
   }, {
     "id": 726,
@@ -7242,7 +7942,8 @@
       "name": "minecraft:small_amethyst_bud",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1262046363
+      "block_id": -1262046363,
+      "block_data": 1
     }
   }, {
     "id": 727,
@@ -7251,7 +7952,8 @@
       "name": "minecraft:calcite",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1135757605
+      "block_id": 1135757605,
+      "block_data": 0
     }
   }, {
     "id": 728,
@@ -7332,7 +8034,8 @@
       "name": "minecraft:brown_mushroom",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1548623150
+      "block_id": 1548623150,
+      "block_data": 0
     }
   }, {
     "id": 738,
@@ -7341,7 +8044,8 @@
       "name": "minecraft:red_mushroom",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1992436181
+      "block_id": -1992436181,
+      "block_data": 0
     }
   }, {
     "id": 739,
@@ -7350,7 +8054,8 @@
       "name": "minecraft:crimson_fungus",
       "aux_value": 0,
       "count": 1,
-      "block_id": -783457521
+      "block_id": -783457521,
+      "block_data": 0
     }
   }, {
     "id": 740,
@@ -7359,7 +8064,8 @@
       "name": "minecraft:warped_fungus",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1422933532
+      "block_id": -1422933532,
+      "block_data": 0
     }
   }, {
     "id": 741,
@@ -7368,7 +8074,8 @@
       "name": "minecraft:brown_mushroom_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 203547508
+      "block_id": 203547508,
+      "block_data": 14
     }
   }, {
     "id": 742,
@@ -7377,7 +8084,8 @@
       "name": "minecraft:red_mushroom_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1161199409
+      "block_id": -1161199409,
+      "block_data": 14
     }
   }, {
     "id": 743,
@@ -7386,7 +8094,8 @@
       "name": "minecraft:mushroom_stem",
       "aux_value": 0,
       "count": 1,
-      "block_id": -19901229
+      "block_id": -19901229,
+      "block_data": 15
     }
   }, {
     "id": 744,
@@ -7451,7 +8160,8 @@
       "name": "minecraft:web",
       "aux_value": 0,
       "count": 1,
-      "block_id": 955936010
+      "block_id": 955936010,
+      "block_data": 0
     }
   }, {
     "id": 752,
@@ -7468,7 +8178,8 @@
       "name": "minecraft:mob_spawner",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1710007245
+      "block_id": -1710007245,
+      "block_data": 0
     }
   }, {
     "id": 754,
@@ -7477,7 +8188,8 @@
       "name": "minecraft:trial_spawner",
       "aux_value": 0,
       "count": 1,
-      "block_id": -964618794
+      "block_id": -964618794,
+      "block_data": 0
     }
   }, {
     "id": 755,
@@ -7486,7 +8198,8 @@
       "name": "minecraft:vault",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1073810453
+      "block_id": -1073810453,
+      "block_data": 0
     }
   }, {
     "id": 756,
@@ -7495,7 +8208,8 @@
       "name": "minecraft:creaking_heart",
       "aux_value": 0,
       "count": 1,
-      "block_id": -809380911
+      "block_id": -809380911,
+      "block_data": 0
     }
   }, {
     "id": 757,
@@ -7504,7 +8218,8 @@
       "name": "minecraft:end_portal_frame",
       "aux_value": 0,
       "count": 1,
-      "block_id": -59303845
+      "block_id": -59303845,
+      "block_data": 0
     }
   }, {
     "id": 758,
@@ -7513,7 +8228,8 @@
       "name": "minecraft:infested_stone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1306003547
+      "block_id": -1306003547,
+      "block_data": 0
     }
   }, {
     "id": 759,
@@ -7522,7 +8238,8 @@
       "name": "minecraft:infested_cobblestone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1889697702
+      "block_id": 1889697702,
+      "block_data": 0
     }
   }, {
     "id": 760,
@@ -7531,7 +8248,8 @@
       "name": "minecraft:infested_stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1188684497
+      "block_id": 1188684497,
+      "block_data": 0
     }
   }, {
     "id": 761,
@@ -7540,7 +8258,8 @@
       "name": "minecraft:infested_mossy_stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": -67942651
+      "block_id": -67942651,
+      "block_data": 0
     }
   }, {
     "id": 762,
@@ -7549,7 +8268,8 @@
       "name": "minecraft:infested_cracked_stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1839492969
+      "block_id": 1839492969,
+      "block_data": 0
     }
   }, {
     "id": 763,
@@ -7558,7 +8278,8 @@
       "name": "minecraft:infested_chiseled_stone_bricks",
       "aux_value": 0,
       "count": 1,
-      "block_id": 656057126
+      "block_id": 656057126,
+      "block_data": 0
     }
   }, {
     "id": 764,
@@ -7567,7 +8288,8 @@
       "name": "minecraft:infested_deepslate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1860943670
+      "block_id": 1860943670,
+      "block_data": 0
     }
   }, {
     "id": 765,
@@ -7576,7 +8298,8 @@
       "name": "minecraft:dragon_egg",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1856226336
+      "block_id": -1856226336,
+      "block_data": 0
     }
   }, {
     "id": 766,
@@ -7585,7 +8308,8 @@
       "name": "minecraft:turtle_egg",
       "aux_value": 0,
       "count": 1,
-      "block_id": 567624840
+      "block_id": 567624840,
+      "block_data": 0
     }
   }, {
     "id": 767,
@@ -7594,7 +8318,8 @@
       "name": "minecraft:sniffer_egg",
       "aux_value": 0,
       "count": 1,
-      "block_id": -637589777
+      "block_id": -637589777,
+      "block_data": 0
     }
   }, {
     "id": 768,
@@ -7603,7 +8328,8 @@
       "name": "minecraft:dried_ghast",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1564075629
+      "block_id": -1564075629,
+      "block_data": 0
     }
   }, {
     "id": 769,
@@ -7612,7 +8338,8 @@
       "name": "minecraft:frog_spawn",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1650734011
+      "block_id": -1650734011,
+      "block_data": 0
     }
   }, {
     "id": 770,
@@ -7621,7 +8348,8 @@
       "name": "minecraft:pearlescent_froglight",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1080727706
+      "block_id": 1080727706,
+      "block_data": 0
     }
   }, {
     "id": 771,
@@ -7630,7 +8358,8 @@
       "name": "minecraft:verdant_froglight",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1318615796
+      "block_id": -1318615796,
+      "block_data": 0
     }
   }, {
     "id": 772,
@@ -7639,7 +8368,8 @@
       "name": "minecraft:ochre_froglight",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1659923475
+      "block_id": -1659923475,
+      "block_data": 0
     }
   }, {
     "id": 773,
@@ -8288,7 +9018,8 @@
       "name": "minecraft:obsidian",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1513117254
+      "block_id": -1513117254,
+      "block_data": 0
     }
   }, {
     "id": 854,
@@ -8297,7 +9028,8 @@
       "name": "minecraft:crying_obsidian",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1581112104
+      "block_id": 1581112104,
+      "block_data": 0
     }
   }, {
     "id": 855,
@@ -8306,7 +9038,8 @@
       "name": "minecraft:bedrock",
       "aux_value": 0,
       "count": 1,
-      "block_id": -173245189
+      "block_id": -173245189,
+      "block_data": 0
     }
   }, {
     "id": 856,
@@ -8315,7 +9048,8 @@
       "name": "minecraft:soul_sand",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1289874924
+      "block_id": -1289874924,
+      "block_data": 0
     }
   }, {
     "id": 857,
@@ -8324,7 +9058,8 @@
       "name": "minecraft:magma",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1719727561
+      "block_id": 1719727561,
+      "block_data": 0
     }
   }, {
     "id": 858,
@@ -8341,7 +9076,8 @@
       "name": "minecraft:end_stone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1253866153
+      "block_id": -1253866153,
+      "block_data": 0
     }
   }, {
     "id": 860,
@@ -8350,7 +9086,8 @@
       "name": "minecraft:chorus_flower",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1448507239
+      "block_id": 1448507239,
+      "block_data": 0
     }
   }, {
     "id": 861,
@@ -8359,7 +9096,8 @@
       "name": "minecraft:chorus_plant",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1554584051
+      "block_id": -1554584051,
+      "block_data": 0
     }
   }, {
     "id": 862,
@@ -8384,7 +9122,8 @@
       "name": "minecraft:sponge",
       "aux_value": 0,
       "count": 1,
-      "block_id": -94662439
+      "block_id": -94662439,
+      "block_data": 0
     }
   }, {
     "id": 865,
@@ -8393,7 +9132,8 @@
       "name": "minecraft:wet_sponge",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1025025254
+      "block_id": -1025025254,
+      "block_data": 0
     }
   }, {
     "id": 866,
@@ -8402,7 +9142,8 @@
       "name": "minecraft:tube_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1398918129
+      "block_id": -1398918129,
+      "block_data": 0
     }
   }, {
     "id": 867,
@@ -8411,7 +9152,8 @@
       "name": "minecraft:brain_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1099594858
+      "block_id": -1099594858,
+      "block_data": 0
     }
   }, {
     "id": 868,
@@ -8420,7 +9162,8 @@
       "name": "minecraft:bubble_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1564187623
+      "block_id": -1564187623,
+      "block_data": 0
     }
   }, {
     "id": 869,
@@ -8429,7 +9172,8 @@
       "name": "minecraft:fire_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2070863273
+      "block_id": 2070863273,
+      "block_data": 0
     }
   }, {
     "id": 870,
@@ -8438,7 +9182,8 @@
       "name": "minecraft:horn_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 480717650
+      "block_id": 480717650,
+      "block_data": 0
     }
   }, {
     "id": 871,
@@ -8447,7 +9192,8 @@
       "name": "minecraft:dead_tube_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1507319459
+      "block_id": -1507319459,
+      "block_data": 0
     }
   }, {
     "id": 872,
@@ -8456,7 +9202,8 @@
       "name": "minecraft:dead_brain_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1709117648
+      "block_id": -1709117648,
+      "block_data": 0
     }
   }, {
     "id": 873,
@@ -8465,7 +9212,8 @@
       "name": "minecraft:dead_bubble_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1385671143
+      "block_id": 1385671143,
+      "block_data": 0
     }
   }, {
     "id": 874,
@@ -8474,7 +9222,8 @@
       "name": "minecraft:dead_fire_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -819992741
+      "block_id": -819992741,
+      "block_data": 0
     }
   }, {
     "id": 875,
@@ -8483,7 +9232,8 @@
       "name": "minecraft:dead_horn_coral_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1169945792
+      "block_id": -1169945792,
+      "block_data": 0
     }
   }, {
     "id": 876,
@@ -8492,7 +9242,8 @@
       "name": "minecraft:sculk",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1041212874
+      "block_id": 1041212874,
+      "block_data": 0
     }
   }, {
     "id": 877,
@@ -8501,7 +9252,8 @@
       "name": "minecraft:sculk_vein",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1467842196
+      "block_id": 1467842196,
+      "block_data": 0
     }
   }, {
     "id": 878,
@@ -8510,7 +9262,8 @@
       "name": "minecraft:sculk_catalyst",
       "aux_value": 0,
       "count": 1,
-      "block_id": -5792464
+      "block_id": -5792464,
+      "block_data": 0
     }
   }, {
     "id": 879,
@@ -8519,7 +9272,8 @@
       "name": "minecraft:sculk_shrieker",
       "aux_value": 0,
       "count": 1,
-      "block_id": 879274693
+      "block_id": 879274693,
+      "block_data": 0
     }
   }, {
     "id": 880,
@@ -8528,7 +9282,8 @@
       "name": "minecraft:sculk_sensor",
       "aux_value": 0,
       "count": 1,
-      "block_id": -145164616
+      "block_id": -145164616,
+      "block_data": 0
     }
   }, {
     "id": 881,
@@ -8537,7 +9292,8 @@
       "name": "minecraft:calibrated_sculk_sensor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1098378432
+      "block_id": 1098378432,
+      "block_data": 0
     }
   }, {
     "id": 882,
@@ -8546,7 +9302,8 @@
       "name": "minecraft:reinforced_deepslate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1769900828
+      "block_id": 1769900828,
+      "block_data": 0
     }
   }, {
     "id": 883,
@@ -11339,7 +12096,8 @@
       "name": "minecraft:torch",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1188029192
+      "block_id": -1188029192,
+      "block_data": 0
     }
   }, {
     "id": 1232,
@@ -11348,7 +12106,8 @@
       "name": "minecraft:soul_torch",
       "aux_value": 0,
       "count": 1,
-      "block_id": 189951137
+      "block_id": 189951137,
+      "block_data": 0
     }
   }, {
     "id": 1233,
@@ -11357,7 +12116,8 @@
       "name": "minecraft:sea_pickle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 845428104
+      "block_id": 845428104,
+      "block_data": 0
     }
   }, {
     "id": 1234,
@@ -11366,7 +12126,8 @@
       "name": "minecraft:lantern",
       "aux_value": 0,
       "count": 1,
-      "block_id": -217346716
+      "block_id": -217346716,
+      "block_data": 0
     }
   }, {
     "id": 1235,
@@ -11375,7 +12136,8 @@
       "name": "minecraft:soul_lantern",
       "aux_value": 0,
       "count": 1,
-      "block_id": -952113049
+      "block_id": -952113049,
+      "block_data": 0
     }
   }, {
     "id": 1236,
@@ -11384,7 +12146,8 @@
       "name": "minecraft:candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 221249915
+      "block_id": 221249915,
+      "block_data": 0
     }
   }, {
     "id": 1237,
@@ -11393,7 +12156,8 @@
       "name": "minecraft:white_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1754953123
+      "block_id": 1754953123,
+      "block_data": 0
     }
   }, {
     "id": 1238,
@@ -11402,7 +12166,8 @@
       "name": "minecraft:orange_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 910120863
+      "block_id": 910120863,
+      "block_data": 0
     }
   }, {
     "id": 1239,
@@ -11411,7 +12176,8 @@
       "name": "minecraft:magenta_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1853025801
+      "block_id": -1853025801,
+      "block_data": 0
     }
   }, {
     "id": 1240,
@@ -11420,7 +12186,8 @@
       "name": "minecraft:light_blue_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": -227381798
+      "block_id": -227381798,
+      "block_data": 0
     }
   }, {
     "id": 1241,
@@ -11429,7 +12196,8 @@
       "name": "minecraft:yellow_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1455870595
+      "block_id": -1455870595,
+      "block_data": 0
     }
   }, {
     "id": 1242,
@@ -11438,7 +12206,8 @@
       "name": "minecraft:lime_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": -382860000
+      "block_id": -382860000,
+      "block_data": 0
     }
   }, {
     "id": 1243,
@@ -11447,7 +12216,8 @@
       "name": "minecraft:pink_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": -462981925
+      "block_id": -462981925,
+      "block_data": 0
     }
   }, {
     "id": 1244,
@@ -11456,7 +12226,8 @@
       "name": "minecraft:gray_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 147970782
+      "block_id": 147970782,
+      "block_data": 0
     }
   }, {
     "id": 1245,
@@ -11465,7 +12236,8 @@
       "name": "minecraft:light_gray_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2060361839
+      "block_id": 2060361839,
+      "block_data": 0
     }
   }, {
     "id": 1246,
@@ -11474,7 +12246,8 @@
       "name": "minecraft:cyan_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 957383270
+      "block_id": 957383270,
+      "block_data": 0
     }
   }, {
     "id": 1247,
@@ -11483,7 +12256,8 @@
       "name": "minecraft:purple_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2121454425
+      "block_id": -2121454425,
+      "block_data": 0
     }
   }, {
     "id": 1248,
@@ -11492,7 +12266,8 @@
       "name": "minecraft:blue_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1088625327
+      "block_id": 1088625327,
+      "block_data": 0
     }
   }, {
     "id": 1249,
@@ -11501,7 +12276,8 @@
       "name": "minecraft:brown_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1980081316
+      "block_id": 1980081316,
+      "block_data": 0
     }
   }, {
     "id": 1250,
@@ -11510,7 +12286,8 @@
       "name": "minecraft:green_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1000092441
+      "block_id": 1000092441,
+      "block_data": 0
     }
   }, {
     "id": 1251,
@@ -11519,7 +12296,8 @@
       "name": "minecraft:red_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": 114257755
+      "block_id": 114257755,
+      "block_data": 0
     }
   }, {
     "id": 1252,
@@ -11528,7 +12306,8 @@
       "name": "minecraft:black_candle",
       "aux_value": 0,
       "count": 1,
-      "block_id": -509686055
+      "block_id": -509686055,
+      "block_data": 0
     }
   }, {
     "id": 1253,
@@ -11537,7 +12316,8 @@
       "name": "minecraft:crafting_table",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1752181952
+      "block_id": 1752181952,
+      "block_data": 0
     }
   }, {
     "id": 1254,
@@ -11546,7 +12326,8 @@
       "name": "minecraft:cartography_table",
       "aux_value": 0,
       "count": 1,
-      "block_id": 863215907
+      "block_id": 863215907,
+      "block_data": 0
     }
   }, {
     "id": 1255,
@@ -11555,7 +12336,8 @@
       "name": "minecraft:fletching_table",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1247520413
+      "block_id": 1247520413,
+      "block_data": 0
     }
   }, {
     "id": 1256,
@@ -11564,7 +12346,8 @@
       "name": "minecraft:smithing_table",
       "aux_value": 0,
       "count": 1,
-      "block_id": -855547043
+      "block_id": -855547043,
+      "block_data": 0
     }
   }, {
     "id": 1257,
@@ -11573,7 +12356,8 @@
       "name": "minecraft:beehive",
       "aux_value": 0,
       "count": 1,
-      "block_id": 450333055
+      "block_id": 450333055,
+      "block_data": 0
     }
   }, {
     "id": 1258,
@@ -11582,7 +12366,8 @@
       "name": "minecraft:suspicious_sand",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2140609367
+      "block_id": -2140609367,
+      "block_data": 1
     }
   }, {
     "id": 1259,
@@ -11591,7 +12376,8 @@
       "name": "minecraft:suspicious_gravel",
       "aux_value": 0,
       "count": 1,
-      "block_id": 623036
+      "block_id": 623036,
+      "block_data": 1
     }
   }, {
     "id": 1260,
@@ -11616,7 +12402,8 @@
       "name": "minecraft:furnace",
       "aux_value": 0,
       "count": 1,
-      "block_id": -831469991
+      "block_id": -831469991,
+      "block_data": 0
     }
   }, {
     "id": 1263,
@@ -11625,7 +12412,8 @@
       "name": "minecraft:blast_furnace",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2142573020
+      "block_id": 2142573020,
+      "block_data": 0
     }
   }, {
     "id": 1264,
@@ -11634,7 +12422,8 @@
       "name": "minecraft:smoker",
       "aux_value": 0,
       "count": 1,
-      "block_id": -859788187
+      "block_id": -859788187,
+      "block_data": 0
     }
   }, {
     "id": 1265,
@@ -11643,7 +12432,8 @@
       "name": "minecraft:respawn_anchor",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1763447706
+      "block_id": 1763447706,
+      "block_data": 0
     }
   }, {
     "id": 1266,
@@ -11660,7 +12450,8 @@
       "name": "minecraft:anvil",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1882358615
+      "block_id": -1882358615,
+      "block_data": 0
     }
   }, {
     "id": 1268,
@@ -11669,7 +12460,8 @@
       "name": "minecraft:chipped_anvil",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1801922743
+      "block_id": -1801922743,
+      "block_data": 0
     }
   }, {
     "id": 1269,
@@ -11678,7 +12470,8 @@
       "name": "minecraft:damaged_anvil",
       "aux_value": 0,
       "count": 1,
-      "block_id": -467540639
+      "block_id": -467540639,
+      "block_data": 0
     }
   }, {
     "id": 1270,
@@ -11687,7 +12480,8 @@
       "name": "minecraft:grindstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1003295416
+      "block_id": 1003295416,
+      "block_data": 0
     }
   }, {
     "id": 1271,
@@ -11696,7 +12490,8 @@
       "name": "minecraft:enchanting_table",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1230080101
+      "block_id": 1230080101,
+      "block_data": 0
     }
   }, {
     "id": 1272,
@@ -11705,7 +12500,8 @@
       "name": "minecraft:bookshelf",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1933568489
+      "block_id": -1933568489,
+      "block_data": 0
     }
   }, {
     "id": 1273,
@@ -11714,7 +12510,8 @@
       "name": "minecraft:chiseled_bookshelf",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1833473142
+      "block_id": -1833473142,
+      "block_data": 0
     }
   }, {
     "id": 1274,
@@ -11723,7 +12520,8 @@
       "name": "minecraft:lectern",
       "aux_value": 0,
       "count": 1,
-      "block_id": -940563080
+      "block_id": -940563080,
+      "block_data": 0
     }
   }, {
     "id": 1275,
@@ -11740,7 +12538,8 @@
       "name": "minecraft:composter",
       "aux_value": 0,
       "count": 1,
-      "block_id": 787090290
+      "block_id": 787090290,
+      "block_data": 0
     }
   }, {
     "id": 1277,
@@ -11749,7 +12548,8 @@
       "name": "minecraft:chest",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1132117234
+      "block_id": -1132117234,
+      "block_data": 2
     }
   }, {
     "id": 1278,
@@ -11758,7 +12558,8 @@
       "name": "minecraft:trapped_chest",
       "aux_value": 0,
       "count": 1,
-      "block_id": 828777955
+      "block_id": 828777955,
+      "block_data": 2
     }
   }, {
     "id": 1279,
@@ -11767,7 +12568,8 @@
       "name": "minecraft:ender_chest",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1239582919
+      "block_id": 1239582919,
+      "block_data": 2
     }
   }, {
     "id": 1280,
@@ -11776,7 +12578,8 @@
       "name": "minecraft:barrel",
       "aux_value": 0,
       "count": 1,
-      "block_id": 198111737
+      "block_id": 198111737,
+      "block_data": 0
     }
   }, {
     "id": 1281,
@@ -11785,7 +12588,8 @@
       "name": "minecraft:undyed_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1647957089
+      "block_id": -1647957089,
+      "block_data": 0
     }
   }, {
     "id": 1282,
@@ -11794,7 +12598,8 @@
       "name": "minecraft:white_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -367808114
+      "block_id": -367808114,
+      "block_data": 0
     }
   }, {
     "id": 1283,
@@ -11803,7 +12608,8 @@
       "name": "minecraft:light_gray_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -191146878
+      "block_id": -191146878,
+      "block_data": 0
     }
   }, {
     "id": 1284,
@@ -11812,7 +12618,8 @@
       "name": "minecraft:gray_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 382425271
+      "block_id": 382425271,
+      "block_data": 0
     }
   }, {
     "id": 1285,
@@ -11821,7 +12628,8 @@
       "name": "minecraft:black_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 887979100
+      "block_id": 887979100,
+      "block_data": 0
     }
   }, {
     "id": 1286,
@@ -11830,7 +12638,8 @@
       "name": "minecraft:brown_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1634303081
+      "block_id": 1634303081,
+      "block_data": 0
     }
   }, {
     "id": 1287,
@@ -11839,7 +12648,8 @@
       "name": "minecraft:red_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 670752730
+      "block_id": 670752730,
+      "block_data": 0
     }
   }, {
     "id": 1288,
@@ -11848,7 +12658,8 @@
       "name": "minecraft:orange_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1730998678
+      "block_id": -1730998678,
+      "block_data": 0
     }
   }, {
     "id": 1289,
@@ -11857,7 +12668,8 @@
       "name": "minecraft:yellow_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 642416912
+      "block_id": 642416912,
+      "block_data": 0
     }
   }, {
     "id": 1290,
@@ -11866,7 +12678,8 @@
       "name": "minecraft:lime_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1431668663
+      "block_id": -1431668663,
+      "block_data": 0
     }
   }, {
     "id": 1291,
@@ -11875,7 +12688,8 @@
       "name": "minecraft:green_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2052548404
+      "block_id": -2052548404,
+      "block_data": 0
     }
   }, {
     "id": 1292,
@@ -11884,7 +12698,8 @@
       "name": "minecraft:cyan_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2074576185
+      "block_id": -2074576185,
+      "block_data": 0
     }
   }, {
     "id": 1293,
@@ -11893,7 +12708,8 @@
       "name": "minecraft:light_blue_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 885329687
+      "block_id": 885329687,
+      "block_data": 0
     }
   }, {
     "id": 1294,
@@ -11902,7 +12718,8 @@
       "name": "minecraft:blue_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1525866702
+      "block_id": 1525866702,
+      "block_data": 0
     }
   }, {
     "id": 1295,
@@ -11911,7 +12728,8 @@
       "name": "minecraft:purple_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1625601618
+      "block_id": 1625601618,
+      "block_data": 0
     }
   }, {
     "id": 1296,
@@ -11920,7 +12738,8 @@
       "name": "minecraft:magenta_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1407699698
+      "block_id": 1407699698,
+      "block_data": 0
     }
   }, {
     "id": 1297,
@@ -11929,7 +12748,8 @@
       "name": "minecraft:pink_shulker_box",
       "aux_value": 0,
       "count": 1,
-      "block_id": -479916018
+      "block_id": -479916018,
+      "block_data": 0
     }
   }, {
     "id": 1298,
@@ -11946,7 +12766,8 @@
       "name": "minecraft:noteblock",
       "aux_value": 0,
       "count": 1,
-      "block_id": 166024317
+      "block_id": 166024317,
+      "block_data": 0
     }
   }, {
     "id": 1300,
@@ -11955,7 +12776,8 @@
       "name": "minecraft:jukebox",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1605519270
+      "block_id": 1605519270,
+      "block_data": 0
     }
   }, {
     "id": 1301,
@@ -12148,7 +12970,8 @@
       "name": "minecraft:glowstone",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2040923292
+      "block_id": -2040923292,
+      "block_data": 0
     }
   }, {
     "id": 1325,
@@ -12157,7 +12980,8 @@
       "name": "minecraft:redstone_lamp",
       "aux_value": 0,
       "count": 1,
-      "block_id": 670839919
+      "block_id": 670839919,
+      "block_data": 0
     }
   }, {
     "id": 1326,
@@ -12166,7 +12990,8 @@
       "name": "minecraft:sea_lantern",
       "aux_value": 0,
       "count": 1,
-      "block_id": -925502508
+      "block_id": -925502508,
+      "block_data": 0
     }
   }, {
     "id": 1327,
@@ -12503,7 +13328,8 @@
       "name": "minecraft:player_head",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1474830235
+      "block_id": -1474830235,
+      "block_data": 0
     }
   }, {
     "id": 1369,
@@ -12512,7 +13338,8 @@
       "name": "minecraft:zombie_head",
       "aux_value": 0,
       "count": 1,
-      "block_id": 235396048
+      "block_id": 235396048,
+      "block_data": 0
     }
   }, {
     "id": 1370,
@@ -12521,7 +13348,8 @@
       "name": "minecraft:creeper_head",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1989274695
+      "block_id": 1989274695,
+      "block_data": 0
     }
   }, {
     "id": 1371,
@@ -12530,7 +13358,8 @@
       "name": "minecraft:dragon_head",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1226950401
+      "block_id": -1226950401,
+      "block_data": 0
     }
   }, {
     "id": 1372,
@@ -12539,7 +13368,8 @@
       "name": "minecraft:skeleton_skull",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1872108285
+      "block_id": 1872108285,
+      "block_data": 0
     }
   }, {
     "id": 1373,
@@ -12548,7 +13378,8 @@
       "name": "minecraft:wither_skeleton_skull",
       "aux_value": 0,
       "count": 1,
-      "block_id": -98863466
+      "block_id": -98863466,
+      "block_data": 0
     }
   }, {
     "id": 1374,
@@ -12557,7 +13388,8 @@
       "name": "minecraft:piglin_head",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1460883779
+      "block_id": 1460883779,
+      "block_data": 0
     }
   }, {
     "id": 1375,
@@ -12566,7 +13398,8 @@
       "name": "minecraft:beacon",
       "aux_value": 0,
       "count": 1,
-      "block_id": 561914719
+      "block_id": 561914719,
+      "block_data": 0
     }
   }, {
     "id": 1376,
@@ -12575,7 +13408,8 @@
       "name": "minecraft:bell",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1475096837
+      "block_id": -1475096837,
+      "block_data": 0
     }
   }, {
     "id": 1377,
@@ -12584,7 +13418,8 @@
       "name": "minecraft:conduit",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1729458390
+      "block_id": 1729458390,
+      "block_data": 0
     }
   }, {
     "id": 1378,
@@ -12593,7 +13428,8 @@
       "name": "minecraft:stonecutter_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1945031079
+      "block_id": -1945031079,
+      "block_data": 2
     }
   }, {
     "id": 1379,
@@ -12898,7 +13734,8 @@
       "name": "minecraft:heavy_core",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1125181862
+      "block_id": -1125181862,
+      "block_data": 0
     }
   }, {
     "id": 1417,
@@ -12995,7 +13832,8 @@
       "name": "minecraft:end_rod",
       "aux_value": 0,
       "count": 1,
-      "block_id": 617576502
+      "block_id": 617576502,
+      "block_data": 0
     }
   }, {
     "id": 1429,
@@ -13004,7 +13842,8 @@
       "name": "minecraft:lightning_rod",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2139310005
+      "block_id": -2139310005,
+      "block_data": 0
     }
   }, {
     "id": 1430,
@@ -14303,7 +15142,8 @@
       "name": "minecraft:rail",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1734456706
+      "block_id": -1734456706,
+      "block_data": 0
     }
   }, {
     "id": 1577,
@@ -14312,7 +15152,8 @@
       "name": "minecraft:golden_rail",
       "aux_value": 0,
       "count": 1,
-      "block_id": 791742332
+      "block_id": 791742332,
+      "block_data": 0
     }
   }, {
     "id": 1578,
@@ -14321,7 +15162,8 @@
       "name": "minecraft:detector_rail",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1997120683
+      "block_id": -1997120683,
+      "block_data": 0
     }
   }, {
     "id": 1579,
@@ -14330,7 +15172,8 @@
       "name": "minecraft:activator_rail",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1692076187
+      "block_id": -1692076187,
+      "block_data": 0
     }
   }, {
     "id": 1580,
@@ -14379,7 +15222,8 @@
       "name": "minecraft:redstone_block",
       "aux_value": 0,
       "count": 1,
-      "block_id": 512666773
+      "block_id": 512666773,
+      "block_data": 0
     }
   }, {
     "id": 1586,
@@ -14388,7 +15232,8 @@
       "name": "minecraft:redstone_torch",
       "aux_value": 0,
       "count": 1,
-      "block_id": -923042632
+      "block_id": -923042632,
+      "block_data": 0
     }
   }, {
     "id": 1587,
@@ -14397,7 +15242,8 @@
       "name": "minecraft:lever",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1194959088
+      "block_id": -1194959088,
+      "block_data": 0
     }
   }, {
     "id": 1588,
@@ -14406,7 +15252,8 @@
       "name": "minecraft:wooden_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 414831508
+      "block_id": 414831508,
+      "block_data": 0
     }
   }, {
     "id": 1589,
@@ -14415,7 +15262,8 @@
       "name": "minecraft:spruce_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1367256860
+      "block_id": -1367256860,
+      "block_data": 0
     }
   }, {
     "id": 1590,
@@ -14424,7 +15272,8 @@
       "name": "minecraft:birch_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 719300965
+      "block_id": 719300965,
+      "block_data": 0
     }
   }, {
     "id": 1591,
@@ -14433,7 +15282,8 @@
       "name": "minecraft:jungle_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1769374467
+      "block_id": -1769374467,
+      "block_data": 0
     }
   }, {
     "id": 1592,
@@ -14442,7 +15292,8 @@
       "name": "minecraft:acacia_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 152215376
+      "block_id": 152215376,
+      "block_data": 0
     }
   }, {
     "id": 1593,
@@ -14451,7 +15302,8 @@
       "name": "minecraft:dark_oak_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1644326878
+      "block_id": 1644326878,
+      "block_data": 0
     }
   }, {
     "id": 1594,
@@ -14460,7 +15312,8 @@
       "name": "minecraft:mangrove_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 219759617
+      "block_id": 219759617,
+      "block_data": 0
     }
   }, {
     "id": 1595,
@@ -14469,7 +15322,8 @@
       "name": "minecraft:cherry_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": -802498999
+      "block_id": -802498999,
+      "block_data": 0
     }
   }, {
     "id": 1596,
@@ -14478,7 +15332,8 @@
       "name": "minecraft:pale_oak_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1662398766
+      "block_id": -1662398766,
+      "block_data": 0
     }
   }, {
     "id": 1597,
@@ -14487,7 +15342,8 @@
       "name": "minecraft:bamboo_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1057945498
+      "block_id": 1057945498,
+      "block_data": 0
     }
   }, {
     "id": 1598,
@@ -14496,7 +15352,8 @@
       "name": "minecraft:stone_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 761806540
+      "block_id": 761806540,
+      "block_data": 0
     }
   }, {
     "id": 1599,
@@ -14505,7 +15362,8 @@
       "name": "minecraft:crimson_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": -915440134
+      "block_id": -915440134,
+      "block_data": 0
     }
   }, {
     "id": 1600,
@@ -14514,7 +15372,8 @@
       "name": "minecraft:warped_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": 897130215
+      "block_id": 897130215,
+      "block_data": 0
     }
   }, {
     "id": 1601,
@@ -14523,7 +15382,8 @@
       "name": "minecraft:polished_blackstone_button",
       "aux_value": 0,
       "count": 1,
-      "block_id": -415378418
+      "block_id": -415378418,
+      "block_data": 0
     }
   }, {
     "id": 1602,
@@ -14532,7 +15392,8 @@
       "name": "minecraft:tripwire_hook",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1991050318
+      "block_id": -1991050318,
+      "block_data": 0
     }
   }, {
     "id": 1603,
@@ -14541,7 +15402,8 @@
       "name": "minecraft:wooden_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -600018124
+      "block_id": -600018124,
+      "block_data": 0
     }
   }, {
     "id": 1604,
@@ -14550,7 +15412,8 @@
       "name": "minecraft:spruce_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 218827956
+      "block_id": 218827956,
+      "block_data": 0
     }
   }, {
     "id": 1605,
@@ -14559,7 +15422,8 @@
       "name": "minecraft:birch_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -323141345
+      "block_id": -323141345,
+      "block_data": 0
     }
   }, {
     "id": 1606,
@@ -14568,7 +15432,8 @@
       "name": "minecraft:jungle_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 537218999
+      "block_id": 537218999,
+      "block_data": 0
     }
   }, {
     "id": 1607,
@@ -14577,7 +15442,8 @@
       "name": "minecraft:acacia_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1596185984
+      "block_id": 1596185984,
+      "block_data": 0
     }
   }, {
     "id": 1608,
@@ -14586,7 +15452,8 @@
       "name": "minecraft:dark_oak_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1396926422
+      "block_id": -1396926422,
+      "block_data": 0
     }
   }, {
     "id": 1609,
@@ -14595,7 +15462,8 @@
       "name": "minecraft:mangrove_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -914160197
+      "block_id": -914160197,
+      "block_data": 0
     }
   }, {
     "id": 1610,
@@ -14604,7 +15472,8 @@
       "name": "minecraft:cherry_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1107667981
+      "block_id": -1107667981,
+      "block_data": 0
     }
   }, {
     "id": 1611,
@@ -14613,7 +15482,8 @@
       "name": "minecraft:pale_oak_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1196137202
+      "block_id": -1196137202,
+      "block_data": 0
     }
   }, {
     "id": 1612,
@@ -14622,7 +15492,8 @@
       "name": "minecraft:bamboo_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1985903750
+      "block_id": 1985903750,
+      "block_data": 0
     }
   }, {
     "id": 1613,
@@ -14631,7 +15502,8 @@
       "name": "minecraft:crimson_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 190797670
+      "block_id": 190797670,
+      "block_data": 0
     }
   }, {
     "id": 1614,
@@ -14640,7 +15512,8 @@
       "name": "minecraft:warped_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -2019536491
+      "block_id": -2019536491,
+      "block_data": 0
     }
   }, {
     "id": 1615,
@@ -14649,7 +15522,8 @@
       "name": "minecraft:stone_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1046659956
+      "block_id": -1046659956,
+      "block_data": 0
     }
   }, {
     "id": 1616,
@@ -14658,7 +15532,8 @@
       "name": "minecraft:light_weighted_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1904165458
+      "block_id": -1904165458,
+      "block_data": 0
     }
   }, {
     "id": 1617,
@@ -14667,7 +15542,8 @@
       "name": "minecraft:heavy_weighted_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1186327273
+      "block_id": -1186327273,
+      "block_data": 0
     }
   }, {
     "id": 1618,
@@ -14676,7 +15552,8 @@
       "name": "minecraft:polished_blackstone_pressure_plate",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1903053274
+      "block_id": 1903053274,
+      "block_data": 0
     }
   }, {
     "id": 1619,
@@ -14685,7 +15562,8 @@
       "name": "minecraft:observer",
       "aux_value": 0,
       "count": 1,
-      "block_id": -428259264
+      "block_id": -428259264,
+      "block_data": 0
     }
   }, {
     "id": 1620,
@@ -14694,7 +15572,8 @@
       "name": "minecraft:daylight_detector",
       "aux_value": 0,
       "count": 1,
-      "block_id": 2103062190
+      "block_id": 2103062190,
+      "block_data": 0
     }
   }, {
     "id": 1621,
@@ -14727,7 +15606,8 @@
       "name": "minecraft:dropper",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1277280225
+      "block_id": -1277280225,
+      "block_data": 3
     }
   }, {
     "id": 1625,
@@ -14736,7 +15616,8 @@
       "name": "minecraft:dispenser",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1036524128
+      "block_id": 1036524128,
+      "block_data": 3
     }
   }, {
     "id": 1626,
@@ -14745,7 +15626,8 @@
       "name": "minecraft:crafter",
       "aux_value": 0,
       "count": 1,
-      "block_id": -340046385
+      "block_id": -340046385,
+      "block_data": 0
     }
   }, {
     "id": 1627,
@@ -14754,7 +15636,8 @@
       "name": "minecraft:piston",
       "aux_value": 0,
       "count": 1,
-      "block_id": 1961230256
+      "block_id": 1961230256,
+      "block_data": 1
     }
   }, {
     "id": 1628,
@@ -14763,7 +15646,8 @@
       "name": "minecraft:sticky_piston",
       "aux_value": 0,
       "count": 1,
-      "block_id": -1993329665
+      "block_id": -1993329665,
+      "block_data": 1
     }
   }, {
     "id": 1629,
@@ -14772,7 +15656,8 @@
       "name": "minecraft:tnt",
       "aux_value": 0,
       "count": 1,
-      "block_id": 622850821
+      "block_id": 622850821,
+      "block_data": 0
     }
   }, {
     "id": 1630,
@@ -14789,7 +15674,8 @@
       "name": "minecraft:loom",
       "aux_value": 0,
       "count": 1,
-      "block_id": -674110593
+      "block_id": -674110593,
+      "block_data": 0
     }
   }, {
     "id": 1632,
@@ -15672,7 +16558,8 @@
       "name": "minecraft:target",
       "aux_value": 0,
       "count": 1,
-      "block_id": -842110736
+      "block_id": -842110736,
+      "block_data": 0
     }
   }, {
     "id": 1736,
@@ -15681,7 +16568,8 @@
       "name": "minecraft:decorated_pot",
       "aux_value": 0,
       "count": 1,
-      "block_id": 340115056
+      "block_id": 340115056,
+      "block_data": 0
     }
   }, {
     "id": 1737,
