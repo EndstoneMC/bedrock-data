@@ -9,7 +9,7 @@
       "type": "object",
       "required": ["identifier", "id"],
       "properties": {
-        "identifier": {"type": "string"},
+        "identifier": {"$ref": "defs.schema.json#/$defs/identifier"},
         "id": {"$ref": "defs.schema.json#/$defs/int32"},
         "map_water_color": {"$ref": "defs.schema.json#/$defs/color"},
         "tags": {
