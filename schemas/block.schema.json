@@ -37,7 +37,7 @@
             "liquid_type": {"enum": ["water"]},
             "clip_against_collider": {"type": "boolean"}
           },
-          "required": ["can_contain_liquid", "stops_flow_directions", "on_liquid_touches", "liquid_type"],
+          "required": ["can_contain_liquid", "stops_flow_directions", "on_liquid_touches", "liquid_type", "clip_against_collider"],
           "additionalProperties": false
         },
         "is_solid": {"type": "boolean"},
@@ -116,7 +116,7 @@
                   "liquid_type": {"enum": ["water"]},
                   "clip_against_collider": {"type": "boolean"}
                 },
-                "required": ["can_contain_liquid", "stops_flow_directions", "on_liquid_touches", "liquid_type"],
+                "required": ["can_contain_liquid", "stops_flow_directions", "on_liquid_touches", "liquid_type", "clip_against_collider"],
                 "additionalProperties": false
               },
               "is_solid": {"type": "boolean"},
